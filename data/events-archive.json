@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-11-28T14:38:27.213Z",
+    "lastUpdated": "2026-11-28T23:01:22.514Z",
     "totalEvents": 500
   },
   "events": [
@@ -30,6 +30,45 @@
       "description": "Папа Leo XIV appoints Nigerian-born Canon Benedict Koledoye auxiliary епископ Cardiff-Menevia, making him первый black Latin Rite епископ в England Read More: https://punchng.com/папа-appoints-nigerian-священник-auxiliary-епископ-в-wales/",
       "source": "punchng",
       "url": "https://punchng.com/pope-appoints-nigerian-priest-auxiliary-bishop-in-wales/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 33.4725,
+      "lng": 44.2639,
+      "country": "Iraq",
+      "city": "Baghdad",
+      "type": "other",
+      "title": "New Catholic podcast gives southern Iraq's христиане voice",
+      "description": "“Hope Cast” has launched в город Basra share stories southern Iraq’s христиане.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 12.024,
+      "lng": 13.2361,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "other",
+      "title": "Папа Leo XIV appoints Nigerian-born священник as первый Black Latin Rite епископ в England и Wales",
+      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 11.9555,
+      "lng": 13.0104,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "other",
+      "title": "Папа Leo appoints первый black Catholic епископ для England и Wales",
+      "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales",
       "victims": 0
     },
     {
@@ -96,6 +135,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
       "victims": 0
+    },
+    {
+      "date": "2026-11-27",
+      "lat": 24.8556,
+      "lng": 67.1495,
+      "country": "Pakistan",
+      "city": "Karachi",
+      "type": "murder",
+      "title": "12,000 sign petition save христианин приговорён смерть для 'богохульство' в Pakistan",
+      "description": "Богохульство allegations are sometimes used settle scores against религиозный minorities в Pakistan, human rights groups have said.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/12-000-sign-petition-to-save-christian-sentenced-to-death-for-blasphemy-in-pakistan",
+      "victims": 40
     },
     {
       "date": "2026-11-26",
@@ -225,6 +277,19 @@
       "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-26",
+      "lat": 10.3512,
+      "lng": 7.3872,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "attack",
+      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
+      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
       "victims": 0
     },
     {
@@ -407,6 +472,19 @@
       "description": "Кардинал Oswald Gracias, emeritus Mumbai, told Crux сейчас Menamparampil was “ fearless bridge-builder” who worked tirelessly для peace, reconciliation, и христианин unity. post церковь в India mourns passing beloved архиепископ, сила для",
       "source": "crux",
       "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-25",
+      "lat": 28.585,
+      "lng": 77.2484,
+      "country": "India",
+      "city": "Delhi",
+      "type": "discrimination",
+      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
+      "description": "Церковь в India’s eastern штат Odisha was снесён под supervision правительство власти день после its owner reported that villagers had разгромлен building, raising fresh concerns о treatment христианские меньшинства",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/25/church-demolished-in-indias-odisha-state-after-mob-attack/",
       "victims": 0
     },
     {
@@ -722,6 +800,19 @@
       "victims": 0
     },
     {
+      "date": "2026-11-24",
+      "lat": 10.6615,
+      "lng": 7.3839,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "attack",
+      "title": "19-год-Old христианский фермер в Nigeria Loses Hand в атака",
+      "description": "19-год-old христианский фермер, Jesse понедельник, lost one his hands после suspected пастухи фулани атакован three young мужчины working на their farmland в Rewienku деревня, Miango район, Bassa Local правительство Area плато штат, на понедельник, Nov.",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack/",
+      "victims": 0
+    },
+    {
       "date": "2026-11-23",
       "lat": 15.3837,
       "lng": 32.5363,
@@ -818,6 +909,19 @@
       "lng": 43.0281,
       "country": "Iraq",
       "city": "Mosul",
+      "type": "discrimination",
+      "title": "Рождество is Bittersweet праздник в Iraq",
+      "description": "This май come as surprise, but Рождество is national праздник в Iraq — ever since правительство formally declared it so в декабрь 2018. “It feels like token move appear non-discriminatory,” said “Petros,” Assyrian христианин living в",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/23/christmas-is-a-bittersweet-holiday-in-iraq/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-23",
+      "lat": 33.3067,
+      "lng": 44.4573,
+      "country": "Iraq",
+      "city": "Baghdad",
       "type": "discrimination",
       "title": "Рождество is Bittersweet праздник в Iraq",
       "description": "This май come as surprise, but Рождество is national праздник в Iraq — ever since правительство formally declared it so в декабрь 2018. “It feels like token move appear non-discriminatory,” said “Petros,” Assyrian христианин living в",
@@ -6400,110 +6504,6 @@
       "description": "Prof. Jacob Kehinde Olupona passing Rt. Revd. Gideon Isaac Oladipo Olajide, retired епископ Diocese Ibadan (Anglican причастие), marks end эра для церковь Nigeria. I extend my heartfelt condolences his семья",
       "source": "nigerianews",
       "url": "https://www.vanguardngr.com/2026/10/gideon-olajide-1930-2026-a-tribute-to-a-beloved-church-father/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 24.8348,
-      "lng": 67.1215,
-      "country": "Pakistan",
-      "city": "Karachi",
-      "type": "kidnapping",
-      "title": "Суд в Pakistan Adjourns Hearing на христиане’ похищен Daughter",
-      "description": "ISLAMABAD (христианин Daily International–утро Star News) – Pakistan’s top constitutional суд на среда (Oct. 21) adjourned hearing на христианин couple’s petition seeking recovery their daughter после learning that мусульманин accused",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/court-in-pakistan-adjourns-hearing-on-christians-abducted-daughter/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 10.3858,
-      "lng": 7.6354,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "other",
-      "title": "Confronting workplace injustice part христианская миссия, Nigerian епископ says",
-      "description": "Епископ Sylvester Luka Gopep spoke во время celebration marking centenary World Mission день, organized Pontifical Mission Societies (PMS) в Nigeria.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/confronting-workplace-injustice-part-of-christian-mission-nigerian-bishop-says",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 31.3565,
-      "lng": 74.1514,
-      "country": "Pakistan",
-      "city": "Lahore",
-      "type": "kidnapping",
-      "title": "Суд в Pakistan Adjourns Hearing на христиане’ похищен Daughter",
-      "description": "ISLAMABAD (христианин Daily International–утро Star News) – Pakistan’s top constitutional суд на среда (Oct. 21) adjourned hearing на христианин couple’s petition seeking recovery their daughter после learning that мусульманин accused",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/court-in-pakistan-adjourns-hearing-on-christians-abducted-daughter/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 11.8363,
-      "lng": 12.9293,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "2027: Leave папа, церковь out политический кампании, Obi tells opponents",
-      "description": "Presidential candidate Nigeria Democratic конгресс, NDC ahead 2027 elections, Peter Obi has urged политический opponents keep папа, папа Leo XIV и католическая церковь out партизан кампании. post 2027: Leave папа, церковь ou",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/10/2027-leave-pope-church-out-of-political-campaigns-obi-tells-opponents/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 33.4567,
-      "lng": 72.83,
-      "country": "Pakistan",
-      "city": "Islamabad",
-      "type": "kidnapping",
-      "title": "Суд в Pakistan Adjourns Hearing на христиане’ похищен Daughter",
-      "description": "ISLAMABAD (христианин Daily International–утро Star News) – Pakistan’s top constitutional суд на среда (Oct. 21) adjourned hearing на христианин couple’s petition seeking recovery their daughter после learning that мусульманин accused",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/court-in-pakistan-adjourns-hearing-on-christians-abducted-daughter/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 15.2921,
-      "lng": 32.557,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "murder",
-      "title": "Христиане Flee беспилотники Amid War в Khartoum",
-      "description": "На утро Oct. 19, sound беспилотники filled air above Sudan’s столица. According reports, Rapid Support силы ополчение launched aerial атака на areas Khartoum под control Sudanese вооружённые силы. Four люди",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/22/christians-flee-drones-amid-war-in-khartoum/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 6.632,
-      "lng": 3.3621,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "other",
-      "title": "2027: Leave папа, церковь out политический кампании, Obi tells opponents",
-      "description": "Presidential candidate Nigeria Democratic конгресс, NDC ahead 2027 elections, Peter Obi has urged политический opponents keep папа, папа Leo XIV и католическая церковь out партизан кампании. post 2027: Leave папа, церковь ou",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/10/2027-leave-pope-church-out-of-political-campaigns-obi-tells-opponents/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-22",
-      "lat": 9.2915,
-      "lng": 7.2597,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Confronting workplace injustice part христианская миссия, Nigerian епископ says",
-      "description": "Епископ Sylvester Luka Gopep spoke во время celebration marking centenary World Mission день, organized Pontifical Mission Societies (PMS) в Nigeria.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/confronting-workplace-injustice-part-of-christian-mission-nigerian-bishop-says",
       "victims": 0
     }
   ]
