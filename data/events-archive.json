@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-11-29T14:39:21.424Z",
+    "lastUpdated": "2026-11-29T23:25:12.856Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-11-29",
+      "lat": -6.1614,
+      "lng": 106.9619,
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "type": "other",
+      "title": "Христиане запрещён из Home богослужение в Indonesia",
+      "description": "SURABAYA, Indonesia (утро Star News) – мусульмане в деревня в Riau провинция, Indonesia, prevented христиане из holding богослужение services приход member’s home раньше в этом месяце, sources said. small group мусульмане residents запрещён",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/11/christians-barred-from-home-worship-in-indonesia/",
+      "victims": 20
+    },
     {
       "date": "2026-11-28",
       "lat": 10.5915,
@@ -134,6 +147,19 @@
       "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
       "source": "catholicHerald",
       "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 9.1422,
+      "lng": 7.4502,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "Папа Leo XIV appoints Nigerian-born священник as первый Black Latin rite епископ в England и Wales",
+      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
       "victims": 0
     },
     {
@@ -407,6 +433,45 @@
       "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-26",
+      "lat": 8.9018,
+      "lng": 7.4329,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "kidnapping",
+      "title": "9 христиане Remain пленник после Kaduna церковь похищение",
+      "description": "Nine христиане remain в плен после боевики похищен 12 прихожане во время воскресенье церковь service в Kurmin Wali community, Chikun Local правительство Area Kaduna штат, according церковь leaders. христианин Association Nigeria (CAN),",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
+      "victims": 9
+    },
+    {
+      "date": "2026-11-26",
+      "lat": 9.121,
+      "lng": 9.4188,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "attack",
+      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
+      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-26",
+      "lat": 11.986,
+      "lng": 13.254,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "attack",
+      "title": "Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат",
+      "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
       "victims": 0
     },
     {
@@ -6440,71 +6505,6 @@
       "source": "newsapi:The Times of India",
       "url": "https://timesofindia.indiatimes.com/india/mea-condemns-deadly-church-attack-in-jordan-that-killed-eight/articleshow/135167781.cms",
       "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 28.0443,
-      "lng": 30.9352,
-      "country": "Egypt",
-      "city": "Minya",
-      "type": "arrest",
-      "title": "Suspect арестован после fire Virgin Mary церковь в Egypt’s Giza",
-      "description": "Coptic Orthodox Diocese Central Giza saidaid no one was hurt после fire was set inside церковь Virgin Mary в Giza.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/suspect-arrested-after-fire-at-virgin-mary-church-in-egypt-s-giza",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 6.5694,
-      "lng": 3.4303,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "discrimination",
-      "title": "Христианин widows в Nigeria hold fast вера as they rebuild lives после violence",
-      "description": "Hundreds христианин widows в Nigeria’s плато штат are putting their lives back together после losing husbands, homes и livelihoods violence.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/christian-widows-in-nigeria-hold-fast-to-faith-as-they-rebuild-lives-after-violence",
-      "victims": 150
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 26.7271,
-      "lng": 80.959,
-      "country": "India",
-      "city": "Uttar Pradesh",
-      "type": "murder",
-      "title": "India condemns атака на церковь в Jordan that убит 7, ранен 34",
-      "description": "India на суббота unequivocally condemned атака на церковь в Jordan's Karak governorate that left least seven люди погибшие и 34 ранен. New Delhi said it stands \"firmly\" с правительство и \"friendly люди\" Jordan в \"this diff",
-      "source": "newsapi:Business Standard",
-      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-condemns-attack-on-church-in-jordan-that-killed-7-injured-34-126102400714_1.html",
-      "victims": 7
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 26.8552,
-      "lng": 81.1365,
-      "country": "India",
-      "city": "Uttar Pradesh",
-      "type": "murder",
-      "title": "MEA condemns deadly церковь атака в Jordan that убит eight",
-      "description": "India на суббота condemned deadly атака на Greek православная церковь в Jordan that убит eight люди и ранен several others, expressing",
-      "source": "newsapi:The Times of India",
-      "url": "https://timesofindia.indiatimes.com/india/mea-condemns-deadly-church-attack-in-jordan-that-killed-eight/articleshow/135167781.cms",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 20.8488,
-      "lng": 85.2731,
-      "country": "India",
-      "city": "Odisha",
-      "type": "murder",
-      "title": "India condemns атака на церковь в Jordan that убит 7, ранен 34",
-      "description": "India на суббота unequivocally condemned атака на церковь в Jordan's Karak governorate that left least seven люди погибшие и 34 ранен. New Delhi said it stands \"firmly\" с правительство и \"friendly люди\" Jordan в \"this diff",
-      "source": "newsapi:Business Standard",
-      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-condemns-attack-on-church-in-jordan-that-killed-7-injured-34-126102400714_1.html",
-      "victims": 7
     }
   ]
 }
