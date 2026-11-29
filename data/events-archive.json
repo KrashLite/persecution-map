@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-11-29T04:10:07.239Z",
+    "lastUpdated": "2026-11-29T14:39:21.424Z",
     "totalEvents": 500
   },
   "events": [
@@ -90,6 +90,45 @@
       "lng": 3.3206,
       "country": "Nigeria",
       "city": "Lagos",
+      "type": "other",
+      "title": "Папа Leo appoints первый black Catholic епископ для England и Wales",
+      "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 36.4218,
+      "lng": 43.7899,
+      "country": "Iraq",
+      "city": "Erbil",
+      "type": "other",
+      "title": "New Catholic podcast gives southern Iraq's христиане voice",
+      "description": "“Hope Cast” has launched в город Basra share stories southern Iraq’s христиане.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 10.5288,
+      "lng": 7.3516,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "other",
+      "title": "Папа Leo XIV appoints Nigerian-born священник as первый Black Latin rite епископ в England и Wales",
+      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 9.1923,
+      "lng": 7.6899,
+      "country": "Nigeria",
+      "city": "Abuja",
       "type": "other",
       "title": "Папа Leo appoints первый black Catholic епископ для England и Wales",
       "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
@@ -200,6 +239,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
       "victims": 0
+    },
+    {
+      "date": "2026-11-27",
+      "lat": 31.5458,
+      "lng": 74.159,
+      "country": "Pakistan",
+      "city": "Lahore",
+      "type": "murder",
+      "title": "12,000 sign petition save христианин приговорён смерть для 'богохульство' в Pakistan",
+      "description": "Богохульство allegations are sometimes used settle scores against религиозный minorities в Pakistan, human rights groups have said.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/12-000-sign-petition-to-save-christian-sentenced-to-death-for-blasphemy-in-pakistan",
+      "victims": 40
     },
     {
       "date": "2026-11-26",
@@ -553,6 +605,19 @@
       "victims": 0
     },
     {
+      "date": "2026-11-25",
+      "lat": 21.1129,
+      "lng": 85.0241,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "Церковь в India mourns passing beloved архиепископ, сила для peace и reconciliation",
+      "description": "Кардинал Oswald Gracias, emeritus Mumbai, told Crux сейчас Menamparampil was “ fearless bridge-builder” who worked tirelessly для peace, reconciliation, и христианин unity. post церковь в India mourns passing beloved архиепископ, сила для",
+      "source": "crux",
+      "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
+      "victims": 0
+    },
+    {
       "date": "2026-11-24",
       "lat": 20.7742,
       "lng": 84.8743,
@@ -888,6 +953,19 @@
       "description": "Six US lawmakers have called на Egypt’s президент release Said Abdelrazek, христианин-конверт who has been задержан since июль 2025 и could face смерть penalty.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-24",
+      "lat": 12.0082,
+      "lng": 8.7806,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "other",
+      "title": "Преследуемый христиане speak power вера и forgiveness",
+      "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
       "victims": 0
     },
     {
@@ -6427,84 +6505,6 @@
       "source": "newsapi:Business Standard",
       "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-condemns-attack-on-church-in-jordan-that-killed-7-injured-34-126102400714_1.html",
       "victims": 7
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 21.1331,
-      "lng": 85.0306,
-      "country": "India",
-      "city": "Odisha",
-      "type": "murder",
-      "title": "MEA condemns deadly церковь атака в Jordan that убит eight",
-      "description": "India на суббота condemned deadly атака на Greek православная церковь в Jordan that убит eight люди и ранен several others, expressing",
-      "source": "newsapi:The Times of India",
-      "url": "https://timesofindia.indiatimes.com/india/mea-condemns-deadly-church-attack-in-jordan-that-killed-eight/articleshow/135167781.cms",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 19.1416,
-      "lng": 72.897,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "murder",
-      "title": "MEA condemns deadly церковь атака в Jordan that убит eight",
-      "description": "India на суббота condemned deadly атака на Greek православная церковь в Jordan that убит eight люди и ранен several others, expressing",
-      "source": "newsapi:The Times of India",
-      "url": "https://timesofindia.indiatimes.com/india/mea-condemns-deadly-church-attack-in-jordan-that-killed-eight/articleshow/135167781.cms",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 11.8793,
-      "lng": 13.0712,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "discrimination",
-      "title": "Христианин widows в Nigeria hold fast вера as they rebuild lives после violence",
-      "description": "Hundreds христианин widows в Nigeria’s плато штат are putting their lives back together после losing husbands, homes и livelihoods violence.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/christian-widows-in-nigeria-hold-fast-to-faith-as-they-rebuild-lives-after-violence",
-      "victims": 150
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 28.5311,
-      "lng": 77.225,
-      "country": "India",
-      "city": "Delhi",
-      "type": "murder",
-      "title": "India condemns атака на церковь в Jordan that убит 7, ранен 34",
-      "description": "India на суббота unequivocally condemned атака на церковь в Jordan's Karak governorate that left least seven люди погибшие и 34 ранен. New Delhi said it stands \"firmly\" с правительство и \"friendly люди\" Jordan в \"this diff",
-      "source": "newsapi:Business Standard",
-      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-condemns-attack-on-church-in-jordan-that-killed-7-injured-34-126102400714_1.html",
-      "victims": 7
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 19.1162,
-      "lng": 73.0854,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "attack",
-      "title": "India condemns атака на церковь в Jordan's Karak; reaffirms zero tolerance для terrorism",
-      "description": "India has condemned атака на церковь в Karak, Jordan, which occurred во время funeral. министерство External Affairs expressed condolences жертвы' семьи и wished для swift recovery для ранен. External Affairs министр S",
-      "source": "newsapi:The Times of India",
-      "url": "https://economictimes.indiatimes.com/news/india/india-condemns-attack-on-church-in-jordans-karak-reaffirms-zero-tolerance-for-terrorism/articleshow/135168635.cms",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 21.3335,
-      "lng": 81.6556,
-      "country": "India",
-      "city": "Chhattisgarh",
-      "type": "attack",
-      "title": "India condemns атака на церковь в Jordan's Karak; reaffirms zero tolerance для terrorism",
-      "description": "India has condemned атака на церковь в Karak, Jordan, which occurred во время funeral. министерство External Affairs expressed condolences жертвы' семьи и wished для swift recovery для ранен. External Affairs министр S",
-      "source": "newsapi:The Times of India",
-      "url": "https://economictimes.indiatimes.com/news/india/india-condemns-attack-on-church-in-jordans-karak-reaffirms-zero-tolerance-for-terrorism/articleshow/135168635.cms",
-      "victims": 0
     }
   ]
 }
