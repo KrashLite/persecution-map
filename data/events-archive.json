@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-11-28T23:01:22.514Z",
+    "lastUpdated": "2026-11-29T04:10:07.239Z",
     "totalEvents": 500
   },
   "events": [
@@ -64,6 +64,32 @@
       "lng": 13.0104,
       "country": "Nigeria",
       "city": "Borno",
+      "type": "other",
+      "title": "Папа Leo appoints первый black Catholic епископ для England и Wales",
+      "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 36.5108,
+      "lng": 43.0266,
+      "country": "Iraq",
+      "city": "Mosul",
+      "type": "other",
+      "title": "New Catholic podcast gives southern Iraq's христиане voice",
+      "description": "“Hope Cast” has launched в город Basra share stories southern Iraq’s христиане.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 6.5672,
+      "lng": 3.3206,
+      "country": "Nigeria",
+      "city": "Lagos",
       "type": "other",
       "title": "Папа Leo appoints первый black Catholic епископ для England и Wales",
       "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
@@ -148,6 +174,32 @@
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/12-000-sign-petition-to-save-christian-sentenced-to-death-for-blasphemy-in-pakistan",
       "victims": 40
+    },
+    {
+      "date": "2026-11-27",
+      "lat": 39.7779,
+      "lng": 116.3652,
+      "country": "China",
+      "city": "Beijing",
+      "type": "other",
+      "title": "Chinese Catholics’ voice within Vatican Theological комиссия: Interview с only Chinese женщина “папа’s Theological колледж”",
+      "description": "Born в Taipei, having come Catholicism as student Spanish language и culture во время her университет годы, сестра Maria Teresa Hu Shu Chin is религиозный Daughters Jesus, приход founded в Spain в второй half n",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/11/27/the-chinese-catholics-voice-within-the-vatican-theological-commission-interview-with-the-only-chinese-woman-at-the-popes-theological-college/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-27",
+      "lat": 20.7256,
+      "lng": 84.9129,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "Catholic alliance criticizes breakdown COP31 climate talks",
+      "description": "Summit collapse “step back,” says CIDSE, Catholic company run 14 private больницы в Australia, EWTN News correspondent в India receives media award, и more в на этой неделе’s world news roundup.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
+      "victims": 0
     },
     {
       "date": "2026-11-26",
@@ -285,6 +337,19 @@
       "lng": 7.3872,
       "country": "Nigeria",
       "city": "Kaduna",
+      "type": "attack",
+      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
+      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-26",
+      "lat": 11.9532,
+      "lng": 8.6913,
+      "country": "Nigeria",
+      "city": "Kano",
       "type": "attack",
       "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
       "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
@@ -810,6 +875,19 @@
       "description": "19-год-old христианский фермер, Jesse понедельник, lost one his hands после suspected пастухи фулани атакован three young мужчины working на their farmland в Rewienku деревня, Miango район, Bassa Local правительство Area плато штат, на понедельник, Nov.",
       "source": "persecution",
       "url": "https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-24",
+      "lat": 30.0462,
+      "lng": 31.4437,
+      "country": "Egypt",
+      "city": "Cairo",
+      "type": "murder",
+      "title": "Calls для Egypt release христианин-конверт facing смертный приговор",
+      "description": "Six US lawmakers have called на Egypt’s президент release Said Abdelrazek, христианин-конверт who has been задержан since июль 2025 и could face смерть penalty.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
       "victims": 0
     },
     {
@@ -6426,84 +6504,6 @@
       "description": "India has condemned атака на церковь в Karak, Jordan, which occurred во время funeral. министерство External Affairs expressed condolences жертвы' семьи и wished для swift recovery для ранен. External Affairs министр S",
       "source": "newsapi:The Times of India",
       "url": "https://economictimes.indiatimes.com/news/india/india-condemns-attack-on-church-in-jordans-karak-reaffirms-zero-tolerance-for-terrorism/articleshow/135168635.cms",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 29.9468,
-      "lng": 31.0398,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "arrest",
-      "title": "Suspect арестован после fire Virgin Mary церковь в Egypt’s Giza",
-      "description": "Coptic Orthodox Diocese Central Giza saidaid no one was hurt после fire was set inside церковь Virgin Mary в Giza.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/suspect-arrested-after-fire-at-virgin-mary-church-in-egypt-s-giza",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 10.4092,
-      "lng": 7.2091,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "discrimination",
-      "title": "Христианин widows в Nigeria hold fast вера as they rebuild lives после violence",
-      "description": "Hundreds христианин widows в Nigeria’s плато штат are putting their lives back together после losing husbands, homes и livelihoods violence.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/christian-widows-in-nigeria-hold-fast-to-faith-as-they-rebuild-lives-after-violence",
-      "victims": 150
-    },
-    {
-      "date": "2026-10-23",
-      "lat": 15.5654,
-      "lng": 32.3884,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "arrest",
-      "title": "Update: Amin Ismail Released из тюрьма",
-      "description": "Для more than год, Amin Ismail sat в Kobar тюрьма в Khartoum — one Sudan’s harshest facilities. He was not there для any crime he had committed. He was there because he is son пастор Ismail Azzaz, faithful церковь leader who однажды re",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/23/update-amin-ismail-released-from-prison/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-23",
-      "lat": 13.6844,
-      "lng": 1.8825,
-      "country": "Niger",
-      "city": "Niamey",
-      "type": "other",
-      "title": "Niger revives христианский паломниквек exercise",
-      "description": "Niger штат правительство has revived христианский паломниквек exercise для 2026, more than ten годы после it was stopped due economic испытания. Read More: https://punchng.com/niger-revives-христианин-паломничество-exercise/",
-      "source": "punchng",
-      "url": "https://punchng.com/niger-revives-christian-pilgrimage-exercise/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-23",
-      "lat": 4.5592,
-      "lng": 18.7121,
-      "country": "Central African Republic",
-      "city": "Bangui",
-      "type": "murder",
-      "title": "Leo XIV carries St. Óscar Romero с him",
-      "description": "Папа Leo XIV carries holy card St. Óscar Romero around с him, along с третий-class relic saint, whom he entrusts himself daily. That’s what архиепископ José Luis Escobar San Salvador, президент Salvadoran Episcopal Conf",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/10/23/leo-xiv-carries-st-oscar-romero-with-him/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-23",
-      "lat": 9.1463,
-      "lng": 9.4638,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "other",
-      "title": "GIDEON OLAJIDE (1930-2026): tribute beloved церковь father",
-      "description": "Prof. Jacob Kehinde Olupona passing Rt. Revd. Gideon Isaac Oladipo Olajide, retired епископ Diocese Ibadan (Anglican причастие), marks end эра для церковь Nigeria. I extend my heartfelt condolences his семья",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/10/gideon-olajide-1930-2026-a-tribute-to-a-beloved-church-father/",
       "victims": 0
     }
   ]
