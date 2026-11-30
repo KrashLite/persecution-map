@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-11-30T04:44:08.537Z",
+    "lastUpdated": "2026-11-30T17:33:40.529Z",
     "totalEvents": 500
   },
   "events": [
@@ -20,6 +20,32 @@
       "victims": 0
     },
     {
+      "date": "2026-11-30",
+      "lat": 26.8052,
+      "lng": 80.9551,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "attack",
+      "title": "Христиане избит в India угрожали с высылка",
+      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "lat": 10.4095,
+      "lng": 7.6428,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "other",
+      "title": "Папа Leo XIV Appoints Nigerian-Born священник As первый Black Latin Rite епископ в England и Wales",
+      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
+      "source": "nationalCatholicRegister",
+      "url": "https://www.ncregister.com/cna/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "victims": 0
+    },
+    {
       "date": "2026-11-29",
       "lat": -6.1614,
       "lng": 106.9619,
@@ -31,6 +57,19 @@
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/11/christians-barred-from-home-worship-in-indonesia/",
       "victims": 20
+    },
+    {
+      "date": "2026-11-29",
+      "lat": 25.1094,
+      "lng": 67.1443,
+      "country": "Pakistan",
+      "city": "Karachi",
+      "type": "murder",
+      "title": "Христианин приговорён смерть workplace conversation в Pakistan as US group fights save him",
+      "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
+      "victims": 0
     },
     {
       "date": "2026-11-28",
@@ -189,6 +228,19 @@
       "victims": 0
     },
     {
+      "date": "2026-11-28",
+      "lat": 12.0173,
+      "lng": 8.358,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "other",
+      "title": "Папа Leo appoints первый black Catholic епископ для England и Wales",
+      "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales",
+      "victims": 0
+    },
+    {
       "date": "2026-11-27",
       "lat": 33.8135,
       "lng": 72.9882,
@@ -304,6 +356,32 @@
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/12-000-sign-petition-to-save-christian-sentenced-to-death-for-blasphemy-in-pakistan",
       "victims": 40
+    },
+    {
+      "date": "2026-11-27",
+      "lat": 23.2797,
+      "lng": 113.9583,
+      "country": "China",
+      "city": "Guangdong",
+      "type": "other",
+      "title": "Chinese Catholics’ voice within Vatican Theological комиссия: Interview с only Chinese женщина “папа’s Theological колледж”",
+      "description": "Born в Taipei, having come Catholicism as student Spanish language и culture во время her университет годы, сестра Maria Teresa Hu Shu Chin is религиозный Daughters Jesus, приход founded в Spain в второй half n",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/11/27/the-chinese-catholics-voice-within-the-vatican-theological-commission-interview-with-the-only-chinese-woman-at-the-popes-theological-college/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-27",
+      "lat": 26.8937,
+      "lng": 80.7834,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "other",
+      "title": "Catholic alliance criticizes breakdown COP31 climate talks",
+      "description": "Summit collapse “step back,” says CIDSE, Catholic company run 14 private больницы в Australia, EWTN News correspondent в India receives media award, и more в на этой неделе’s world news roundup.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
+      "victims": 0
     },
     {
       "date": "2026-11-26",
@@ -745,6 +823,19 @@
       "description": "Кардинал Oswald Gracias, emeritus Mumbai, told Crux сейчас Menamparampil was “ fearless bridge-builder” who worked tirelessly для peace, reconciliation, и христианин unity. post церковь в India mourns passing beloved архиепископ, сила для",
       "source": "crux",
       "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-25",
+      "lat": 26.8725,
+      "lng": 81.1177,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "discrimination",
+      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
+      "description": "Церковь в India’s eastern штат Odisha was снесён под supervision правительство власти день после its owner reported that villagers had разгромлен building, raising fresh concerns о treatment христианские меньшинства",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/25/church-demolished-in-indias-odisha-state-after-mob-attack/",
       "victims": 0
     },
     {
@@ -6413,97 +6504,6 @@
       "description": "Speaking Aid церковь в Need, епископ Emmanuel Bishay Egypt’s Coptic Catholic Eparchy Luxor said that relations between Catholic и православные церкви are good.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/africa/what-the-catholic-church-in-egypt-is-doing-to-keep-youths-attached-to-their-faith",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 29.9196,
-      "lng": 31.2513,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "arrest",
-      "title": "Rights group urges immediate release 6 христиане задержан TikTok video в Egypt",
-      "description": "Alliance Defending Freedom has urged Egyptian власти free six young христиане после they posted TikTok video that власти considered наступление ислам.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/rights-group-urges-immediate-release-of-6-christians-detained-over-tiktok-video-in-egypt",
-      "victims": 6
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 29.4838,
-      "lng": 32.8821,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "arrest",
-      "title": "Rights Group Urges Immediate Release 6 христиане задержан Tiktok Video в Egypt",
-      "description": "Alliance Defending Freedom has urged Egyptian власти free six young христиане после they posted TikTok video that власти considered наступление ислам.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/cna/egypt-christians",
-      "victims": 6
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 30.2301,
-      "lng": 31.39,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "other",
-      "title": "What католическая церковь в Egypt is doing keep молодёжь attached their вера",
-      "description": "Speaking Aid церковь в Need, епископ Emmanuel Bishay Egypt’s Coptic Catholic Eparchy Luxor said that relations between Catholic и православные церкви are good.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/what-the-catholic-church-in-egypt-is-doing-to-keep-youths-attached-to-their-faith",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 34.8706,
-      "lng": 36.466,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "attack",
-      "title": "Христианин деревня атакован в Syria",
-      "description": "Predominantly христианин деревня в Syria is calling для “security, justice, и accountability,” as one священник wrote на Facebook. Al-Suqaylabiyah has experienced its второй атака в six месяцы из its predominantly мусульманин neighbor, Al-Qalaa (Qa",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/24/christian-village-attacked-in-syria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 36.2725,
-      "lng": 37.297,
-      "country": "Syria",
-      "city": "Aleppo",
-      "type": "attack",
-      "title": "Христианин деревня атакован в Syria",
-      "description": "Predominantly христианин деревня в Syria is calling для “security, justice, и accountability,” as one священник wrote на Facebook. Al-Suqaylabiyah has experienced its второй атака в six месяцы из its predominantly мусульманин neighbor, Al-Qalaa (Qa",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/24/christian-village-attacked-in-syria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 4.499,
-      "lng": 18.5574,
-      "country": "Central African Republic",
-      "city": "Bangui",
-      "type": "discrimination",
-      "title": "Священники’ generosity inspires big donor для New Zealand project",
-      "description": "В июль 2026, New Zealand Diocese Christchurch revealed designs для new Cathedral Blessed таинство. country’s первый cathedral be built из ground up в more than век will be raised в place 1905 original ca",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/10/24/priests-generosity-inspires-big-donor-for-new-zealand-project/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-24",
-      "lat": 33.7506,
-      "lng": 36.2235,
-      "country": "Syria",
-      "city": "Damascus",
-      "type": "attack",
-      "title": "Христианин деревня атакован в Syria",
-      "description": "Predominantly христианин деревня в Syria is calling для “security, justice, и accountability,” as one священник wrote на Facebook. Al-Suqaylabiyah has experienced its второй атака в six месяцы из its predominantly мусульманин neighbor, Al-Qalaa (Qa",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/24/christian-village-attacked-in-syria/",
       "victims": 0
     }
   ]
