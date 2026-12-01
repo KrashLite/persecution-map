@@ -2,10 +2,62 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-11-30T17:33:40.529Z",
+    "lastUpdated": "2026-12-01T07:58:47.893Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-01",
+      "lat": 9.3786,
+      "lng": 9.4664,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "murder",
+      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
+      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 26.714,
+      "lng": 80.8338,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "other",
+      "title": "Mother Mary Statue осквернён в Central India",
+      "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 28.5109,
+      "lng": 76.9639,
+      "country": "India",
+      "city": "Delhi",
+      "type": "discrimination",
+      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
+      "description": "Bhatra said Harijan removed building после receiving notice. Kotpad полиция also stated that Harijan carried out снос. However, Harijan disputed that account, saying he was pressured arrange machinery и is seeking legal advi",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/11/30/church-demolished-in-indias-odisha-state-after-mob-attack/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 21.0001,
+      "lng": 105.748,
+      "country": "Vietnam",
+      "city": "Hanoi",
+      "type": "attack",
+      "title": "Vietnam War veteran священник, 73, атакован в Western Sydney",
+      "description": "Fr Huy Viet Nguyen SJ was reportedly kicked и stomped на repeatedly пока walking в Mount Druitt",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/vietnam-war-veteran-priest-73-attacked-in-western-sydney",
+      "victims": 0
+    },
     {
       "date": "2026-11-30",
       "lat": 12.2331,
@@ -46,6 +98,45 @@
       "victims": 0
     },
     {
+      "date": "2026-11-30",
+      "lat": 19.1483,
+      "lng": 72.7683,
+      "country": "India",
+      "city": "Mumbai",
+      "type": "attack",
+      "title": "Христиане избит в India угрожали с высылка",
+      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "lat": 6.699,
+      "lng": 3.5136,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Папа Leo XIV Appoints Nigerian-Born священник As первый Black Latin Rite епископ в England и Wales",
+      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
+      "source": "nationalCatholicRegister",
+      "url": "https://www.ncregister.com/cna/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "lat": 24.6495,
+      "lng": 66.8888,
+      "country": "Pakistan",
+      "city": "Karachi",
+      "type": "arrest",
+      "title": "Pakistan провинция Harshen богохульство Law",
+      "description": "На Nov. 24, Pakistan’s Punjab Provincial собрание labeled existing penalty для богохульство “insufficient.” сейчас it is increasing приговор’s severity. Section 298- Penal Code demands that those who insult Prophet Muhammad or other re",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/30/pakistan-province-to-harshen-blasphemy-law/",
+      "victims": 0
+    },
+    {
       "date": "2026-11-29",
       "lat": -6.1614,
       "lng": 106.9619,
@@ -69,6 +160,19 @@
       "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "lat": 6.2825,
+      "lng": 3.3674,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
+      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
       "victims": 0
     },
     {
@@ -238,6 +342,19 @@
       "description": "Canon Benedict Koledoye, Nigerian-born священник who has ministered в Wales since 2011, is be ordained епископ St David’s Cathedral в Cardiff в февраль 2027",
       "source": "catholicHerald",
       "url": "https://thecatholicherald.com/article/pope-leo-appoints-first-black-catholic-bishop-for-england-and-wales",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-28",
+      "lat": 35.3672,
+      "lng": 44.4578,
+      "country": "Iraq",
+      "city": "Kirkuk",
+      "type": "other",
+      "title": "New Catholic podcast gives southern Iraq’s христиане voice",
+      "description": "“Hope Cast” has launched в город Basra share stories southern Iraq’s христиане.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
       "victims": 0
     },
     {
@@ -6387,123 +6504,6 @@
       "description": "Толпа атакован христианин teen после he attempted help girl being преследуемый group мужчины на воскресенье, Aug. 16, в Nasrat Colony, community с sizeable христианское население в Ajnianwala, Sheikhupura, Pakistan. post Young Christ",
       "source": "zenit",
       "url": "https://zenit.org/2026/10/26/young-christian-who-recovered-from-an-attack-by-a-mob-that-was-harassing-a-woman-forgives-his-attackers/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 11.813,
-      "lng": 13.0074,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "Пасторы’ heavenly tales spark earthly row",
-      "description": "Claims some Nigerian пасторы, including Apostle Arome Osayi, visiting heaven и seeing Jesus have divided христианские лидеры, sparking row. Read More: https://punchng.com/пасторы-heavenly-tales-spark-earthly-row/",
-      "source": "punchng",
-      "url": "https://punchng.com/pastors-heavenly-tales-spark-earthly-row/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 15.3569,
-      "lng": 44.1385,
-      "country": "Yemen",
-      "city": "Sanaa",
-      "type": "attack",
-      "title": "Yemen is key funding hub для Исламское государство атаки на христиане - report",
-      "description": "Report warns that христиане are seen as particular target Исламское государство.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/yemen-is-key-funding-hub-for-islamic-state-attacks-on-christians-report",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 34.7133,
-      "lng": 69.1874,
-      "country": "Afghanistan",
-      "city": "Kabul",
-      "type": "discrimination",
-      "title": "Afghanistan's первый dedicated христианин TV channel launches despite Талибан ограничения",
-      "description": "Mozhda TV, which its founders describe as первый Afghan христианин television channel, began broadcasting суббота, Oct. 24, as церковь leaders, mission partners и Afghan верующие gathered mark its launch.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/afghanistan-s-first-dedicated-christian-tv-channel-launches-despite-taliban-restrictions",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 29.1302,
-      "lng": 33.1643,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "other",
-      "title": "What католическая церковь в Egypt is doing keep молодёжь attached their вера",
-      "description": "Speaking Aid церковь в Need, епископ Emmanuel Bishay Egypt’s Coptic Catholic Eparchy Luxor said that relations between Catholic и православные церкви are good.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/what-the-catholic-church-in-egypt-is-doing-to-keep-youths-attached-to-their-faith",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 31.3944,
-      "lng": 30.0556,
-      "country": "Egypt",
-      "city": "Alexandria",
-      "type": "arrest",
-      "title": "Rights group urges immediate release 6 христиане задержан TikTok video в Egypt",
-      "description": "Alliance Defending Freedom has urged Egyptian власти free six young христиане после they posted TikTok video that власти considered наступление ислам.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/rights-group-urges-immediate-release-of-6-christians-detained-over-tiktok-video-in-egypt",
-      "victims": 6
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 15.1609,
-      "lng": 44.2427,
-      "country": "Yemen",
-      "city": "Sanaa",
-      "type": "murder",
-      "title": "Папа appeals для peace в Yemen",
-      "description": "Папа also prayed для жертвы deadly terror атака Greek православная церковь на прошлой неделе в Jordan. post папа appeals для peace в Yemen appeared первый на Crux.",
-      "source": "crux",
-      "url": "https://cruxnow.com/vatican/2026/10/pope-appeals-for-peace-in-yemen/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 28.09,
-      "lng": 30.6563,
-      "country": "Egypt",
-      "city": "Minya",
-      "type": "other",
-      "title": "What католическая церковь в Egypt is doing keep молодёжь attached their вера",
-      "description": "Speaking Aid церковь в Need, епископ Emmanuel Bishay Egypt’s Coptic Catholic Eparchy Luxor said that relations between Catholic и православные церкви are good.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/what-the-catholic-church-in-egypt-is-doing-to-keep-youths-attached-to-their-faith",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 28.1709,
-      "lng": 30.8469,
-      "country": "Egypt",
-      "city": "Minya",
-      "type": "arrest",
-      "title": "Rights Group Urges Immediate Release 6 христиане задержан Tiktok Video в Egypt",
-      "description": "Alliance Defending Freedom has urged Egyptian власти free six young христиане после they posted TikTok video that власти considered наступление ислам.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/cna/egypt-christians",
-      "victims": 6
-    },
-    {
-      "date": "2026-10-25",
-      "lat": 31.4473,
-      "lng": 30.1523,
-      "country": "Egypt",
-      "city": "Alexandria",
-      "type": "other",
-      "title": "What католическая церковь в Egypt is doing keep молодёжь attached their вера",
-      "description": "Speaking Aid церковь в Need, епископ Emmanuel Bishay Egypt’s Coptic Catholic Eparchy Luxor said that relations between Catholic и православные церкви are good.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/what-the-catholic-church-in-egypt-is-doing-to-keep-youths-attached-to-their-faith",
       "victims": 0
     }
   ]
