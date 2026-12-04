@@ -2,10 +2,49 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-04T09:20:17.033Z",
+    "lastUpdated": "2026-12-04T19:58:28.391Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-04",
+      "lat": 29.6226,
+      "lng": 52.6087,
+      "country": "Iran",
+      "city": "Shiraz",
+      "type": "arrest",
+      "title": "Madagascar issues international арест warrants для ex-президент, ex-PM",
+      "description": "Madagascar has issued international арест warrants для ex-президент Andry Rajoelina и ex-PM христианин Ntsay five Boeing 777s transferred Iran. Read More: https://punchng.com/madagascar-issues-international-арест-warrants-для-ex-президент",
+      "source": "punchng",
+      "url": "https://punchng.com/madagascar-issues-international-arrest-warrants-for-ex-president-ex-pm/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-04",
+      "lat": 34.6685,
+      "lng": 36.9282,
+      "country": "Syria",
+      "city": "Homs",
+      "type": "other",
+      "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
+      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-04",
+      "lat": -26.1409,
+      "lng": 32.4061,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "murder",
+      "title": "Two обезглавлен исламисты в Mozambique для being христианин",
+      "description": "Исламский боевики have been leading insurgency since 2017.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/two-beheaded-by-islamists-in-mozambique-for-being-christian",
+      "victims": 0
+    },
     {
       "date": "2026-12-03",
       "lat": 28.8335,
@@ -56,6 +95,19 @@
       "description": "As war с Iran entered its девятый месяц – с 21 American troops погибшие и 865 ранен Pentagon’s own count в октябрь – Pete Hegseth, на ноябрь 17, gathered troops inside his департамент богослужение God War. Idaho пастор Doug Wils",
       "source": "newsapi:Antiwar.com",
       "url": "https://original.antiwar.com/pieter-j-friedrich/2026/12/02/break-the-teeth-of-the-ungodly-pete-hegseths-holy-war/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "lat": 27.0665,
+      "lng": 81.1517,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "arrest",
+      "title": "India’s Anti-обращение Laws Continue Fuel Crackdown на христианин богослужение",
+      "description": "Ten христиане, including four женщины, were арестован и заключён в India’s northern штат Uttar Pradesh, India’s most populous штат, после полиция raided house молитва meeting, accusing group attempting convert economically disadvantaged",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/03/indias-anti-conversion-laws-continue-to-fuel-crackdown-on-christian-worship/",
       "victims": 0
     },
     {
@@ -342,6 +394,19 @@
       "description": "Catholic священник из Indiana hopped в open-world game Minecraft испытание himself live out церковь teaching в virtual world — и share вера в process.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 11.5861,
+      "lng": 13.3447,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
+      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
       "victims": 0
     },
     {
@@ -6439,71 +6504,6 @@
       "description": "ABUJA, Nigeria (христианин Daily International–утро Star News) – Receiving large требование выкупа в прошлом месяце, пастор в northeastern Nigeria learned that his wife и daughter, пропавший без вести since ноябрь 2025, were похищен исламский террористы, sou",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/10/official-help-sought-to-recover-pastors-wife-daughter-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 6.7072,
-      "lng": 3.5543,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "attack",
-      "title": "Плато христианские лидеры Question военные Response атаки",
-      "description": "Христианские лидеры representing indigenous молодёжь organizations в Nigeria’s плато штат have accused security власти failing adequately protect vulnerable communities из armed атаки, calling для investigations в alleged security la",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/plateau-christian-leaders-question-military-response-to-attacks/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 33.6376,
-      "lng": 73.1954,
-      "country": "Pakistan",
-      "city": "Islamabad",
-      "type": "murder",
-      "title": "‘Constant угроза из extremism’: брат Shahbaz Bhatti tells Crux сейчас plight Pakistan христиане",
-      "description": "Брат Pakistani Catholic политик убит экстремисты has lifted lid на life в Pakisan для христиане и религиозный minorities, saying they live под constant угроза исламский extremism.",
-      "source": "crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/10/constant-threat-from-extremism-brother-of-shahbaz-bhatti-tells-crux-now-of-plight-of-pakistan-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 9.2622,
-      "lng": 38.6373,
-      "country": "Ethiopia",
-      "city": "Addis Ababa",
-      "type": "murder",
-      "title": "Атаки kill least 60 Orthodox христиане в Ethiopia, церковь says",
-      "description": "Two атаки в Ethiopia’s Oromia регион убит least 60 Orthodox христиане, country’s православная церковь said, urging власти protect гражданские и bring those responsible justice. post атаки kill least 60 Orthodox христиане",
-      "source": "crux",
-      "url": "https://cruxnow.com/ap/2026/10/attacks-kill-at-least-60-orthodox-christians-in-ethiopia-church-says/",
-      "victims": 60
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 23.476,
-      "lng": 113.963,
-      "country": "China",
-      "city": "Guangdong",
-      "type": "arrest",
-      "title": "Пастор Jin’s Release Does Not End China’s гонение христиане",
-      "description": "Release раньше в этом году пастор Ezra Jin Mingri после nine месяцы в Chinese задержание marked significant victory для религиозный freedom защитники, but it has done little change circumstances facing христиане who refuse submit",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/27/pastor-jins-release-does-not-end-chinas-persecution-of-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 30.1511,
-      "lng": 31.0119,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "arrest",
-      "title": "Власти в Egypt Hold христианин Incommunicado",
-      "description": "LONDON (утро Star News) – власти в Egypt арестован Coptic христианин в этом месяце для Facebook posts criticizing вынужден исламский education non-мусульмане, пока six young Copts задержан TikTok video have been ordered released. Egyptian S",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/authorities-in-egypt-hold-christian-incommunidado/",
       "victims": 0
     }
   ]
