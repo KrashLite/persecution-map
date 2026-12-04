@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-03T13:57:58.764Z",
+    "lastUpdated": "2026-12-04T09:20:17.033Z",
     "totalEvents": 500
   },
   "events": [
@@ -33,6 +33,32 @@
       "victims": 0
     },
     {
+      "date": "2026-12-03",
+      "lat": 2.037,
+      "lng": 45.4754,
+      "country": "Somalia",
+      "city": "Mogadishu",
+      "type": "other",
+      "title": "New христианин в Somalia Loses семья, Home",
+      "description": "NAIROBI, Kenya (утро Star News) – new христианин в Somalia lost his wife, five дети и home после area мусульмане learned в прошлом месяце that he had accepted Christ, sources said. Abdul Mohammed, 40, put his вера в Christ на Nov. 2 в Dhobley, L",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "lat": 35.6389,
+      "lng": 51.3933,
+      "country": "Iran",
+      "city": "Tehran",
+      "type": "murder",
+      "title": "‘Break Teeth Ungodly’: Pete Hegseth’s Holy War",
+      "description": "As war с Iran entered its девятый месяц – с 21 American troops погибшие и 865 ранен Pentagon’s own count в октябрь – Pete Hegseth, на ноябрь 17, gathered troops inside his департамент богослужение God War. Idaho пастор Doug Wils",
+      "source": "newsapi:Antiwar.com",
+      "url": "https://original.antiwar.com/pieter-j-friedrich/2026/12/02/break-the-teeth-of-the-ungodly-pete-hegseths-holy-war/",
+      "victims": 0
+    },
+    {
       "date": "2026-12-02",
       "lat": 34.6005,
       "lng": 36.6824,
@@ -56,6 +82,19 @@
       "description": "Holy See Press офис announced на декабрь 1, 2026, that папа Leo XIV will celebrate месса Rome’s Basilica Our Lady Guadalupe и St. Philip Martyr на декабрь 12, feast patroness Americas. для past 15 годы, папы",
       "source": "aleteia",
       "url": "https://aleteia.org/2026/12/02/pope-leo-to-honor-our-lady-of-guadalupe-at-romes-mexican-basilica/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-02",
+      "lat": 36.1472,
+      "lng": 37.086,
+      "country": "Syria",
+      "city": "Aleppo",
+      "type": "attack",
+      "title": "Церковь атака highlights different responses violence against христиане Jordan и Syria",
+      "description": "Месяц после Karak церковь атака в Jordan, there’s been stark contrast в response из each country.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/church-attack-highlights-different-responses-to-violence-against-christians-by-jordan-and-syria",
       "victims": 0
     },
     {
@@ -254,6 +293,58 @@
       "victims": 0
     },
     {
+      "date": "2026-12-01",
+      "lat": 9.1315,
+      "lng": 7.386,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "murder",
+      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
+      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 19.0553,
+      "lng": 73.0305,
+      "country": "India",
+      "city": "Mumbai",
+      "type": "other",
+      "title": "Mother Mary Statue осквернён в Central India",
+      "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 24.6531,
+      "lng": 67.2126,
+      "country": "Pakistan",
+      "city": "Karachi",
+      "type": "murder",
+      "title": "Христианин приговорён смерть в Pakistan для 'saying his dad knows someone who cursed Muhammad's name'",
+      "description": "Shahzad Masih was working as больница cleaner когда colleague reported him для insulting ислам.",
+      "source": "newsapi:Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16335043/Christian-sentenced-death-Pakistan-blasphemy-Muhammad.html",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 26.8205,
+      "lng": 81.1171,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "other",
+      "title": "‘Minecraft священник’ evangelizes living canon law в virtual world",
+      "description": "Catholic священник из Indiana hopped в open-world game Minecraft испытание himself live out церковь teaching в virtual world — и share вера в process.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
+      "victims": 0
+    },
+    {
       "date": "2026-11-30",
       "lat": 12.2331,
       "lng": 8.7135,
@@ -358,6 +449,19 @@
       "victims": 0
     },
     {
+      "date": "2026-11-30",
+      "lat": 33.6706,
+      "lng": 73.1738,
+      "country": "Pakistan",
+      "city": "Islamabad",
+      "type": "arrest",
+      "title": "Pakistan провинция Harshen богохульство Law",
+      "description": "На Nov. 24, Pakistan’s Punjab Provincial собрание labeled existing penalty для богохульство “insufficient.” сейчас it is increasing приговор’s severity. Section 298- Penal Code demands that those who insult Prophet Muhammad or other re",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/11/30/pakistan-province-to-harshen-blasphemy-law/",
+      "victims": 0
+    },
+    {
       "date": "2026-11-29",
       "lat": -6.1614,
       "lng": 106.9619,
@@ -446,6 +550,19 @@
       "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "lat": 10.4261,
+      "lng": 7.6347,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "other",
+      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
+      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
       "victims": 0
     },
     {
@@ -6387,123 +6504,6 @@
       "description": "LONDON (утро Star News) – власти в Egypt арестован Coptic христианин в этом месяце для Facebook posts criticizing вынужден исламский education non-мусульмане, пока six young Copts задержан TikTok video have been ordered released. Egyptian S",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/10/authorities-in-egypt-hold-christian-incommunidado/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 9.0087,
-      "lng": 38.8853,
-      "country": "Ethiopia",
-      "city": "Addis Ababa",
-      "type": "murder",
-      "title": "Ethiopian православная церковь condemns убийства в Oromia as Catholic епископы call для reconciliation",
-      "description": "Catholic епископы в Ethiopia have joined leaders Ethiopian Orthodox Tewahedo церковь в condemning deadly атаки на христиане в Oromia Regional штат.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/ethiopian-orthodox-church-condemns-killings-in-oromia-as-catholic-bishops-call-for",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": -6.1504,
-      "lng": 106.8437,
-      "country": "Indonesia",
-      "city": "Jakarta",
-      "type": "other",
-      "title": "Церковь Obtains Permit после 12 годы",
-      "description": "Пастор “Andi” и his wife can finally breathe sigh relief; their 12-год struggle secure place богослужение в Indonesia is finally paying off. пастор Andi ранее faced оппозиция из locals когда attempting hold services для his con",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/27/church-obtains-permit-after-12-years/",
-      "victims": 30
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 11.8713,
-      "lng": 8.4429,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "other",
-      "title": "Seminarian training kicks off в Nigeria combat sexual и gender-based violence",
-      "description": "Initiative aims reach least 1,000 seminarians prepare them recognize different forms насилие, support выжившие, и promote safer communities в their future pastoral министерство.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/seminarian-training-kicks-off-in-nigeria-to-combat-sexual-and-gender-based-violence",
-      "victims": 1
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 39.8073,
-      "lng": 116.4906,
-      "country": "China",
-      "city": "Beijing",
-      "type": "arrest",
-      "title": "Пастор Jin’s Release Does Not End China’s гонение христиане",
-      "description": "Release раньше в этом году пастор Ezra Jin Mingri после nine месяцы в Chinese задержание marked significant victory для религиозный freedom защитники, but it has done little change circumstances facing христиане who refuse submit",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/27/pastor-jins-release-does-not-end-chinas-persecution-of-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 29.4237,
-      "lng": 33.1777,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "arrest",
-      "title": "Власти в Egypt Hold христианин Incommunicado",
-      "description": "LONDON (утро Star News) – власти в Egypt арестован Coptic христианин в этом месяце для Facebook posts criticizing вынужден исламский education non-мусульмане, пока six young Copts задержан TikTok video have been ordered released. Egyptian S",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/authorities-in-egypt-hold-christian-incommunidado/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 34.1466,
-      "lng": 71.4605,
-      "country": "Pakistan",
-      "city": "Peshawar",
-      "type": "murder",
-      "title": "‘Constant угроза из extremism’: брат Shahbaz Bhatti tells Crux сейчас plight Pakistan христиане",
-      "description": "Брат Pakistani Catholic политик убит экстремисты has lifted lid на life в Pakisan для христиане и религиозный minorities, saying they live под constant угроза исламский extremism.",
-      "source": "crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/10/constant-threat-from-extremism-brother-of-shahbaz-bhatti-tells-crux-now-of-plight-of-pakistan-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 9.0474,
-      "lng": 7.5702,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Seminarian training kicks off в Nigeria combat sexual и gender-based violence",
-      "description": "Initiative aims reach least 1,000 seminarians prepare them recognize different forms насилие, support выжившие, и promote safer communities в their future pastoral министерство.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/seminarian-training-kicks-off-in-nigeria-to-combat-sexual-and-gender-based-violence",
-      "victims": 1
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 43.7432,
-      "lng": 87.4249,
-      "country": "China",
-      "city": "Xinjiang",
-      "type": "arrest",
-      "title": "Пастор Jin’s Release Does Not End China’s гонение христиане",
-      "description": "Release раньше в этом году пастор Ezra Jin Mingri после nine месяцы в Chinese задержание marked significant victory для религиозный freedom защитники, but it has done little change circumstances facing христиане who refuse submit",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/27/pastor-jins-release-does-not-end-chinas-persecution-of-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lat": 18.9262,
-      "lng": 72.7588,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "discrimination",
-      "title": "Христиане Rendered Homeless в Chhattisgarh’s Tribal Belt",
-      "description": "В southern Chhattisgarh’s tribal belt, localized community disputes религиозный adherence have быстро escalated в severe civil rights violations и вынужден перемещение, в which христианские семьи are being forcibly выселен из their homes,",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/27/christians-rendered-homeless-in-chhattisgarhs-tribal-belt/",
       "victims": 0
     }
   ]
