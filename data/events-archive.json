@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-05T04:53:17.632Z",
+    "lastUpdated": "2026-12-05T14:47:48.286Z",
     "totalEvents": 500
   },
   "events": [
@@ -30,6 +30,19 @@
       "description": "Bone fragment разрушен в октябрь was not among main relics beloved saint рано церковь, и 780th anniversary his annual festival will be celebrated на Dec. 5.",
       "source": "nationalCatholicRegister",
       "url": "https://www.ncregister.com/features/tadie-st-nicholas-procession",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 36.4335,
+      "lng": 37.0496,
+      "country": "Syria",
+      "city": "Aleppo",
+      "type": "other",
+      "title": "Папа Leo XIV Accepts Removal Syriac и Armenian Catholic патриархи",
+      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
+      "source": "nationalCatholicRegister",
+      "url": "https://www.ncregister.com/cna/pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
       "victims": 0
     },
     {
@@ -82,6 +95,19 @@
       "description": "Исламский боевики have been leading insurgency since 2017.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/two-beheaded-by-islamists-in-mozambique-for-being-christian",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-04",
+      "lat": 33.6241,
+      "lng": 36.1948,
+      "country": "Syria",
+      "city": "Damascus",
+      "type": "other",
+      "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
+      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
       "victims": 0
     },
     {
@@ -488,6 +514,32 @@
       "victims": 0
     },
     {
+      "date": "2026-12-01",
+      "lat": 28.8663,
+      "lng": 77.1616,
+      "country": "India",
+      "city": "Delhi",
+      "type": "other",
+      "title": "Mother Mary Statue осквернён в Central India",
+      "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 33.9643,
+      "lng": 71.3557,
+      "country": "Pakistan",
+      "city": "Peshawar",
+      "type": "murder",
+      "title": "Христианин приговорён смерть в Pakistan для 'saying his dad knows someone who cursed Muhammad's name'",
+      "description": "Shahzad Masih was working as больница cleaner когда colleague reported him для insulting ислам.",
+      "source": "newsapi:Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16335043/Christian-sentenced-death-Pakistan-blasphemy-Muhammad.html",
+      "victims": 0
+    },
+    {
       "date": "2026-11-30",
       "lat": 12.2331,
       "lng": 8.7135,
@@ -618,6 +670,19 @@
       "victims": 0
     },
     {
+      "date": "2026-11-30",
+      "lat": 28.9363,
+      "lng": 77.2061,
+      "country": "India",
+      "city": "Delhi",
+      "type": "attack",
+      "title": "Христиане избит в India угрожали с высылка",
+      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
+      "victims": 0
+    },
+    {
       "date": "2026-11-29",
       "lat": -6.1614,
       "lng": 106.9619,
@@ -719,6 +784,19 @@
       "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "lat": 34.0388,
+      "lng": 71.3703,
+      "country": "Pakistan",
+      "city": "Peshawar",
+      "type": "murder",
+      "title": "Христианин приговорён смерть workplace conversation в Pakistan as US group fights save him",
+      "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
       "victims": 0
     },
     {
@@ -6426,84 +6504,6 @@
       "description": "Coptic researcher urges caution as религиозный contempt cases persist в Egypt.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/middle-east/coptic-youths-freed-after-video-sparks-accusations-of-insulting-islam",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 12.0581,
-      "lng": 13.0056,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "kidnapping",
-      "title": "Чиновник Help Sought Recover пастор’s Wife, Daughter в Nigeria",
-      "description": "ABUJA, Nigeria (христианин Daily International–утро Star News) – Receiving large требование выкупа в прошлом месяце, пастор в northeastern Nigeria learned that his wife и daughter, пропавший без вести since ноябрь 2025, were похищен исламский террористы, sou",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/official-help-sought-to-recover-pastors-wife-daughter-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 9.4029,
-      "lng": 9.7552,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "murder",
-      "title": "Боевики kill 36-год-old мужчина, injure пастор в fresh плато атака",
-      "description": "Боевики have убит 36-год-old мужчина, ранен пастор и left another человек пропавший без вести в атака на Lamor community в Pushit район Mangu Local правительство Area плато штат. post боевики kill 36-год-old мужчина, injure пастор в fresh Pl",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/10/gunmen-kill-36-year-old-man-injure-pastor-in-fresh-plateau-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 29.8866,
-      "lng": 31.2878,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "other",
-      "title": "Coptic молодёжь freed после video sparks accusations insulting ислам",
-      "description": "Coptic researcher urges caution as религиозный contempt cases persist в Egypt.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/middle-east/coptic-youths-freed-after-video-sparks-accusations-of-insulting-islam",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 34.5819,
-      "lng": 36.6888,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "murder",
-      "title": "Jordan strikes Syria после церковь резня: Seven гражданские погибшие в retaliatory рейды",
-      "description": "Jordan launched retaliatory airstrikes в southern Syria на понедельник, targeting alleged террорист sites linked октябрь 23 церковь атака that убит nine mourners в Karak. Syrian чиновники reported seven гражданские убит, including three дети",
-      "source": "newsapi:Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-10-28-jordan-strikes-syria-after-church-massacre.html",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 31.2366,
-      "lng": 30.14,
-      "country": "Egypt",
-      "city": "Alexandria",
-      "type": "other",
-      "title": "Coptic молодёжь freed после video sparks accusations insulting ислам",
-      "description": "Coptic researcher urges caution as религиозный contempt cases persist в Egypt.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/middle-east/coptic-youths-freed-after-video-sparks-accusations-of-insulting-islam",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 33.3938,
-      "lng": 36.4842,
-      "country": "Syria",
-      "city": "Damascus",
-      "type": "murder",
-      "title": "Jordan strikes Syria после церковь резня: Seven гражданские погибшие в retaliatory рейды",
-      "description": "Jordan launched retaliatory airstrikes в southern Syria на понедельник, targeting alleged террорист sites linked октябрь 23 церковь атака that убит nine mourners в Karak. Syrian чиновники reported seven гражданские убит, including three дети",
-      "source": "newsapi:Naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-10-28-jordan-strikes-syria-after-church-massacre.html",
       "victims": 0
     }
   ]
