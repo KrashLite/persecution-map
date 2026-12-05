@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-05T14:47:48.286Z",
+    "lastUpdated": "2026-12-05T23:31:30.839Z",
     "totalEvents": 500
   },
   "events": [
@@ -43,6 +43,19 @@
       "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
       "source": "nationalCatholicRegister",
       "url": "https://www.ncregister.com/cna/pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 33.4001,
+      "lng": 36.2301,
+      "country": "Syria",
+      "city": "Damascus",
+      "type": "other",
+      "title": "Католическая церковь в Syria calls для national unity amid concerns sectarianism и exclusion",
+      "description": "Церковь чиновники held meetings с представители legislative и executive branches правительство discuss христианин-мусульманин relations, among other issues.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
       "victims": 0
     },
     {
@@ -103,6 +116,19 @@
       "lng": 36.1948,
       "country": "Syria",
       "city": "Damascus",
+      "type": "other",
+      "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
+      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-04",
+      "lat": 36.1414,
+      "lng": 37.3783,
+      "country": "Syria",
+      "city": "Aleppo",
       "type": "other",
       "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
       "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
@@ -194,6 +220,32 @@
       "lng": 59.6491,
       "country": "Iran",
       "city": "Mashhad",
+      "type": "murder",
+      "title": "‘Break Teeth Ungodly’: Pete Hegseth’s Holy War",
+      "description": "As war с Iran entered its девятый месяц – с 21 American troops погибшие и 865 ранен Pentagon’s own count в октябрь – Pete Hegseth, на ноябрь 17, gathered troops inside his департамент богослужение God War. Idaho пастор Doug Wils",
+      "source": "newsapi:Antiwar.com",
+      "url": "https://original.antiwar.com/pieter-j-friedrich/2026/12/02/break-the-teeth-of-the-ungodly-pete-hegseths-holy-war/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "lat": 18.933,
+      "lng": 72.6827,
+      "country": "India",
+      "city": "Mumbai",
+      "type": "arrest",
+      "title": "India’s Anti-обращение Laws Continue Fuel Crackdown на христианин богослужение",
+      "description": "Ten христиане, including four женщины, were арестован и заключён в India’s northern штат Uttar Pradesh, India’s most populous штат, после полиция raided house молитва meeting, accusing group attempting convert economically disadvantaged",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/03/indias-anti-conversion-laws-continue-to-fuel-crackdown-on-christian-worship/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "lat": 29.4057,
+      "lng": 52.6221,
+      "country": "Iran",
+      "city": "Shiraz",
       "type": "murder",
       "title": "‘Break Teeth Ungodly’: Pete Hegseth’s Holy War",
       "description": "As war с Iran entered its девятый месяц – с 21 American troops погибшие и 865 ранен Pentagon’s own count в октябрь – Pete Hegseth, на ноябрь 17, gathered troops inside his департамент богослужение God War. Idaho пастор Doug Wils",
@@ -797,6 +849,19 @@
       "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-29",
+      "lat": 8.884,
+      "lng": 7.367,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
+      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
       "victims": 0
     },
     {
@@ -6440,71 +6505,6 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/10/28/massacre-in-oromia-the-church-mourns-as-violence-claims-dozens-of-orthodox-believers/",
       "victims": 14
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 6.6894,
-      "lng": 3.5784,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "kidnapping",
-      "title": "Чиновник Help Sought Recover пастор’s Wife, Daughter в Nigeria",
-      "description": "ABUJA, Nigeria (христианин Daily International–утро Star News) – Receiving large требование выкупа в прошлом месяце, пастор в northeastern Nigeria learned that his wife и daughter, пропавший без вести since ноябрь 2025, were похищен исламский террористы, sou",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/10/official-help-sought-to-recover-pastors-wife-daughter-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 9.2029,
-      "lng": 7.6432,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Oluremi Tinubu urges церкви promote dignity",
-      "description": "Первый Lady Oluremi Tinubu has called на церковь в Nigeria take active responsibility для building cohesive communities и promoting human dignity. Read More: https://punchng.com/oluremi-tinubu-urges-церкви--promote-dignity/",
-      "source": "punchng",
-      "url": "https://punchng.com/oluremi-tinubu-urges-churches-to-promote-dignity/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 10.7133,
-      "lng": 7.3658,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "attack",
-      "title": "Плато христианские лидеры Question военные Response атаки",
-      "description": "Христианские лидеры representing indigenous молодёжь organizations в Nigeria’s плато штат have accused security власти failing adequately protect vulnerable communities из armed атаки, calling для investigations в alleged security la",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/plateau-christian-leaders-question-military-response-to-attacks/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 10.6999,
-      "lng": 7.2901,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "murder",
-      "title": "Боевики kill 36-год-old мужчина, injure пастор в fresh плато атака",
-      "description": "Боевики have убит 36-год-old мужчина, ранен пастор и left another человек пропавший без вести в атака на Lamor community в Pushit район Mangu Local правительство Area плато штат. post боевики kill 36-год-old мужчина, injure пастор в fresh Pl",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/10/gunmen-kill-36-year-old-man-injure-pastor-in-fresh-plateau-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 29.2806,
-      "lng": 32.9992,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "other",
-      "title": "Coptic молодёжь freed после video sparks accusations insulting ислам",
-      "description": "Coptic researcher urges caution as религиозный contempt cases persist в Egypt.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/middle-east/coptic-youths-freed-after-video-sparks-accusations-of-insulting-islam",
-      "victims": 0
     }
   ]
 }
