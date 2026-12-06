@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-06T14:46:31.985Z",
+    "lastUpdated": "2026-12-06T23:41:37.903Z",
     "totalEvents": 500
   },
   "events": [
@@ -17,6 +17,19 @@
       "description": "Anxiety, healing и hope top Nigerians’ YouVersion Библия searches, as Nigeria ranks третий globally в daily app engagement и Lagos hub opens. Read More: https://punchng.com/anxiety-healing-hope-top-nigerians-Библия-searches/",
       "source": "punchng",
       "url": "https://punchng.com/anxiety-healing-hope-top-nigerians-bible-searches/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-06",
+      "lat": 4.6184,
+      "lng": 18.6731,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "murder",
+      "title": "US армия carries out Nidal Hasan’s казнь Fort Hood",
+      "description": "Former армия major was приговорён смерть для 2009 Fort Hood стрельба. Catholic leaders, including архиепископ для военные Services, had opposed казнь и urged Catholic personnel seek exemption из participating",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood",
       "victims": 0
     },
     {
@@ -90,6 +103,19 @@
       "lng": 30.134,
       "country": "Egypt",
       "city": "Alexandria",
+      "type": "murder",
+      "title": "EXCLUSIVE: христианин-конверт faces possible казнь в Egypt as US lawmakers demand his freedom",
+      "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 28.1986,
+      "lng": 30.8667,
+      "country": "Egypt",
+      "city": "Minya",
       "type": "murder",
       "title": "EXCLUSIVE: христианин-конверт faces possible казнь в Egypt as US lawmakers demand his freedom",
       "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
@@ -6478,32 +6504,6 @@
       "description": "Женщина center case testified that she had chosen христианство her own free will и had not been вынужден convert. Dawa reportedly told суд she had only advised женщина и asked для leniency до sentencing. post",
       "source": "zenit",
       "url": "https://zenit.org/2026/10/29/christian-mother-sentenced-to-14-years-in-prison-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-29",
-      "lat": 10.4807,
-      "lng": 7.3115,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "arrest",
-      "title": "Христианин Mother приговорён 14 годы в тюрьма в Nigeria",
-      "description": "Женщина center case testified that she had chosen христианство her own free will и had not been вынужден convert. Dawa reportedly told суд she had only advised женщина и asked для leniency до sentencing. post",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/10/29/christian-mother-sentenced-to-14-years-in-prison-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 12.0337,
-      "lng": 8.4768,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "attack",
-      "title": "Плато христианские лидеры Question военные Response атаки",
-      "description": "Христианские лидеры representing indigenous молодёжь organizations в Nigeria’s плато штат have accused security власти failing adequately protect vulnerable communities из armed атаки, calling для investigations в alleged security la",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/plateau-christian-leaders-question-military-response-to-attacks/",
       "victims": 0
     }
   ]
