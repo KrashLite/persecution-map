@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-05T23:31:30.839Z",
+    "lastUpdated": "2026-12-06T04:30:01.278Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-06",
+      "lat": 9.3105,
+      "lng": 9.6975,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "other",
+      "title": "Anxiety, healing, hope top Nigerians’ Библия searches",
+      "description": "Anxiety, healing и hope top Nigerians’ YouVersion Библия searches, as Nigeria ranks третий globally в daily app engagement и Lagos hub opens. Read More: https://punchng.com/anxiety-healing-hope-top-nigerians-Библия-searches/",
+      "source": "punchng",
+      "url": "https://punchng.com/anxiety-healing-hope-top-nigerians-bible-searches/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
     {
       "date": "2026-12-05",
       "lat": 33.3837,
@@ -56,6 +69,19 @@
       "description": "Церковь чиновники held meetings с представители legislative и executive branches правительство discuss христианин-мусульманин relations, among other issues.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 30.1599,
+      "lng": 31.4235,
+      "country": "Egypt",
+      "city": "Cairo",
+      "type": "murder",
+      "title": "EXCLUSIVE: христианин-конверт faces possible казнь в Egypt as US lawmakers demand his freedom",
+      "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
       "victims": 0
     },
     {
@@ -246,6 +272,19 @@
       "lng": 52.6221,
       "country": "Iran",
       "city": "Shiraz",
+      "type": "murder",
+      "title": "‘Break Teeth Ungodly’: Pete Hegseth’s Holy War",
+      "description": "As war с Iran entered its девятый месяц – с 21 American troops погибшие и 865 ранен Pentagon’s own count в октябрь – Pete Hegseth, на ноябрь 17, gathered troops inside his департамент богослужение God War. Idaho пастор Doug Wils",
+      "source": "newsapi:Antiwar.com",
+      "url": "https://original.antiwar.com/pieter-j-friedrich/2026/12/02/break-the-teeth-of-the-ungodly-pete-hegseths-holy-war/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-03",
+      "lat": 32.7024,
+      "lng": 51.4706,
+      "country": "Iran",
+      "city": "Isfahan",
       "type": "murder",
       "title": "‘Break Teeth Ungodly’: Pete Hegseth’s Holy War",
       "description": "As war с Iran entered its девятый месяц – с 21 American troops погибшие и 865 ранен Pentagon’s own count в октябрь – Pete Hegseth, на ноябрь 17, gathered troops inside his департамент богослужение God War. Idaho пастор Doug Wils",
@@ -727,6 +766,19 @@
       "lng": 77.2061,
       "country": "India",
       "city": "Delhi",
+      "type": "attack",
+      "title": "Христиане избит в India угрожали с высылка",
+      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
+      "victims": 0
+    },
+    {
+      "date": "2026-11-30",
+      "lat": 21.1188,
+      "lng": 84.9086,
+      "country": "India",
+      "city": "Odisha",
       "type": "attack",
       "title": "Христиане избит в India угрожали с высылка",
       "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
@@ -6453,58 +6505,6 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/10/28/plateau-christian-leaders-question-military-response-to-attacks/",
       "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 8.9332,
-      "lng": 38.6701,
-      "country": "Ethiopia",
-      "city": "Addis Ababa",
-      "type": "murder",
-      "title": "More than 60 убит в атаки на Ethiopian христиане, православная церковь says",
-      "description": "Дети were reportedly among погибшие as семьи fled violence в Oromia.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/more-than-60-killed-in-attacks-on-ethiopian-christians-orthodox-church-says",
-      "victims": 60
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 11.6362,
-      "lng": 13.2797,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "attack",
-      "title": "Плато христианские лидеры Question военные Response атаки",
-      "description": "Христианские лидеры representing indigenous молодёжь organizations в Nigeria’s плато штат have accused security власти failing adequately protect vulnerable communities из armed атаки, calling для investigations в alleged security la",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/plateau-christian-leaders-question-military-response-to-attacks/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 8.7959,
-      "lng": 38.9165,
-      "country": "Ethiopia",
-      "city": "Addis Ababa",
-      "type": "murder",
-      "title": "60 Orthodox христиане убит в Ethiopia",
-      "description": "Least 60 Orthodox христиане were убит во время two recent атаки в Ethiopia’s Oromia регион. According Ethiopian Orthodox Tewahedo церковь’s Holy Synod, 14 люди were убит на Oct. 20 в Merti район, и additional 46 were kille",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/60-orthodox-christians-killed-in-ethiopia/",
-      "victims": 14
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 8.8954,
-      "lng": 38.6698,
-      "country": "Ethiopia",
-      "city": "Addis Ababa",
-      "type": "murder",
-      "title": "Резня в Oromia: церковь Mourns as Violence Claims Dozens Orthodox верующие",
-      "description": "Ethiopian Orthodox Tewahedo церковь has issued solemn call для justice и protection после least 60 its faithful were убит в two brutal атаки в Oromia регион. According церковь, 14 люди lost their lives в Merti район",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/massacre-in-oromia-the-church-mourns-as-violence-claims-dozens-of-orthodox-believers/",
-      "victims": 14
     }
   ]
 }
