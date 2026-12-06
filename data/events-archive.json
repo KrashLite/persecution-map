@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-06T04:30:01.278Z",
+    "lastUpdated": "2026-12-06T14:46:31.985Z",
     "totalEvents": 500
   },
   "events": [
@@ -77,6 +77,19 @@
       "lng": 31.4235,
       "country": "Egypt",
       "city": "Cairo",
+      "type": "murder",
+      "title": "EXCLUSIVE: христианин-конверт faces possible казнь в Egypt as US lawmakers demand his freedom",
+      "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 31.4002,
+      "lng": 30.134,
+      "country": "Egypt",
+      "city": "Alexandria",
       "type": "murder",
       "title": "EXCLUSIVE: христианин-конверт faces possible казнь в Egypt as US lawmakers demand his freedom",
       "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
@@ -6486,19 +6499,6 @@
       "lng": 8.4768,
       "country": "Nigeria",
       "city": "Kano",
-      "type": "attack",
-      "title": "Плато христианские лидеры Question военные Response атаки",
-      "description": "Христианские лидеры representing indigenous молодёжь organizations в Nigeria’s плато штат have accused security власти failing adequately protect vulnerable communities из armed атаки, calling для investigations в alleged security la",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/28/plateau-christian-leaders-question-military-response-to-attacks/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-28",
-      "lat": 8.9566,
-      "lng": 7.2809,
-      "country": "Nigeria",
-      "city": "Abuja",
       "type": "attack",
       "title": "Плато христианские лидеры Question военные Response атаки",
       "description": "Христианские лидеры representing indigenous молодёжь organizations в Nigeria’s плато штат have accused security власти failing adequately protect vulnerable communities из armed атаки, calling для investigations в alleged security la",
