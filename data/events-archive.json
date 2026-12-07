@@ -2,10 +2,36 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-06T23:41:37.903Z",
+    "lastUpdated": "2026-12-07T04:50:52.679Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-07",
+      "lat": 11.7601,
+      "lng": 13.1238,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Боевики kill least 80, mostly христиане, в house--house атаки в Nigeria's плато штат",
+      "description": "Local leaders say least 80 люди, most them христиане, were убит в three дни атаки на Berom деревни. Some report up 100 смерти.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state",
+      "victims": 80
+    },
+    {
+      "date": "2026-12-07",
+      "lat": 12.2081,
+      "lng": 8.6228,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "murder",
+      "title": "Боевики Kill Least 80, Mostly христиане, в House--House атаки в Nigeria's плато штат",
+      "description": "Local leaders say least 80 люди, most them христиане, were убит в three дни атаки на Berom деревни. Some report up 100 смерти.",
+      "source": "nationalCatholicRegister",
+      "url": "https://www.ncregister.com/cna/nigeria-attacks-christians",
+      "victims": 80
+    },
     {
       "date": "2026-12-06",
       "lat": 9.3105,
@@ -121,6 +147,32 @@
       "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 34.792,
+      "lng": 36.4876,
+      "country": "Syria",
+      "city": "Homs",
+      "type": "other",
+      "title": "Католическая церковь в Syria calls для national unity amid concerns sectarianism и exclusion",
+      "description": "Церковь чиновники held meetings с представители legislative и executive branches правительство discuss христианин-мусульманин relations, among other issues.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-05",
+      "lat": 34.9778,
+      "lng": 36.5617,
+      "country": "Syria",
+      "city": "Homs",
+      "type": "other",
+      "title": "Папа Leo XIV Accepts Removal Syriac и Armenian Catholic патриархи",
+      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
+      "source": "nationalCatholicRegister",
+      "url": "https://www.ncregister.com/cna/pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
       "victims": 0
     },
     {
@@ -667,6 +719,19 @@
       "description": "Shahzad Masih was working as больница cleaner когда colleague reported him для insulting ислам.",
       "source": "newsapi:Dailymail.com",
       "url": "https://www.dailymail.com/news/article-16335043/Christian-sentenced-death-Pakistan-blasphemy-Muhammad.html",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-01",
+      "lat": 21.1628,
+      "lng": 84.8555,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "Mother Mary Statue осквернён в Central India",
+      "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
       "victims": 0
     },
     {
@@ -6439,71 +6504,6 @@
       "description": "As Chinese коммунист Party publicly enforced политический discipline within its ranks its annual party gathering на этой неделе, независимый религиозный organizations continue experience ever-tightening ограничения на their activities. China’s 20th",
       "source": "persecution",
       "url": "https://persecution.org/2026/10/29/chinas-drive-for-party-discipline-underscores-threat-to-independent-churches/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-29",
-      "lat": 30.9668,
-      "lng": 29.8288,
-      "country": "Egypt",
-      "city": "Alexandria",
-      "type": "arrest",
-      "title": "Egypt urged drop обвинения against six христиане TikTok video",
-      "description": "Egypt releases six young христиане заключён TikTok video but обвинения remain",
-      "source": "catholicHerald",
-      "url": "https://thecatholicherald.com/article/egypt-urged-to-drop-charges-against-six-christians-over-tiktok-video",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-29",
-      "lat": 9.1324,
-      "lng": 7.5419,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "arrest",
-      "title": "Христианин Mother приговорён 14 годы в тюрьма в Nigeria",
-      "description": "Женщина center case testified that she had chosen христианство her own free will и had not been вынужден convert. Dawa reportedly told суд she had only advised женщина и asked для leniency до sentencing. post",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/10/29/christian-mother-sentenced-to-14-years-in-prison-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-29",
-      "lat": 6.7416,
-      "lng": 3.4611,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "arrest",
-      "title": "Христианин Mother приговорён 14 годы в тюрьма в Nigeria",
-      "description": "Женщина center case testified that she had chosen христианство her own free will и had not been вынужден convert. Dawa reportedly told суд she had only advised женщина и asked для leniency до sentencing. post",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/10/29/christian-mother-sentenced-to-14-years-in-prison-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-29",
-      "lat": 36.1061,
-      "lng": 37.194,
-      "country": "Syria",
-      "city": "Aleppo",
-      "type": "murder",
-      "title": "Священник Found убит Inside Home",
-      "description": "Father Samir Daou, Syriac Maronite священник, was found убит his home в деревня Ain Jrain в Lebanon’s Jbeil район. Daou’s phone signal reportedly went undetected around 1 p.m. на среда. после his reported disappearance, search o",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/10/29/priest-found-murdered-inside-home/",
-      "victims": 0
-    },
-    {
-      "date": "2026-10-29",
-      "lat": 12.1036,
-      "lng": 8.3666,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "arrest",
-      "title": "Христианин Mother приговорён 14 годы в тюрьма в Nigeria",
-      "description": "Женщина center case testified that she had chosen христианство her own free will и had not been вынужден convert. Dawa reportedly told суд she had only advised женщина и asked для leniency до sentencing. post",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/10/29/christian-mother-sentenced-to-14-years-in-prison-in-nigeria/",
       "victims": 0
     }
   ]
