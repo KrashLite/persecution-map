@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-12T12:39:07.381Z",
+    "lastUpdated": "2026-12-13T07:08:12.741Z",
     "totalEvents": 500
   },
   "events": [
@@ -43,6 +43,19 @@
       "description": "Parish священник says thieves вынужден two oak doors с crowbars и carried off armored tabernacle too heavy для one мужчина. полиция have named no suspects.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/middle-east/polish-bishop-orders-prayers-of-reparation-after-blessed-sacrament-stolen-from-village-church",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-12",
+      "lat": 6.4646,
+      "lng": 3.5372,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Nigeria turns US для help с endemic violence against христиане",
+      "description": "US has expressed its willingness support Nigeria в combating armed исламист groups accused targeting христиане, following fresh wave deadly violence в country’s Middle Belt регион.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/nigeria-turns-to-us-for-help-with-endemic-violence-against-christians",
       "victims": 0
     },
     {
@@ -137,6 +150,45 @@
       "victims": 0
     },
     {
+      "date": "2026-12-11",
+      "lat": 11.9243,
+      "lng": 13.1645,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "attack",
+      "title": "Атаки на Nigerian христиане pricking EU’s conscience – Lawmaker",
+      "description": "Slovenian MEP Matej Tonin says атаки на Nigerian христиане are pricking EU’s conscience, as 30 MEPs push для stronger action на религиозный freed Read More: https://punchng.com/атаки-на-nigerian-христиане-pricking-eus-conscience-lawmake",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/attacks-on-nigerian-christians-pricking-eus-conscience-lawmaker/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-11",
+      "lat": 9.3082,
+      "lng": 7.6085,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "attack",
+      "title": "African христианские лидеры issue urgent appeal Trump as гонение exposes deeper угрозы",
+      "description": "African религиозный leaders urge sustained Trump administration pressure as Nigeria seeks U.S. help against исламист боевики targeting христиане.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/world/african-christian-leaders-issue-urgent-appeal-trump-persecution-exposes-deeper-threats",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-11",
+      "lat": -1.4067,
+      "lng": 36.8892,
+      "country": "Kenya",
+      "city": "Nairobi",
+      "type": "other",
+      "title": "Irish священник who taught generations миссионеры в Kenya dies 90",
+      "description": "Irish священник devoted missions в Kenya dies; епископы в Philippines prohibit use phones месса; Marian statue разгромлен в Belgium снова; и more в на этой неделе’s round up world news.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90",
+      "victims": 0
+    },
+    {
       "date": "2026-12-10",
       "lat": 33.4381,
       "lng": 72.9733,
@@ -173,6 +225,19 @@
       "description": "LAHORE, Pakistan (христианин Daily International–утро Star News) – Khyber Pakhtunkhwa, Pakistan’s only провинция where girls can legally marry 16, is set raise its minimum marriage век 18 под draft ordinance в усилие protect agai",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-10",
+      "lat": 21.163,
+      "lng": 84.9989,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "India: Anti-христианин Violence на Rise",
+      "description": "Click expand Image Members христианская община take part в молитва rally protest spread hatred и гонение религиозный верующие в Kolkata, India, ноябрь 5, 2026. © 2026 Rupak De Chowdhuri/NurPhoto",
+      "source": "newsapi:Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise",
       "victims": 0
     },
     {
@@ -382,6 +447,19 @@
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/slaughter-of-over-100-christians-in-nigeria-prompts-urgent-calls-for-protection-over-christmas",
       "victims": 100
+    },
+    {
+      "date": "2026-12-09",
+      "lat": 6.3943,
+      "lng": 3.366,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Nigeria’s плато штат резня Leaves More Than 130 погибшие as христиане Face Renewed Wave атаки",
+      "description": "Нападения, which unfolded between декабрь 2 и 5 across nearly dozen communities south Jos, were among deadliest recent episodes в регион that has endured годы insecurity. post Nigeria’s плато штат резня Leaves More Tha",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/12/09/nigerias-plateau-state-massacre-leaves-more-than-130-dead-as-christians-face-renewed-wave-of-attacks/",
+      "victims": 130
     },
     {
       "date": "2026-12-08",
@@ -655,6 +733,45 @@
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/world/nigerian-president-warned-unpredictable-trump-g20-attacks-christians-mount",
       "victims": 90
+    },
+    {
+      "date": "2026-12-08",
+      "lat": 11.903,
+      "lng": 13.2117,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Nigerian президент warned 'unpredictable' Trump G20 as атаки на христиане mount",
+      "description": "Nigerian президент Bola Tinubu was warned Trump's tongue \"can be unpredictable\" до their первый G20 meeting, as CSW reports 90 убит в плато штат.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/world/nigerian-president-warned-unpredictable-trump-g20-attacks-christians-mount",
+      "victims": 90
+    },
+    {
+      "date": "2026-12-08",
+      "lat": 9.3664,
+      "lng": 9.7393,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "attack",
+      "title": "U.S. штат департамент condemns резня 130 Nigerian христиане",
+      "description": "Боевики зарезан more than 130 люди в coordinated атаки against христианские общины в Nigeria. As U.S. demands accountability, problem only continues worsen.",
+      "source": "newsapi:Ewtnnews.com",
+      "url": "https://www.ewtnnews.com/world/us/state-department-condemns-advent-slaughter-of-over-130-nigerian-christians",
+      "victims": 130
+    },
+    {
+      "date": "2026-12-08",
+      "lat": 8.904,
+      "lng": 7.5981,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "discrimination",
+      "title": "Плато убийства: US lawmaker urges stronger protection as toll reaches 106",
+      "description": "US lawmaker Mark Harris urges Nigeria protect христиане as плато убийства toll в Barkin Ladi rises 106, с 10,000 лица перемещён. Read More: https://punchng.com/плато-убийства-us-lawmaker-urges-stronger-protection-as-toll-r",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/plateau-killings-us-lawmaker-urges-stronger-protection-as-toll-reaches-106/",
+      "victims": 0
     },
     {
       "date": "2026-12-07",
@@ -1214,6 +1331,32 @@
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/at-least-80-killed-in-three-days-of-attacks-in-nigeria-s-plateau-state",
       "victims": 80
+    },
+    {
+      "date": "2026-12-07",
+      "lat": 12.0834,
+      "lng": 8.6825,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "murder",
+      "title": "Джихадист массовое убийство Nigeria христиане Goes на as World Looks Away",
+      "description": "More than 80 христиане were убит across выходные в последний wave атаки на деревни в Nigeria's central плато штат carried out suspected фулани джихадист исламисты. post джихадист массовое убийство Nigeria христиане Goes на as W",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/12/07/jihadist-mass-murder-of-nigeria-christians-goes-on-as-world-looks-away/",
+      "victims": 80
+    },
+    {
+      "date": "2026-12-07",
+      "lat": 9.1594,
+      "lng": 9.2764,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "murder",
+      "title": "Christmastime резня: 98 погибшие, 2,000+ Homes разрушен в Nigeria фулани террорист ‘боевики’ атаки",
+      "description": "Unidentified thugs suspected being associated с фулани джихадист террористы штурмован multiple деревни на этой неделеend в Nigeria’s central плато штат, убийство least 98 люди и destroying thousands homes и церкви. post Christmast",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/africa/2026/12/07/christmastime-massacre-98-dead-2000-homes-destroyed-in-nigeria-fulani-terrorist-gunmen-attacks/",
+      "victims": 98
     },
     {
       "date": "2026-12-06",
@@ -6361,149 +6504,6 @@
       "description": "Formal handover ceremony took place Monastery Servant God и Martyr Gabriel Danbo в Ankawa, predominantly христианин район Erbil.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/middle-east/chaldean-monks-return-historic-manuscripts-to-iraqi-archdiocese-after-more-than-50-years",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-08",
-      "lat": 33.2993,
-      "lng": 44.6129,
-      "country": "Iraq",
-      "city": "Baghdad",
-      "type": "other",
-      "title": "Chaldean монахи Return Historic Manuscripts Iraqi Archdiocese после More Than 50 годы",
-      "description": "Formal handover ceremony took place Monastery Servant God и Martyr Gabriel Danbo в Ankawa, predominantly христианин район Erbil.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/cna/aci-mena-chaldean-monks-return-manuscripts",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-08",
-      "lat": 35.9693,
-      "lng": 43.8404,
-      "country": "Iraq",
-      "city": "Erbil",
-      "type": "other",
-      "title": "Chaldean монахи return historic manuscripts Iraqi archdiocese после more than 50 годы",
-      "description": "Formal handover ceremony took place Monastery Servant God и Martyr Gabriel Danbo в Ankawa, predominantly христианин район Erbil.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/middle-east/chaldean-monks-return-historic-manuscripts-to-iraqi-archdiocese-after-more-than-50-years",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 11.7751,
-      "lng": 13.1204,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "Пасторы’ marital woes spark divorce debate",
-      "description": "Remarriage пастор Jimmy Odukoya has reignited debate на divorce among Nigerian пасторы, с many prominent clerics’ failed marriages examined. Read More: https://punchng.com/пасторы-marital-woes-spark-divorce-debate/",
-      "source": "punchng",
-      "url": "https://punchng.com/pastors-marital-woes-spark-divorce-debate/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 12.1386,
-      "lng": 8.4836,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "other",
-      "title": "2027: CAN seeks reinstatement removed Kaduna monarchs",
-      "description": "Ibrahim Hassan-Wuyo христианин Association Nigeria (CAN) в Chikun Local правительство Area Kaduna штат has appealed губернатор Uba Sani reinstate traditional rulers removed во время administration former губернатор Nasir El-Rufai. T",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/11/2027-can-seeks-reinstatement-of-removed-kaduna-monarchs/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 15.4044,
-      "lng": 32.3271,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "other",
-      "title": "South Sudanese церкви work для peace as tensions mount",
-      "description": "South Sudan is world's youngest sovereign nation.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/south-sudanese-churches-work-for-peace-as-tensions-mount",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 9.1901,
-      "lng": 9.606,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "other",
-      "title": "Help vulnerable Nigerians, ex-Akwa Ibom первый Lady urges христианки",
-      "description": "Former первый Lady Akwa Ibom штат, Dr Martha Udom-Emmanuel, has urged христианки, particularly female министры, demonstrate exemplary character reaching out vulnerable люди и young Nigerians в need guidance, love и hope.",
-      "source": "punchng",
-      "url": "https://punchng.com/help-vulnerable-nigerians-ex-akwa-ibom-first-lady-urges-christian-women/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 39.7886,
-      "lng": 116.5021,
-      "country": "China",
-      "city": "Beijing",
-      "type": "discrimination",
-      "title": "Leo XIV gives his 1st address церковь в China",
-      "description": "Папа Leo XIV called для церковь в China that is fully rooted в its culture пока remaining united с Rome, в video message shown на ноябрь 5, 2026, conference в Rome marking centenary рукоположение первый Chinese епископы",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/07/leo-xiv-gives-his-1st-address-to-church-in-china/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 43.93,
-      "lng": 87.5199,
-      "country": "China",
-      "city": "Xinjiang",
-      "type": "discrimination",
-      "title": "Leo XIV gives his 1st address церковь в China",
-      "description": "Папа Leo XIV called для церковь в China that is fully rooted в its culture пока remaining united с Rome, в video message shown на ноябрь 5, 2026, conference в Rome marking centenary рукоположение первый Chinese епископы",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/07/leo-xiv-gives-his-1st-address-to-church-in-china/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 31.0024,
-      "lng": 121.5776,
-      "country": "China",
-      "city": "Shanghai",
-      "type": "discrimination",
-      "title": "Leo XIV gives his 1st address церковь в China",
-      "description": "Папа Leo XIV called для церковь в China that is fully rooted в its culture пока remaining united с Rome, в video message shown на ноябрь 5, 2026, conference в Rome marking centenary рукоположение первый Chinese епископы",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/07/leo-xiv-gives-his-1st-address-to-church-in-china/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-07",
-      "lat": 23.6268,
-      "lng": 113.545,
-      "country": "China",
-      "city": "Guangdong",
-      "type": "discrimination",
-      "title": "Leo XIV gives his 1st address церковь в China",
-      "description": "Папа Leo XIV called для церковь в China that is fully rooted в its culture пока remaining united с Rome, в video message shown на ноябрь 5, 2026, conference в Rome marking centenary рукоположение первый Chinese епископы",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/07/leo-xiv-gives-his-1st-address-to-church-in-china/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-06",
-      "lat": 29.9019,
-      "lng": 31.3816,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "murder",
-      "title": "Egyptian христианский мученикed в Libya",
-      "description": "В рано октябрь, 20-год-old Coptic христианин was похищен и убит hands Исламское государство group. Milad Malak lived в Sebarbay, Egypt, и served as церковь диакон local Coptic церковь. However, because country’s econom",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/06/egyptian-christian-martyred-in-libya/",
       "victims": 0
     }
   ]
