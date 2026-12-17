@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-17T11:59:28.966Z",
+    "lastUpdated": "2026-12-17T17:36:25.845Z",
     "totalEvents": 500
   },
   "events": [
@@ -30,6 +30,45 @@
       "description": "Recent bloodshed в плато штат и history атаки во время христианин festivals have highlighted need для preventative action avert further loss life.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 24.6911,
+      "lng": 67.1664,
+      "country": "Pakistan",
+      "city": "Karachi",
+      "type": "murder",
+      "title": "Христианин Entrapped в богохульство Case Acquitted в Pakistan",
+      "description": "LAHORE, Pakistan (христианин Daily International–утро Star News) – суд в Pakistan на четверг (Dec. 17) acquitted христианин who spent four годы в тюрьма facing possible смертный приговор после he was falsely accused sharing blasphemous i",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 9.0609,
+      "lng": 7.5902,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "attack",
+      "title": "Nigeria faces calls prevent further атаки на христиане Рождество",
+      "description": "Recent bloodshed в плато штат и history атаки во время христианин festivals have highlighted need для preventative action avert further loss life.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 23.1914,
+      "lng": -82.2131,
+      "country": "Cuba",
+      "city": "Havana",
+      "type": "arrest",
+      "title": "Holy See helps secure new prisoner pardons в Cuba",
+      "description": "На декабрь 15, 2026, Cuban правительство announced that президент Miguel Díaz-Canel would pardon 709 prisoners following год negotiations с Holy See. Several политический prisoners are among beneficiaries, according human rights mo",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/17/holy-see-helps-secure-new-prisoner-pardons-in-cuba/",
       "victims": 0
     },
     {
@@ -148,6 +187,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
       "victims": 150
+    },
+    {
+      "date": "2026-12-16",
+      "lat": 44.0382,
+      "lng": 87.8449,
+      "country": "China",
+      "city": "Xinjiang",
+      "type": "murder",
+      "title": "Папа prays для жертвы China earthquake",
+      "description": "My thoughts go люди affected devastating earthquake that struck последний понедельник в Chinese провинции Gansu и Ningxia. I pray для жертвы и ранен; I express my solidarity с those who are страдания и my encourageme",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/16/pope-prays-for-victims-of-china-earthquake/",
+      "victims": 60
     },
     {
       "date": "2026-12-15",
@@ -290,6 +342,19 @@
       "description": "Catholic епископы’ conference has asked Karnataka’s губернатор sign bill repealing штат’s 2022 law. оппозиция Bharatiya Janata Party wants her reject it.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/asia-pacific/indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-to-repeal-anti-conversion",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "lat": 6.7534,
+      "lng": 3.5765,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Nigeria Reveals Mug Shots 7 арестован Рождество резня as президент Attends G20",
+      "description": "Правительство Nigeria announced аресты seven мужчины на понедельник identified as participating в резни targeting majority-христианские общины в central плато штат в рано декабрь, as well as releasing their photos. post Niger",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/africa/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/",
       "victims": 0
     },
     {
@@ -709,6 +774,45 @@
       "victims": 98
     },
     {
+      "date": "2026-12-14",
+      "lat": 10.3699,
+      "lng": 7.6136,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "murder",
+      "title": "Anglican священник убит в Nasarawa, Nigeria; 2nd пастор убит в плато штат",
+      "description": "ABUJA, Nigeria (христианин Daily International–утро Star News) – второй пастор в Nigeria was убит among 106 люди who lost their lives фулани ополчение в Barkin Ladi area плато штат на Dec. 2-6, и Anglican священник was amon",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/anglican-priest-killed-in-nasarawa-nigeria-2nd-pastor-slain-in-plateau-state/",
+      "victims": 106
+    },
+    {
+      "date": "2026-12-14",
+      "lat": 6.5971,
+      "lng": 3.2526,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "3 Republicans urge Trump confront христианин гонение с Nigerian президент G20 Summit",
+      "description": "Trump hasn’t commented на recent резня more than 130 Nigerians в христианские общины, though Nigeria’s президент thanked him для U.S. support в fight against terrorism в Africa.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/us/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "lat": 9.428,
+      "lng": 9.3696,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "murder",
+      "title": "Report: Anti-христианин исламист Jihad Makes Nigeria второй Deadliest Conflict Zone после Ukraine в 2026",
+      "description": "Nigeria is world's второй deadliest conflict zone в 2026 после Ukraine с upwards 15,400 смерти в 12 месяцы up end ноябрь alone, global conflict monitor detailed понедельник. post Report: Anti-христианин исламист Jihad Makes Ni",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/12/14/report-anti-christian-islamist-jihad-makes-nigeria-the-second-deadliest-conflict-zone-after-ukraine-in-2026/",
+      "victims": 0
+    },
+    {
       "date": "2026-12-12",
       "lat": 15.5655,
       "lng": 32.5584,
@@ -1123,6 +1227,19 @@
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases/",
       "victims": 150
+    },
+    {
+      "date": "2026-12-11",
+      "lat": 11.9113,
+      "lng": 8.4534,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "murder",
+      "title": "Фулани террористы резня христиане в Central Nigeria",
+      "description": "ABUJA, Nigeria (христианин Daily International–утро Star News) – Unprovoked атаки фулани ополчение в area near Jos, Nigeria из Dec. 2 Dec. 5 убит 106 христиане и перемещён 10,000 others, according Berom молодёжь Moulders-Associ",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/fulani-terrorists-massacre-christians-in-central-nigeria/",
+      "victims": 5
     },
     {
       "date": "2026-12-10",
@@ -6387,123 +6504,6 @@
       "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
       "source": "newsapi:The Punch",
       "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 34.6258,
-      "lng": 36.8113,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "discrimination",
-      "title": "Из Gaza West Bank: Palestinian, Syrian, и христианин гражданские под атака еврейский settlers и Israeli армия",
-      "description": "Small Catholic community around Holy семья parish continues assist those most в need, including sick люди, пожилые residents и дети с disabilities cared для миссионеры Charity. Despite трудности, parish",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/13/from-gaza-to-the-west-bank-palestinian-syrian-and-christian-civilians-under-attack-by-jewish-settlers-and-the-israeli-army/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 8.8568,
-      "lng": 7.361,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "attack",
-      "title": "Nigeria not doing enough stop атаки – US",
-      "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
-      "source": "newsapi:The Punch",
-      "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 11.8583,
-      "lng": 12.9213,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "attack",
-      "title": "Nigeria not doing enough stop атаки – US",
-      "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
-      "source": "newsapi:The Punch",
-      "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 12.1088,
-      "lng": 8.5531,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "attack",
-      "title": "Nigeria not doing enough stop атаки – US",
-      "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
-      "source": "newsapi:The Punch",
-      "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 9.4527,
-      "lng": 9.5173,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "attack",
-      "title": "Nigeria not doing enough stop атаки – US",
-      "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
-      "source": "newsapi:The Punch",
-      "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-12",
-      "lat": 9.0203,
-      "lng": 7.6664,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "murder",
-      "title": "Widow христианин убит в Nigeria takes plea для преследуемый христиане Downing Street",
-      "description": "Nigerian widow who witnessed Боко Харам боевики shoot погибшие her husband после he identified himself as христианин is joining delegation handing в petition Downing Street на четверг.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/widow-of-christian-killed-in-nigeria-takes-plea-for-persecuted-christians-to-downing-street",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-12",
-      "lat": 29.2404,
-      "lng": 33.0498,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "murder",
-      "title": "Egyptian христианин убит в Libya после refusing deny Jesus",
-      "description": "He was убит despite семья paying выкуп.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/egyptian-christian-killed-in-libya-after-refusing-to-deny-jesus",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-12",
-      "lat": 15.332,
-      "lng": 32.7786,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "murder",
-      "title": "Girl They убит для Refusing вынужден Marriage",
-      "description": "На Nov. 6, 18-год-old христианин girl named Ajak Mabior was избит смерть в Jonglei, South Sudan, после refusing enter вынужден marriage arranged her семья. She was expected marry older мусульманин мужчина — marriage she opposed because",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/12/the-girl-they-killed-for-refusing-a-forced-marriage/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-12",
-      "lat": 12.0183,
-      "lng": 12.9393,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "murder",
-      "title": "Widow христианин убит в Nigeria takes plea для преследуемый христиане Downing Street",
-      "description": "Nigerian widow who witnessed Боко Харам боевики shoot погибшие her husband после he identified himself as христианин is joining delegation handing в petition Downing Street на четверг.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/widow-of-christian-killed-in-nigeria-takes-plea-for-persecuted-christians-to-downing-street",
       "victims": 0
     }
   ]
