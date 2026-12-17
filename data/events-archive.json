@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-17T17:36:25.845Z",
+    "lastUpdated": "2026-12-17T21:34:36.126Z",
     "totalEvents": 500
   },
   "events": [
@@ -69,6 +69,45 @@
       "description": "На декабрь 15, 2026, Cuban правительство announced that президент Miguel Díaz-Canel would pardon 709 prisoners following год negotiations с Holy See. Several политический prisoners are among beneficiaries, according human rights mo",
       "source": "aleteia",
       "url": "https://aleteia.org/2026/12/17/holy-see-helps-secure-new-prisoner-pardons-in-cuba/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 34.1468,
+      "lng": 71.501,
+      "country": "Pakistan",
+      "city": "Peshawar",
+      "type": "murder",
+      "title": "Христианин Entrapped в богохульство Case Acquitted в Pakistan",
+      "description": "LAHORE, Pakistan (христианин Daily International–утро Star News) – суд в Pakistan на четверг (Dec. 17) acquitted христианин who spent four годы в тюрьма facing possible смертный приговор после he was falsely accused sharing blasphemous i",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 9.1944,
+      "lng": 9.476,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "attack",
+      "title": "Nigeria faces calls prevent further атаки на христиане Рождество",
+      "description": "Recent bloodshed в плато штат и history атаки во время христианин festivals have highlighted need для preventative action avert further loss life.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 28.1523,
+      "lng": 30.8732,
+      "country": "Egypt",
+      "city": "Minya",
+      "type": "arrest",
+      "title": "Congressman threatens freeze US военные aid Egypt заключён христианин",
+      "description": "Rep. Riley Moore says he will work с colleagues freeze US военные assistance unless Egypt releases Said Abdelrazek, who faces обвинения после converting из ислам христианство",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/congressman-threatens-to-freeze-us-military-aid-to-egypt-over-jailed-christian",
       "victims": 0
     },
     {
@@ -200,6 +239,32 @@
       "source": "aleteia",
       "url": "https://aleteia.org/2026/12/16/pope-prays-for-victims-of-china-earthquake/",
       "victims": 60
+    },
+    {
+      "date": "2026-12-16",
+      "lat": 8.8662,
+      "lng": 7.2633,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "murder",
+      "title": "Nigeria аресты 7 suspects в резни христианские общины; hundreds still large",
+      "description": "В spite аресты, hundreds боевики remain large и религиозный freedom защитники fear Nigeria is not doing enough protect христианское население в country.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
+      "victims": 150
+    },
+    {
+      "date": "2026-12-16",
+      "lat": 21.0123,
+      "lng": 85.0273,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "Karnataka Moves Scrap Anti-обращение Law",
+      "description": "На Dec. 10, India’s southern штат Karnataka became первый repeal controversial 2022 anti-обращение law, offering major relief христиане. Indian National конгресс (INC), which rules Karnataka и holds majority в legislatu",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/16/karnataka-moves-to-scrap-anti-conversion-law/",
+      "victims": 0
     },
     {
       "date": "2026-12-15",
@@ -355,6 +420,32 @@
       "description": "Правительство Nigeria announced аресты seven мужчины на понедельник identified as participating в резни targeting majority-христианские общины в central плато штат в рано декабрь, as well as releasing their photos. post Niger",
       "source": "newsapi:Breitbart News",
       "url": "https://www.breitbart.com/africa/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "lat": 11.6507,
+      "lng": 13.3942,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Nigeria Reveals Mug Shots 7 арестован Рождество резня as президент Attends G20",
+      "description": "Правительство Nigeria announced аресты seven мужчины на понедельник identified as participating в резни targeting majority-христианские общины в central плато штат в рано декабрь, as well as releasing their photos. post Niger",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/africa/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "lat": 19.3154,
+      "lng": 72.7824,
+      "country": "India",
+      "city": "Mumbai",
+      "type": "arrest",
+      "title": "Indian пастор арестован alleged обращение offer as штат moves repeal anti-обращение law",
+      "description": "Catholic епископы’ conference has asked Karnataka’s губернатор sign bill repealing штат’s 2022 law. оппозиция Bharatiya Janata Party wants her reject it.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-to-repeal-anti-conversion",
       "victims": 0
     },
     {
@@ -810,6 +901,32 @@
       "description": "Nigeria is world's второй deadliest conflict zone в 2026 после Ukraine с upwards 15,400 смерти в 12 месяцы up end ноябрь alone, global conflict monitor detailed понедельник. post Report: Anti-христианин исламист Jihad Makes Ni",
       "source": "newsapi:Breitbart News",
       "url": "https://www.breitbart.com/europe/2026/12/14/report-anti-christian-islamist-jihad-makes-nigeria-the-second-deadliest-conflict-zone-after-ukraine-in-2026/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "lat": 11.8146,
+      "lng": 13.3169,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Nigerian Security агентства арест 7 Suspects в плато атаки",
+      "description": "Nigerian security агентства have арестован seven suspects accused masterminding и participating в атаки на communities в Barkin Ladi Local правительство Area плато штат, where христианские общины have experienced repeated deadly violence.",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks/",
+      "victims": 98
+    },
+    {
+      "date": "2026-12-14",
+      "lat": 12.1018,
+      "lng": 8.477,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "other",
+      "title": "3 Republicans urge Trump confront христианин гонение с Nigerian президент G20 Summit",
+      "description": "Trump hasn’t commented на recent резня more than 130 Nigerians в христианские общины, though Nigeria’s президент thanked him для U.S. support в fight against terrorism в Africa.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/us/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit",
       "victims": 0
     },
     {
@@ -6387,123 +6504,6 @@
       "description": "С Iranians making up large proportion взрослые being baptized в Vienna, Hananias министерство — led Iranian convert — helps new converts find spiritual home within церковь.",
       "source": "nationalCatholicRegister",
       "url": "https://www.ncregister.com/interview/iranians-becoming-catholic-in-austria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 11.6474,
-      "lng": 13.3929,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "Awka Anglican Crisis: Ibezim withdraws suit against Primate",
-      "description": "Vincent Ujumadu Anglican епископ Awka Diocese, Most Rev. Alexander Chibuzo Ibezim, has withdrawn suit he instituted against Primate церковь Nigeria (Anglican причастие), Most Rev. Henry Ndukuba, и Dean церковь, Mos",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/11/awka-anglican-crisis-ibezim-withdraws-suit-against-primate/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 36.3141,
-      "lng": 37.0261,
-      "country": "Syria",
-      "city": "Aleppo",
-      "type": "discrimination",
-      "title": "Из Gaza West Bank: Palestinian, Syrian, и христианин гражданские под атака еврейский settlers и Israeli армия",
-      "description": "Small Catholic community around Holy семья parish continues assist those most в need, including sick люди, пожилые residents и дети с disabilities cared для миссионеры Charity. Despite трудности, parish",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/13/from-gaza-to-the-west-bank-palestinian-syrian-and-christian-civilians-under-attack-by-jewish-settlers-and-the-israeli-army/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 36.3877,
-      "lng": 59.6081,
-      "country": "Iran",
-      "city": "Mashhad",
-      "type": "other",
-      "title": "Why Are So Many Iranians Becoming Catholic в Austria?",
-      "description": "С Iranians making up large proportion взрослые being baptized в Vienna, Hananias министерство — led Iranian convert — helps new converts find spiritual home within церковь.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/interview/iranians-becoming-catholic-in-austria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 9.1951,
-      "lng": 7.4956,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Awka Anglican Crisis: Ibezim withdraws suit against Primate",
-      "description": "Vincent Ujumadu Anglican епископ Awka Diocese, Most Rev. Alexander Chibuzo Ibezim, has withdrawn suit he instituted against Primate церковь Nigeria (Anglican причастие), Most Rev. Henry Ndukuba, и Dean церковь, Mos",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/11/awka-anglican-crisis-ibezim-withdraws-suit-against-primate/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 29.7166,
-      "lng": 52.6812,
-      "country": "Iran",
-      "city": "Shiraz",
-      "type": "other",
-      "title": "Why Are So Many Iranians Becoming Catholic в Austria?",
-      "description": "С Iranians making up large proportion взрослые being baptized в Vienna, Hananias министерство — led Iranian convert — helps new converts find spiritual home within церковь.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/interview/iranians-becoming-catholic-in-austria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 10.5021,
-      "lng": 7.5638,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "attack",
-      "title": "Nigeria not doing enough stop атаки – US",
-      "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
-      "source": "newsapi:The Punch",
-      "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 33.4986,
-      "lng": 36.507,
-      "country": "Syria",
-      "city": "Damascus",
-      "type": "discrimination",
-      "title": "Из Gaza West Bank: Palestinian, Syrian, и христианин гражданские под атака еврейский settlers и Israeli армия",
-      "description": "Small Catholic community around Holy семья parish continues assist those most в need, including sick люди, пожилые residents и дети с disabilities cared для миссионеры Charity. Despite трудности, parish",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/13/from-gaza-to-the-west-bank-palestinian-syrian-and-christian-civilians-under-attack-by-jewish-settlers-and-the-israeli-army/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 32.9018,
-      "lng": 51.7263,
-      "country": "Iran",
-      "city": "Isfahan",
-      "type": "other",
-      "title": "Why Are So Many Iranians Becoming Catholic в Austria?",
-      "description": "С Iranians making up large proportion взрослые being baptized в Vienna, Hananias министерство — led Iranian convert — helps new converts find spiritual home within церковь.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/interview/iranians-becoming-catholic-in-austria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-13",
-      "lat": 6.2903,
-      "lng": 3.2268,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "attack",
-      "title": "Nigeria not doing enough stop атаки – US",
-      "description": "United штаты says Nigeria has not made sufficient progress в addressing атаки на христианские общины, warning its CPC designation should remain. Read More: https://punchng.com/nigeria-not-doing-enough--stop-атаки-us/",
-      "source": "newsapi:The Punch",
-      "url": "https://punchng.com/nigeria-not-doing-enough-to-stop-attacks-us/",
       "victims": 0
     }
   ]
