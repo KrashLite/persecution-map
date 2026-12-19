@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-19T16:08:00.409Z",
+    "lastUpdated": "2026-12-19T20:39:24.042Z",
     "totalEvents": 500
   },
   "events": [
@@ -264,6 +264,19 @@
       "description": "Aviation министр Festus Keyamo says US was misinformed на alleged христианин гонение в Nigeria, crediting Tinubu’s diplomacy для repairing ties. Read More: https://punchng.com/keyamo-us-misinformed-о-alleged-nigerian-христианин-persecuti",
       "source": "newsapi:The Punch",
       "url": "https://punchng.com/keyamo-us-misinformed-about-alleged-nigerian-christian-persecution/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 6.7329,
+      "lng": 3.6113,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Nigeria христиане Call для End геноцид as Рождество Approaches",
+      "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/12/18/nigeria-christians-call-for-end-to-genocide-as-christmas-approaches/",
       "victims": 0
     },
     {
@@ -670,6 +683,32 @@
       "victims": 0
     },
     {
+      "date": "2026-12-17",
+      "lat": 9.2703,
+      "lng": 7.3322,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "Keyamo denies христианин гонение, says US acted на misinformation",
+      "description": "Aviation министр Festus Keyamo denies христианин гонение в Nigeria, saying US acted на misinformation и that diplomatic ties have since improved Read More: https://punchng.com/keyamo-denies-христианин-гонение-says-us-acted-на-misinform",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/keyamo-denies-christian-persecution-says-us-acted-on-misinformation/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 9.0892,
+      "lng": 7.323,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "U.S. епископы urge ‘solidarity’ с Nigerian христиане as White House condemns ‘резня’ 134",
+      "description": "U.S. епископы’ комитет на International Justice и Peace urged international support для Nigerian христиане, пока White House штаты it is working с Nigeria address problem.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
+      "victims": 0
+    },
+    {
       "date": "2026-12-16",
       "lat": 21.4387,
       "lng": 81.9386,
@@ -889,6 +928,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
       "victims": 150
+    },
+    {
+      "date": "2026-12-16",
+      "lat": 39.8994,
+      "lng": 116.3331,
+      "country": "China",
+      "city": "Beijing",
+      "type": "murder",
+      "title": "Папа prays для жертвы China earthquake",
+      "description": "My thoughts go люди affected devastating earthquake that struck последний понедельник в Chinese провинции Gansu и Ningxia. I pray для жертвы и ранен; I express my solidarity с those who are страдания и my encourageme",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/16/pope-prays-for-victims-of-china-earthquake/",
+      "victims": 60
     },
     {
       "date": "2026-12-15",
@@ -6453,58 +6505,6 @@
       "source": "nigerianews",
       "url": "https://www.vanguardngr.com/2026/11/foursquare-g-o-tasks-graduands-on-integrity-national-development/",
       "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 9.0959,
-      "lng": 7.3879,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "arrest",
-      "title": "Foursquare G.O. tasks graduands на integrity, national development",
-      "description": "Olayinka Latona General надзиратель Foursquare Gospel церковь в Nigeria, Rev. ЗУР Aboyeji, has обвинён graduating students LIFE Theological Seminary, Ikorodu, Lagos, uphold integrity и sound biblical doctrine as they prepare pre",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/11/foursquare-g-o-tasks-graduands-on-integrity-national-development/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 32.8337,
-      "lng": 51.5713,
-      "country": "Iran",
-      "city": "Isfahan",
-      "type": "murder",
-      "title": "Iran’s исламский Regime Kills 33 христианин министры и Seizes American-Founded церковь, Yet Thousands Still Convert",
-      "description": "Iran's исламский regime has убит least 33 христианин министры и задержан more than 130 others tied подпольная церковь в recent месяцы, according Iran Alive министерства, Texas-based министерство that supports домашние церкви в Iran. p",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/irans-islamic-regime-kills-33-christian-ministers-seizes/",
-      "victims": 33
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 21.1923,
-      "lng": 81.8232,
-      "country": "India",
-      "city": "Chhattisgarh",
-      "type": "other",
-      "title": "Where will next National Eucharistic конгресс be?",
-      "description": "Some 60,000 Catholics из around U.S. came together в июль 2024 для National Eucharistic конгресс, и сейчас it’s чиновник: next конгресс is coming в июль 2029, и it will also be held в Indianapolis. As central location с в",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/18/where-will-the-next-national-eucharistic-congress-be/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 36.1309,
-      "lng": 59.768,
-      "country": "Iran",
-      "city": "Mashhad",
-      "type": "murder",
-      "title": "Iran’s исламский Regime Kills 33 христианин министры и Seizes American-Founded церковь, Yet Thousands Still Convert",
-      "description": "Iran's исламский regime has убит least 33 христианин министры и задержан more than 130 others tied подпольная церковь в recent месяцы, according Iran Alive министерства, Texas-based министерство that supports домашние церкви в Iran. p",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/irans-islamic-regime-kills-33-christian-ministers-seizes/",
-      "victims": 33
     }
   ]
 }
