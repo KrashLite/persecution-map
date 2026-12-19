@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-19T02:51:22.925Z",
+    "lastUpdated": "2026-12-19T11:08:08.337Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-19",
+      "lat": 9.1967,
+      "lng": 7.4558,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "Kaduna: полиция ask ADC shift Atiku’s rally Remi Tinubu’s event",
+      "description": "According statement, security агентства had раньше received formal communication dated Dec. 13 из офис первый Lady, notifying them her annual distribution food items христианин Northern Nigeria политический Forum",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/kaduna-police-ask-adc-to-shift-atikus-rally-over-remi-tinubus-event/",
+      "victims": 0
+    },
     {
       "date": "2026-12-18",
       "lat": 4.3846,
@@ -160,6 +173,45 @@
       "description": "Aviation министр Festus Keyamo says US was misinformed на alleged христианин гонение в Nigeria, crediting Tinubu’s diplomacy для repairing ties. Read More: https://punchng.com/keyamo-us-misinformed-о-alleged-nigerian-христианин-persecuti",
       "source": "newsapi:The Punch",
       "url": "https://punchng.com/keyamo-us-misinformed-about-alleged-nigerian-christian-persecution/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 6.2906,
+      "lng": 3.435,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "attack",
+      "title": "Nigerian священник urges христиане turn rosary amid гонение",
+      "description": "Father John-Mary Ntol Atep said rosary helps христиане remain focused на Jesus Christ as атаки в parts Nigeria leave семьи grieving.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 6.4608,
+      "lng": 3.4694,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Keyamo: US misinformed о alleged Nigerian христианин гонение",
+      "description": "Aviation министр Festus Keyamo says US was misinformed на alleged христианин гонение в Nigeria, crediting Tinubu’s diplomacy для repairing ties. Read More: https://punchng.com/keyamo-us-misinformed-о-alleged-nigerian-христианин-persecuti",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/keyamo-us-misinformed-about-alleged-nigerian-christian-persecution/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 28.2834,
+      "lng": 30.9469,
+      "country": "Egypt",
+      "city": "Minya",
+      "type": "murder",
+      "title": "Coptic христианин Fights False обвинения, Lawyer Receives смерть угрозы",
+      "description": "На Dec. 8, Egyptian суд held its окончательный hearing на Said Mansour Rezk Abdelrazek, who is обвинён с contempt для ислам, disseminating false information, и joining террорист organization. However, his only crime has been his обращение из",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/18/coptic-christian-fights-false-charges-lawyer-receives-death-threats/",
       "victims": 0
     },
     {
@@ -514,6 +566,19 @@
       "victims": 0
     },
     {
+      "date": "2026-12-17",
+      "lat": 6.7033,
+      "lng": 3.2104,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Nigeria Is сейчас World’s второй-Deadliest Conflict Zone после Ukraine: U.S. Arms Go Abuja, христианин деревни Get None",
+      "description": "Либералы display Ukrainian flags в their social media bios, pressure конгресс send more money Volodymyr Zelensky, и call президент Trump traitor для not doing more для Ukraine, country United штаты has no treaty obligation defend",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/nigeria-is-now-worlds-second-deadliest-conflict-zone/",
+      "victims": 0
+    },
+    {
       "date": "2026-12-16",
       "lat": 21.4387,
       "lng": 81.9386,
@@ -720,6 +785,19 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/12/16/karnataka-moves-to-scrap-anti-conversion-law/",
       "victims": 0
+    },
+    {
+      "date": "2026-12-16",
+      "lat": 10.7208,
+      "lng": 7.4458,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "murder",
+      "title": "Nigeria аресты 7 suspects в резни христианские общины; hundreds still large",
+      "description": "В spite аресты, hundreds боевики remain large и религиозный freedom защитники fear Nigeria is not doing enough protect христианское население в country.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
+      "victims": 150
     },
     {
       "date": "2026-12-15",
@@ -1474,6 +1552,19 @@
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/uk-government-faces-parliamentary-pressure-over-killing-of-nigerian-christians",
       "victims": 0
+    },
+    {
+      "date": "2026-12-14",
+      "lat": 10.7433,
+      "lng": 7.6302,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "murder",
+      "title": "Nigerian Security агентства арест 7 Suspects в плато атаки",
+      "description": "Nigerian security агентства have арестован seven suspects accused masterminding и participating в атаки на communities в Barkin Ladi Local правительство Area плато штат, where христианские общины have experienced repeated deadly violence.",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks/",
+      "victims": 98
     },
     {
       "date": "2026-12-12",
@@ -6414,97 +6505,6 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/11/17/fulani-militants-kill-14-christians-in-plateau-state-nigeria/",
       "victims": 14
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 4.3266,
-      "lng": 18.5862,
-      "country": "Central African Republic",
-      "city": "Bangui",
-      "type": "other",
-      "title": "Папа Leo XIV Answers Ideological Question о Married священники (и 11 Other Questions, Including Traditionis Custodes, New кардиналы, и Spiritual насилие)",
-      "description": "His physical endurance, small size Catholic community в Uruguay—и how this should not be confused с insignificance—what he discussed с Milei, polarization, rosary that struck him в face, насилия и жертвы, married священник",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/17/pope-leo-xiv-answers-an-ideological-question-about-married-priests-and-11-other-questions-including-traditionis-custodes-new-cardinals-and-spiritual-abuse/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 6.6696,
-      "lng": 3.205,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "attack",
-      "title": "Фулани боевики Kill 14 христиане в плато штат, Nigeria",
-      "description": "",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/17/fulani-militants-kill-14-christians-in-plateau-state-nigeria/",
-      "victims": 14
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 3.1563,
-      "lng": 101.6315,
-      "country": "Malaysia",
-      "city": "Kuala Lumpur",
-      "type": "arrest",
-      "title": "Catholic министерство supports люди different веры в мусульманин-majority Malaysia",
-      "description": "Archdiocesan офис для Human Development в Kuala Lumpur is known as AOHD. It oversees 10 министерства that serve vulnerable communities. Among them are programs assisting женщины, prisoners, migrants и дети с special needs. post Cathol",
-      "source": "crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/11/catholic-church-in-malaysia/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 10.5492,
-      "lng": 7.1747,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "murder",
-      "title": "17 Nigerian христиане погиб в плен после Пасха церковь похищения",
-      "description": "Seventeen христиане похищен во время Пасха воскресенье церковь services в Nigeria have погиб в плен, according reports из христианские благотворительные фонды, с выжившие describing голодание, illness и brutal conditions.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/17-nigerian-christians-died-in-captivity-after-easter-church-abductions",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 15.5062,
-      "lng": 32.6791,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "arrest",
-      "title": "Пастор заключён в South Sudan для христианин Song с Musical Instruments",
-      "description": "JUBA, South Sudan (утро Star News) – traditional tribal суд в South Sudan в этом месяце приговорён церковь пастор eight месяцы в тюрьма для using musical instruments в христианин song funeral, sources said. в Western Equatoria штат, t",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/pastor-jailed-in-south-sudan-for-christian-song-with-musical-instruments/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 10.2611,
-      "lng": 7.1967,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "attack",
-      "title": "Фулани боевики Kill 14 христиане в плато штат, Nigeria",
-      "description": "",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/17/fulani-militants-kill-14-christians-in-plateau-state-nigeria/",
-      "victims": 14
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 11.8982,
-      "lng": 8.801,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "murder",
-      "title": "17 Nigerian христиане погиб в плен после Пасха церковь похищения",
-      "description": "Seventeen христиане похищен во время Пасха воскресенье церковь services в Nigeria have погиб в плен, according reports из христианские благотворительные фонды, с выжившие describing голодание, illness и brutal conditions.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/17-nigerian-christians-died-in-captivity-after-easter-church-abductions",
-      "victims": 0
     }
   ]
 }
