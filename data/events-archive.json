@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-19T11:08:08.337Z",
+    "lastUpdated": "2026-12-19T16:08:00.409Z",
     "totalEvents": 500
   },
   "events": [
@@ -17,6 +17,32 @@
       "description": "According statement, security агентства had раньше received formal communication dated Dec. 13 из офис первый Lady, notifying them her annual distribution food items христианин Northern Nigeria политический Forum",
       "source": "nigerianews",
       "url": "https://www.vanguardngr.com/2026/12/kaduna-police-ask-adc-to-shift-atikus-rally-over-remi-tinubus-event/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-19",
+      "lat": 6.5605,
+      "lng": 3.4902,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Poverty, poor governance fuelling религиозный tensions в Nigeria – Kukah",
+      "description": "Catholic епископ made remarks в Sokoto во время interview marking his 50th anniversary в priesthood, where he reflected на Nigeria’s политический, economic и social испытания, as well as prospects building united и peaceful n",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/poverty-poor-governance-fuelling-religious-tensions-in-nigeria-kukah/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-19",
+      "lat": 4.4512,
+      "lng": 18.5965,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "other",
+      "title": "Manuel Tagle: compelling example Catholic manhood",
+      "description": "На август 26, кардинал Luis Antonio Tagle stood алтарь Philippines’ Imus Cathedral celebrate месса для his parents’ 70th wedding anniversary. Eleven дни позже, на сентябрь 6, his father, Manuel “Maning” Tagle, passed away в Manila",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/19/manuel-tagle-a-compelling-example-of-catholic-manhood/",
       "victims": 0
     },
     {
@@ -212,6 +238,32 @@
       "description": "На Dec. 8, Egyptian суд held its окончательный hearing на Said Mansour Rezk Abdelrazek, who is обвинён с contempt для ислам, disseminating false information, и joining террорист organization. However, his only crime has been his обращение из",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/18/coptic-christian-fights-false-charges-lawyer-receives-death-threats/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 11.9746,
+      "lng": 13.2972,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "other",
+      "title": "Nigeria христиане Call для End геноцид as Рождество Approaches",
+      "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/12/18/nigeria-christians-call-for-end-to-genocide-as-christmas-approaches/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 9.0693,
+      "lng": 7.626,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "Keyamo: US misinformed о alleged Nigerian христианин гонение",
+      "description": "Aviation министр Festus Keyamo says US was misinformed на alleged христианин гонение в Nigeria, crediting Tinubu’s diplomacy для repairing ties. Read More: https://punchng.com/keyamo-us-misinformed-о-alleged-nigerian-христианин-persecuti",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/keyamo-us-misinformed-about-alleged-nigerian-christian-persecution/",
       "victims": 0
     },
     {
@@ -576,6 +628,45 @@
       "description": "Либералы display Ukrainian flags в their social media bios, pressure конгресс send more money Volodymyr Zelensky, и call президент Trump traitor для not doing more для Ukraine, country United штаты has no treaty obligation defend",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/nigeria-is-now-worlds-second-deadliest-conflict-zone/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 11.7831,
+      "lng": 13.2504,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "other",
+      "title": "Keyamo denies христианин гонение, says US acted на misinformation",
+      "description": "Aviation министр Festus Keyamo denies христианин гонение в Nigeria, saying US acted на misinformation и that diplomatic ties have since improved Read More: https://punchng.com/keyamo-denies-христианин-гонение-says-us-acted-на-misinform",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/keyamo-denies-christian-persecution-says-us-acted-on-misinformation/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 9.1032,
+      "lng": 9.4557,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "murder",
+      "title": "Nigeria Is сейчас World’s второй-Deadliest Conflict Zone после Ukraine: U.S. Arms Go Abuja, христианин деревни Get None",
+      "description": "Либералы display Ukrainian flags в their social media bios, pressure конгресс send more money Volodymyr Zelensky, и call президент Trump traitor для not doing more для Ukraine, country United штаты has no treaty obligation defend",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/nigeria-is-now-worlds-second-deadliest-conflict-zone/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 29.8379,
+      "lng": 31.1885,
+      "country": "Egypt",
+      "city": "Cairo",
+      "type": "arrest",
+      "title": "Congressman threatens freeze US военные aid Egypt заключён христианин",
+      "description": "Rep. Riley Moore says he will work с colleagues freeze US военные assistance unless Egypt releases Said Abdelrazek, who faces обвинения после converting из ислам христианство",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/congressman-threatens-to-freeze-us-military-aid-to-egypt-over-jailed-christian",
       "victims": 0
     },
     {
@@ -992,6 +1083,19 @@
       "description": "Правительство Nigeria announced аресты seven мужчины на понедельник identified as participating в резни targeting majority-христианские общины в central плато штат в рано декабрь, as well as releasing their photos. post Niger",
       "source": "newsapi:Breitbart News",
       "url": "https://www.breitbart.com/africa/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "lat": 6.5959,
+      "lng": 3.395,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "attack",
+      "title": "Nigerian епископ: It's ‘misleading ignore религиозный dimension’ violence",
+      "description": "Епископ Gokum spoke о directly anti-христианин nature violence в his diocese, после another bloody атака на Nigerian villagers",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/nigerian-bishop-misleading-to-ignore-the-religious-dimension-of-violence",
       "victims": 0
     },
     {
@@ -6401,110 +6505,6 @@
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/11/irans-islamic-regime-kills-33-christian-ministers-seizes/",
       "victims": 33
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 27.0899,
-      "lng": 80.9842,
-      "country": "India",
-      "city": "Uttar Pradesh",
-      "type": "other",
-      "title": "Where will next National Eucharistic конгресс be?",
-      "description": "Some 60,000 Catholics из around U.S. came together в июль 2024 для National Eucharistic конгресс, и сейчас it’s чиновник: next конгресс is coming в июль 2029, и it will also be held в Indianapolis. As central location с в",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/18/where-will-the-next-national-eucharistic-congress-be/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 12.076,
-      "lng": 8.6696,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "attack",
-      "title": "Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато штат",
-      "description": "Armed фулани herders continue рейд христианин деревни в Nigeria’s Middle Belt и destroy crops starve residents и сила them leave their communities. post Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-herders-destroy-tomato-farm-gunmen-wound/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 11.9374,
-      "lng": 13.3694,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "attack",
-      "title": "Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато штат",
-      "description": "Armed фулани herders continue рейд христианин деревни в Nigeria’s Middle Belt и destroy crops starve residents и сила them leave their communities. post Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-herders-destroy-tomato-farm-gunmen-wound/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 9.4309,
-      "lng": 9.6395,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "attack",
-      "title": "Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато штат",
-      "description": "Armed фулани herders continue рейд христианин деревни в Nigeria’s Middle Belt и destroy crops starve residents и сила them leave their communities. post Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-herders-destroy-tomato-farm-gunmen-wound/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 29.7216,
-      "lng": 52.387,
-      "country": "Iran",
-      "city": "Shiraz",
-      "type": "murder",
-      "title": "Iran’s исламский Regime Kills 33 христианин министры и Seizes American-Founded церковь, Yet Thousands Still Convert",
-      "description": "Iran's исламский regime has убит least 33 христианин министры и задержан more than 130 others tied подпольная церковь в recent месяцы, according Iran Alive министерства, Texas-based министерство that supports домашние церкви в Iran. p",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/irans-islamic-regime-kills-33-christian-ministers-seizes/",
-      "victims": 33
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 6.4318,
-      "lng": 3.5898,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "attack",
-      "title": "Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато штат",
-      "description": "Armed фулани herders continue рейд христианин деревни в Nigeria’s Middle Belt и destroy crops starve residents и сила them leave their communities. post Nigeria Report: Herders Destroy Tomato Farm, боевики рана Farmer в плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-herders-destroy-tomato-farm-gunmen-wound/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 35.9382,
-      "lng": 51.6285,
-      "country": "Iran",
-      "city": "Tehran",
-      "type": "murder",
-      "title": "Iran’s исламский Regime Kills 33 христианин министры и Seizes American-Founded церковь, Yet Thousands Still Convert",
-      "description": "Iran's исламский regime has убит least 33 христианин министры и задержан more than 130 others tied подпольная церковь в recent месяцы, according Iran Alive министерства, Texas-based министерство that supports домашние церкви в Iran. p",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/irans-islamic-regime-kills-33-christian-ministers-seizes/",
-      "victims": 33
-    },
-    {
-      "date": "2026-11-17",
-      "lat": 8.9554,
-      "lng": 7.5633,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "attack",
-      "title": "Фулани боевики Kill 14 христиане в плато штат, Nigeria",
-      "description": "",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/17/fulani-militants-kill-14-christians-in-plateau-state-nigeria/",
-      "victims": 14
     }
   ]
 }
