@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-20T16:25:08.549Z",
+    "lastUpdated": "2026-12-20T20:50:36.872Z",
     "totalEvents": 500
   },
   "events": [
@@ -43,6 +43,19 @@
       "description": "Holy Land prepares для Рождество as pilgrims постепенно return и христиане call для support.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/middle-east/ahead-of-christmas-bishop-shomali-urges-pilgrims-to-return-to-the-holy-land",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "lat": 6.3017,
+      "lng": 3.5337,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Idoma can produce Nigeria’s президент – Enenche",
+      "description": "Старший пастор Dunamis International Gospel Centre, Dr Paul Enenche, has challenged Idoma люди overcome internal divisions и unite produce Nigeria’s президент, declaring that community has capacity rise country’s",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/idoma-can-produce-nigerias-president-enenche/",
       "victims": 0
     },
     {
@@ -148,6 +161,19 @@
       "source": "zenit",
       "url": "https://zenit.org/2026/12/18/nigeria-arrests-seven-suspects-after-massacre-of-christian-villages-hundreds-of-armed-attackers-remain-at-large/",
       "victims": 150
+    },
+    {
+      "date": "2026-12-19",
+      "lat": 39.8506,
+      "lng": 116.4102,
+      "country": "China",
+      "city": "Beijing",
+      "type": "arrest",
+      "title": "They go на паломничество Europe, и когда they return, they’re thrown в тюрьма: this is how Chinese правительство represses монахини и священники",
+      "description": "Сестра Xiang Qiaoyun received longest приговор, three годы и six месяцы. сестра Chi Yuqin was приговорён three годы, пока Father Chen Wu received two годы. власти accused three failing disclose религиозный purpose",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/12/18/they-go-on-a-pilgrimage-to-europe-and-when-they-return-theyre-thrown-in-jail-this-is-how-the-chinese-government-represses-nuns-and-priests/",
+      "victims": 0
     },
     {
       "date": "2026-12-18",
@@ -441,6 +467,19 @@
       "lng": 8.6666,
       "country": "Nigeria",
       "city": "Kano",
+      "type": "other",
+      "title": "Nigeria христиане Call для End геноцид as Рождество Approaches",
+      "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/12/18/nigeria-christians-call-for-end-to-genocide-as-christmas-approaches/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 9.0926,
+      "lng": 7.5858,
+      "country": "Nigeria",
+      "city": "Abuja",
       "type": "other",
       "title": "Nigeria христиане Call для End геноцид as Рождество Approaches",
       "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
@@ -6465,45 +6504,6 @@
       "description": "",
       "source": "persecution",
       "url": "https://persecution.org/2026/11/20/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 6.466,
-      "lng": 3.2827,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "discrimination",
-      "title": "Blessed таинство stolen из chapel в Nigeria",
-      "description": "Chapel в Nigeria is осквернён, support для преследуемый христиане rises в Austria, entry в U.S. is отказано Palestinian Orthodox священник, и more в на этой неделе’s world news roundup.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/blessed-sacrament-stolen-from-chapel-in-nigeria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 10.8321,
-      "lng": 106.4776,
-      "country": "Vietnam",
-      "city": "Ho Chi Minh City",
-      "type": "other",
-      "title": "Vietnam Demolishes Historic Catholic Property Amid церковь Land Dispute",
-      "description": "",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/20/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 9.0939,
-      "lng": 9.5634,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "discrimination",
-      "title": "Blessed таинство stolen из chapel в Nigeria",
-      "description": "Chapel в Nigeria is осквернён, support для преследуемый христиане rises в Austria, entry в U.S. is отказано Palestinian Orthodox священник, и more в на этой неделе’s world news roundup.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/blessed-sacrament-stolen-from-chapel-in-nigeria",
       "victims": 0
     }
   ]
