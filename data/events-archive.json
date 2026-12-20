@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-19T20:39:24.042Z",
+    "lastUpdated": "2026-12-20T02:33:32.254Z",
     "totalEvents": 500
   },
   "events": [
@@ -43,6 +43,19 @@
       "description": "На август 26, кардинал Luis Antonio Tagle stood алтарь Philippines’ Imus Cathedral celebrate месса для his parents’ 70th wedding anniversary. Eleven дни позже, на сентябрь 6, his father, Manuel “Maning” Tagle, passed away в Manila",
       "source": "aleteia",
       "url": "https://aleteia.org/2026/12/19/manuel-tagle-a-compelling-example-of-catholic-manhood/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-19",
+      "lat": 27.7141,
+      "lng": 85.2452,
+      "country": "Nepal",
+      "city": "Kathmandu",
+      "type": "other",
+      "title": "Церковь под Construction разгромлен в Nepal",
+      "description": "Midway through its construction, unknown group люди разгромлен Golgotha Community церковь в Western Nepal на Dec. 3. пастор Jas Bahadur Pun confirmed повреждение и estimated total financial loss roughly $900. loss includes constr",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/19/church-under-construction-vandalized-in-nepal/",
       "victims": 0
     },
     {
@@ -277,6 +290,32 @@
       "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
       "source": "newsapi:Breitbart News",
       "url": "https://www.breitbart.com/europe/2026/12/18/nigeria-christians-call-for-end-to-genocide-as-christmas-approaches/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 11.8385,
+      "lng": 8.655,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "attack",
+      "title": "Nigerian священник urges христиане turn rosary amid гонение",
+      "description": "Father John-Mary Ntol Atep said rosary helps христиане remain focused на Jesus Christ as атаки в parts Nigeria leave семьи grieving.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 36.1661,
+      "lng": 44.1176,
+      "country": "Iraq",
+      "city": "Erbil",
+      "type": "other",
+      "title": "Iraq Appeals христиане Return",
+      "description": "Первый two десятилетия 21st век saw as much as 90% Iraq’s христианское население flee country, amid ongoing incidents religiously motivated насилие и violence. Some христианские общины all but исчезнувший: Iraq’s третий-largest c",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/18/iraq-appeals-to-christians-to-return/",
       "victims": 0
     },
     {
@@ -6465,45 +6504,6 @@
       "description": "Super Bowl champion Benjamin Watson says he doesn't trust US leadership protect преследуемый христиане в Nigeria without public pressure на lawmakers.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/outkick-sports/super-bowl-champ-ben-watson-speaks-christian-nigerian-persecution-double-standards-trumps-impact",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 19.2761,
-      "lng": 72.9794,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "other",
-      "title": "Where will next National Eucharistic конгресс be?",
-      "description": "Some 60,000 Catholics из around U.S. came together в июль 2024 для National Eucharistic конгресс, и сейчас it’s чиновник: next конгресс is coming в июль 2029, и it will also be held в Indianapolis. As central location с в",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/18/where-will-the-next-national-eucharistic-congress-be/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 28.4585,
-      "lng": 77.3132,
-      "country": "India",
-      "city": "Delhi",
-      "type": "other",
-      "title": "Where will next National Eucharistic конгресс be?",
-      "description": "Some 60,000 Catholics из around U.S. came together в июль 2024 для National Eucharistic конгресс, и сейчас it’s чиновник: next конгресс is coming в июль 2029, и it will also be held в Indianapolis. As central location с в",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/18/where-will-the-next-national-eucharistic-congress-be/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-18",
-      "lat": 9.4285,
-      "lng": 9.4859,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "arrest",
-      "title": "Foursquare G.O. tasks graduands на integrity, national development",
-      "description": "Olayinka Latona General надзиратель Foursquare Gospel церковь в Nigeria, Rev. ЗУР Aboyeji, has обвинён graduating students LIFE Theological Seminary, Ikorodu, Lagos, uphold integrity и sound biblical doctrine as they prepare pre",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/11/foursquare-g-o-tasks-graduands-on-integrity-national-development/",
       "victims": 0
     }
   ]
