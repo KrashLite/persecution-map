@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-20T20:50:36.872Z",
+    "lastUpdated": "2026-12-21T02:51:50.118Z",
     "totalEvents": 500
   },
   "events": [
@@ -51,6 +51,32 @@
       "lng": 3.5337,
       "country": "Nigeria",
       "city": "Lagos",
+      "type": "other",
+      "title": "Idoma can produce Nigeria’s президент – Enenche",
+      "description": "Старший пастор Dunamis International Gospel Centre, Dr Paul Enenche, has challenged Idoma люди overcome internal divisions и unite produce Nigeria’s президент, declaring that community has capacity rise country’s",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/idoma-can-produce-nigerias-president-enenche/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "lat": 4.193,
+      "lng": 18.456,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "murder",
+      "title": "Jordan execute three мужчины deadly церковь атака",
+      "description": "Jordan will execute three мужчины приговорён смерть для carrying out октябрь's deadly атака на церковь which убит nine люди, власти said, в rare атака на христианское меньшинство.",
+      "source": "newsapi:RTE",
+      "url": "https://www.rte.ie/news/world/2026/1220/1603524-jordan-executions/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-20",
+      "lat": 12.1246,
+      "lng": 8.8005,
+      "country": "Nigeria",
+      "city": "Kano",
       "type": "other",
       "title": "Idoma can produce Nigeria’s президент – Enenche",
       "description": "Старший пастор Dunamis International Gospel Centre, Dr Paul Enenche, has challenged Idoma люди overcome internal divisions и unite produce Nigeria’s президент, declaring that community has capacity rise country’s",
@@ -174,6 +200,19 @@
       "source": "zenit",
       "url": "https://zenit.org/2026/12/18/they-go-on-a-pilgrimage-to-europe-and-when-they-return-theyre-thrown-in-jail-this-is-how-the-chinese-government-represses-nuns-and-priests/",
       "victims": 0
+    },
+    {
+      "date": "2026-12-19",
+      "lat": 10.6677,
+      "lng": 7.6539,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "murder",
+      "title": "Nigeria аресты Seven Suspects после резня христианин деревни: Hundreds Armed Attackers Remain Large",
+      "description": "Investigators recovered three Beretta rifles и more than 200 rounds live 5.56 mm ammunition between декабрь 9 и 11. They are also examining substantial sums discovered в suspects’ bank accounts в усилие identify those who май have",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/12/18/nigeria-arrests-seven-suspects-after-massacre-of-christian-villages-hundreds-of-armed-attackers-remain-at-large/",
+      "victims": 150
     },
     {
       "date": "2026-12-18",
@@ -485,6 +524,32 @@
       "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
       "source": "newsapi:Breitbart News",
       "url": "https://www.breitbart.com/europe/2026/12/18/nigeria-christians-call-for-end-to-genocide-as-christmas-approaches/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 11.8836,
+      "lng": 13.0255,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "attack",
+      "title": "Nigerian священник urges христиане turn rosary amid гонение",
+      "description": "Father John-Mary Ntol Atep said rosary helps христиане remain focused на Jesus Christ as атаки в parts Nigeria leave семьи grieving.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 12.0176,
+      "lng": 8.6039,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "other",
+      "title": "Keyamo: US misinformed о alleged Nigerian христианин гонение",
+      "description": "Aviation министр Festus Keyamo says US was misinformed на alleged христианин гонение в Nigeria, crediting Tinubu’s diplomacy для repairing ties. Read More: https://punchng.com/keyamo-us-misinformed-о-alleged-nigerian-христианин-persecuti",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/keyamo-us-misinformed-about-alleged-nigerian-christian-persecution/",
       "victims": 0
     },
     {
@@ -1416,6 +1481,19 @@
       "lng": 3.395,
       "country": "Nigeria",
       "city": "Lagos",
+      "type": "attack",
+      "title": "Nigerian епископ: It's ‘misleading ignore религиозный dimension’ violence",
+      "description": "Епископ Gokum spoke о directly anti-христианин nature violence в his diocese, после another bloody атака на Nigerian villagers",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/nigerian-bishop-misleading-to-ignore-the-religious-dimension-of-violence",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-15",
+      "lat": 10.6049,
+      "lng": 7.5951,
+      "country": "Nigeria",
+      "city": "Kaduna",
       "type": "attack",
       "title": "Nigerian епископ: It's ‘misleading ignore религиозный dimension’ violence",
       "description": "Епископ Gokum spoke о directly anti-христианин nature violence в his diocese, после another bloody атака на Nigerian villagers",
@@ -6426,84 +6504,6 @@
       "description": "Every год it is estimated that around 1,000 girls в Pakistan are похищен, forcibly converted ислам и married, often much older мужчина.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/christian-group-calls-for-prayer-for-forced-marriage-victims-in-pakistan",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 4.4255,
-      "lng": 18.4493,
-      "country": "Central African Republic",
-      "city": "Bangui",
-      "type": "attack",
-      "title": "Serious reason behind Thank Your священник кампания",
-      "description": "We smile и say hello them every воскресенье месса, и tell them our deepest, darkest secrets в confessional. They baptize our дети, свидетель our marriages, и give us Anointing когда we осень ill. We depend на our священники, и we apprec",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/20/the-serious-reason-behind-thank-your-priest-campaign/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 11.7765,
-      "lng": 8.4857,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "discrimination",
-      "title": "Fountain Life denies закрытие amid leadership crisis",
-      "description": "OLAYINKA LATONA LAGOS — Fountain Life церковь has отказано reports that its premises have been опечатан, insisting that церковь remains open, although access its facilities is в настоящее время ограничен amid ongoing leadership dispute. ch",
-      "source": "nigerianews",
-      "url": "https://www.vanguardngr.com/2026/11/fountain-of-life-denies-closure-amid-leadership-crisis/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 10.448,
-      "lng": 7.4087,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "discrimination",
-      "title": "Blessed таинство stolen из chapel в Nigeria",
-      "description": "Chapel в Nigeria is осквернён, support для преследуемый христиане rises в Austria, entry в U.S. is отказано Palestinian Orthodox священник, и more в на этой неделе’s world news roundup.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/blessed-sacrament-stolen-from-chapel-in-nigeria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": -5.9658,
-      "lng": 107.0008,
-      "country": "Indonesia",
-      "city": "Jakarta",
-      "type": "other",
-      "title": "Исламский Supremacy Cited в оппозиция церковь в Indonesia",
-      "description": "SURABAYA, Indonesia (утро Star News) – Despite церковь в Indonesia fulfilling all legal requirements construct богослужение building, hundreds мусульмане на Nov. 6 protested, citing need для исламский supremacy, sources said. в West Java Provin",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/islamic-supremacy-cited-in-opposition-to-church-in-indonesia/",
-      "victims": 150
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 11.915,
-      "lng": 13.3742,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "discrimination",
-      "title": "Blessed таинство stolen из chapel в Nigeria",
-      "description": "Chapel в Nigeria is осквернён, support для преследуемый христиане rises в Austria, entry в U.S. is отказано Palestinian Orthodox священник, и more в на этой неделе’s world news roundup.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/blessed-sacrament-stolen-from-chapel-in-nigeria",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-20",
-      "lat": 21.1635,
-      "lng": 105.8066,
-      "country": "Vietnam",
-      "city": "Hanoi",
-      "type": "other",
-      "title": "Vietnam Demolishes Historic Catholic Property Amid церковь Land Dispute",
-      "description": "",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/20/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
       "victims": 0
     }
   ]
