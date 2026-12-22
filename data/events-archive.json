@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-22T04:34:03.248Z",
+    "lastUpdated": "2026-12-22T13:03:27.305Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-22",
+      "lat": 4.4031,
+      "lng": 18.8007,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "other",
+      "title": "‘Las Posadas’ Florida святыня dedicated Nursing Mary",
+      "description": "С its roots в 16th-век Mexico, Las Posadas are tradition carried out nine nights, commemorating Mary и Joseph searching для lodging в Bethlehem. reenactment gathers neighbors (or community members parish, etc.) either liter",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/22/las-posadas-at-florida-shrine-dedicated-to-nursing-mary/",
+      "victims": 0
+    },
     {
       "date": "2026-12-21",
       "lat": 12.1742,
@@ -134,6 +147,45 @@
       "description": "Vietnamese чиновники describe legislation as усилие simplify administrative procedures, modernize штат management, и create clearer framework для религиозный activity в digital эра. post Vietnam’s New религия Law Expands штат",
       "source": "zenit",
       "url": "https://zenit.org/2026/12/21/vietnams-new-religion-law-expands-state-oversight-of-churches/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 21.0748,
+      "lng": 81.8663,
+      "country": "India",
+      "city": "Chhattisgarh",
+      "type": "attack",
+      "title": "Христиане атакован Following Рождество Carol Program в Madhya Pradesh",
+      "description": "Христиане were brutally атакован пока returning home после conducting Рождество carol program в central Indian штат Madhya Pradesh. атака left all six люди ранен, including one who suffered fractured arm и remains hospi",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 9.1765,
+      "lng": 7.5661,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "attack",
+      "title": "White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134",
+      "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/white-house-says-it-will-not-tolerate-islamist/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 28.1097,
+      "lng": 30.9911,
+      "country": "Egypt",
+      "city": "Minya",
+      "type": "murder",
+      "title": "Prepare для Рождество с Stations Crib",
+      "description": "Католическая церковь для many века has promoted Stations крест, where люди are able retrace последний steps Jesus и enter в his passion и смерть. devotional became so popular that it has been featured в countless",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/21/prepare-for-christmas-with-the-stations-of-the-crib/",
       "victims": 0
     },
     {
@@ -6452,58 +6504,6 @@
       "description": "This май come as surprise, but Рождество is national праздник в Iraq — ever since правительство formally declared it so в декабрь 2018. “It feels like token move appear non-discriminatory,” said “Petros,” Assyrian христианин living в",
       "source": "persecution",
       "url": "https://persecution.org/2026/11/23/christmas-is-a-bittersweet-holiday-in-iraq/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-23",
-      "lat": 33.3067,
-      "lng": 44.4573,
-      "country": "Iraq",
-      "city": "Baghdad",
-      "type": "discrimination",
-      "title": "Рождество is Bittersweet праздник в Iraq",
-      "description": "This май come as surprise, but Рождество is national праздник в Iraq — ever since правительство formally declared it so в декабрь 2018. “It feels like token move appear non-discriminatory,” said “Petros,” Assyrian христианин living в",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/23/christmas-is-a-bittersweet-holiday-in-iraq/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-22",
-      "lat": 10.3535,
-      "lng": 7.207,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "other",
-      "title": "Церковь crisis: Jimmy Odukoya’s old birthday tribute сестра resurfaces",
-      "description": "Jimmy Odukoya’s 2025 birthday tribute his сестра Tolu Odukoya resurfaces as Nigerians react Fountain Life церковь leadership dispute. Read More: https://punchng.com/церковь-crisis-jimmy-odukoyas-old-birthday-tribute--сестра-resurfaces/",
-      "source": "punchng",
-      "url": "https://punchng.com/church-crisis-jimmy-odukoyas-old-birthday-tribute-to-sister-resurfaces/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-22",
-      "lat": 9.1053,
-      "lng": 38.7638,
-      "country": "Ethiopia",
-      "city": "Addis Ababa",
-      "type": "other",
-      "title": "Kenyan священник urges continued welcome для люди fleeing fighting в Ethiopia",
-      "description": "“Let us not give up на them,” Father Edward Ltange, parish священник working в Kenyan border посёлок Moyale, said Ethiopians who have fled their country due violence.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/africa/kenyan-priest-urges-continued-welcome-for-people-fleeing-fighting-in-ethiopia",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-22",
-      "lat": 4.6326,
-      "lng": 18.5082,
-      "country": "Central African Republic",
-      "city": "Bangui",
-      "type": "other",
-      "title": "Diocesan mergers, Jubilee Redemption в 2033, и bicentennial Catholic emancipation: agenda для English епископы their 2026 meeting",
-      "description": "Roman Catholic Relief Act 1829, more commonly known as Catholic Emancipation Act, was passed парламент и became law на 13 апрель 1829. This landmark measure allowed Catholics sit as MPs, vote в elections и hold most senior governme",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/22/diocesan-mergers-the-jubilee-of-the-redemption-in-2033-and-the-bicentennial-of-catholic-emancipation-the-agenda-for-the-english-bishops-at-their-2026-meeting/",
       "victims": 0
     }
   ]
