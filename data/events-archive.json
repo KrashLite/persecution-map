@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-21T23:52:40.424Z",
+    "lastUpdated": "2026-12-22T04:34:03.248Z",
     "totalEvents": 500
   },
   "events": [
@@ -108,6 +108,32 @@
       "description": "SURABAYA, Indonesia (утро Star News) – Two недели после knife-wielding мусульманин разгромлен two христианин-owned food stalls и угрожали workers в Central Java провинция, Indonesia, eateries remain закрыт. owners, employees и residents w",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/12/knife-wielding-muslim-threatens-vandalizes-pork-stalls-in-indonesia/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 26.7698,
+      "lng": 80.8737,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "attack",
+      "title": "Христиане атакован Following Рождество Carol Program в Madhya Pradesh",
+      "description": "Христиане were brutally атакован пока returning home после conducting Рождество carol program в central Indian штат Madhya Pradesh. атака left all six люди ранен, including one who suffered fractured arm и remains hospi",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 21.0492,
+      "lng": 105.8719,
+      "country": "Vietnam",
+      "city": "Hanoi",
+      "type": "other",
+      "title": "Vietnam’s New религия Law Expands штат Oversight церкви",
+      "description": "Vietnamese чиновники describe legislation as усилие simplify administrative procedures, modernize штат management, и create clearer framework для религиозный activity в digital эра. post Vietnam’s New религия Law Expands штат",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/12/21/vietnams-new-religion-law-expands-state-oversight-of-churches/",
       "victims": 0
     },
     {
@@ -1187,6 +1213,19 @@
       "description": "Либералы display Ukrainian flags в their social media bios, pressure конгресс send more money Volodymyr Zelensky, и call президент Trump traitor для not doing more для Ukraine, country United штаты has no treaty obligation defend",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/nigeria-is-now-worlds-second-deadliest-conflict-zone/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-17",
+      "lat": 11.8988,
+      "lng": 8.7149,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "other",
+      "title": "U.S. епископы urge ‘solidarity’ с Nigerian христиане as White House condemns ‘резня’ 134",
+      "description": "U.S. епископы’ комитет на International Justice и Peace urged international support для Nigerian христиане, пока White House штаты it is working с Nigeria address problem.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
       "victims": 0
     },
     {
@@ -6465,45 +6504,6 @@
       "description": "Roman Catholic Relief Act 1829, more commonly known as Catholic Emancipation Act, was passed парламент и became law на 13 апрель 1829. This landmark measure allowed Catholics sit as MPs, vote в elections и hold most senior governme",
       "source": "zenit",
       "url": "https://zenit.org/2026/11/22/diocesan-mergers-the-jubilee-of-the-redemption-in-2033-and-the-bicentennial-of-catholic-emancipation-the-agenda-for-the-english-bishops-at-their-2026-meeting/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-21",
-      "lat": 10.7041,
-      "lng": 106.421,
-      "country": "Vietnam",
-      "city": "Ho Chi Minh City",
-      "type": "other",
-      "title": "Redemptorist священники Protest Vietnam’s коммунист правительство снос церковь",
-      "description": "Власти have begun tearing down what was однажды known as L’Accueil. священники acquired property в 1930, but municipality wants replace it с public park и parking lot. в past, facility provided shelter thousand",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/20/redemptorist-priests-protest-vietnams-communist-government-over-the-demolition-of-a-church/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-21",
-      "lat": 9.3134,
-      "lng": 7.3117,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Mega церкви face succession heat",
-      "description": "Fountain Life crisis puts церковь succession под scrutiny, reviving comments Kumuyi, Adeboye и Oyedepo на leadership transitions в Nigeria. Read More: https://punchng.com/mega-церкви-face-succession-heat/",
-      "source": "punchng",
-      "url": "https://punchng.com/mega-churches-face-succession-heat/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-21",
-      "lat": 9.0201,
-      "lng": 9.4696,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "kidnapping",
-      "title": "Forgotten: семьи agonise pupils, прихожане still в плен",
-      "description": "No fewer than 640 Nigerians, including schoolchildren и прихожане похищен в Borno и Niger штаты, remain в плен as семьи agonise dela Read More: https://punchng.com/forgotten-семьи-agonise--pupils-прихожане-still-в-ca",
-      "source": "punchng",
-      "url": "https://punchng.com/forgotten-families-agonise-over-pupils-worshippers-still-in-captivity/?utm_source=rss.punchng.com&utm_medium=web",
       "victims": 0
     }
   ]
