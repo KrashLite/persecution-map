@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-23T03:47:53.512Z",
+    "lastUpdated": "2026-12-23T12:47:34.271Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-23",
+      "lat": -12.2372,
+      "lng": 40.5403,
+      "country": "Mozambique",
+      "city": "Cabo Delgado",
+      "type": "murder",
+      "title": "Христиане обезглавлен исламист повстанцы в Mozambique",
+      "description": "Two христиане were обезглавлен исламист повстанцы в northern Mozambique после telling their captors they were followers Jesus Christ, according епископ Pemba, António Juliasse.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/christians-beheaded-by-islamist-insurgents-in-mozambique",
+      "victims": 0
+    },
     {
       "date": "2026-12-22",
       "lat": 4.4031,
@@ -290,6 +303,32 @@
       "description": "Vietnamese чиновники describe legislation as усилие simplify administrative procedures, modernize штат management, и create clearer framework для религиозный activity в digital эра. post Vietnam’s New религия Law Expands штат",
       "source": "zenit",
       "url": "https://zenit.org/2026/12/21/vietnams-new-religion-law-expands-state-oversight-of-churches/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 26.8105,
+      "lng": 81.0223,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "discrimination",
+      "title": "20-год-Old церковь снесён в South India",
+      "description": "Церковь belonging Pentecostal Mission (TPM) was reportedly снесён на Dec. 12 в Andhra Pradesh, India, после standing для nearly 20 годы. церковь leaders и locals said building, located в Uppagu под Gopavaram Panchayat в Pro",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/20-year-old-church-demolished-in-south-india/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 6.6427,
+      "lng": 3.305,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "attack",
+      "title": "White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134",
+      "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/white-house-says-it-will-not-tolerate-islamist/",
       "victims": 0
     },
     {
@@ -875,6 +914,19 @@
       "description": "На Dec. 8, Egyptian суд held its окончательный hearing на Said Mansour Rezk Abdelrazek, who is обвинён с contempt для ислам, disseminating false information, и joining террорист organization. However, his only crime has been his обращение из",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/18/coptic-christian-fights-false-charges-lawyer-receives-death-threats/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-18",
+      "lat": 9.1566,
+      "lng": 9.7274,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "other",
+      "title": "Nigeria христиане Call для End геноцид as Рождество Approaches",
+      "description": "Nigeria's embattled христиане have called для increased security around церкви и vulnerable communities ahead Рождество пока looking U.S. step forward и help в tackling религиозный гонение. post Nigeria христиане Call для",
+      "source": "newsapi:Breitbart News",
+      "url": "https://www.breitbart.com/europe/2026/12/18/nigeria-christians-call-for-end-to-genocide-as-christmas-approaches/",
       "victims": 0
     },
     {
@@ -6452,58 +6504,6 @@
       "description": "19-год-old христианский фермер, Jesse понедельник, lost one his hands после suspected пастухи фулани атакован three young мужчины working на their farmland в Rewienku деревня, Miango район, Bassa Local правительство Area плато штат, на понедельник, Nov.",
       "source": "persecution",
       "url": "https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 10.6615,
-      "lng": 7.3839,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "attack",
-      "title": "19-год-Old христианский фермер в Nigeria Loses Hand в атака",
-      "description": "19-год-old христианский фермер, Jesse понедельник, lost one his hands после suspected пастухи фулани атакован three young мужчины working на their farmland в Rewienku деревня, Miango район, Bassa Local правительство Area плато штат, на понедельник, Nov.",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 30.0462,
-      "lng": 31.4437,
-      "country": "Egypt",
-      "city": "Cairo",
-      "type": "murder",
-      "title": "Calls для Egypt release христианин-конверт facing смертный приговор",
-      "description": "Six US lawmakers have called на Egypt’s президент release Said Abdelrazek, христианин-конверт who has been задержан since июль 2025 и could face смерть penalty.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 12.0082,
-      "lng": 8.7806,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "other",
-      "title": "Преследуемый христиане speak power вера и forgiveness",
-      "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 20.8169,
-      "lng": 85.0754,
-      "country": "India",
-      "city": "Odisha",
-      "type": "discrimination",
-      "title": "Христианская семья 8 выселен, Left Homeless в India",
-      "description": "Христианская семья eight в Sukma район Chhattisgarh, India, was left homeless после индус nationalists ransacked и снесён their home на утро Nov. 16. во время выселение, семья’s essential household items — includin",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/christian-family-of-8-evicted-left-homeless-in-india/",
       "victims": 0
     }
   ]
