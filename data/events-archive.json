@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-22T22:33:58.304Z",
+    "lastUpdated": "2026-12-23T03:47:53.512Z",
     "totalEvents": 500
   },
   "events": [
@@ -51,6 +51,19 @@
       "lng": 13.0694,
       "country": "Nigeria",
       "city": "Borno",
+      "type": "other",
+      "title": "‎Fuel subsidy removal has made Nigeria investor-friendly – первый lady",
+      "description": "‎“We all know what Библия says: he who does not work must not eat. Let us work together get this bountiful harvest. It is год plenty и prosperity,” she said. post ‎Fuel subsidy removal has made Nigeria investor-friendly – первый lady",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/fuel-subsidy-removal-has-made-nigeria-investor-friendly-first-lady/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-22",
+      "lat": 11.9912,
+      "lng": 8.4118,
+      "country": "Nigeria",
+      "city": "Kano",
       "type": "other",
       "title": "‎Fuel subsidy removal has made Nigeria investor-friendly – первый lady",
       "description": "‎“We all know what Библия says: he who does not work must not eat. Let us work together get this bountiful harvest. It is год plenty и prosperity,” she said. post ‎Fuel subsidy removal has made Nigeria investor-friendly – первый lady",
@@ -264,6 +277,19 @@
       "description": "Католическая церковь для many века has promoted Stations крест, where люди are able retrace последний steps Jesus и enter в his passion и смерть. devotional became so popular that it has been featured в countless",
       "source": "aleteia",
       "url": "https://aleteia.org/2026/12/21/prepare-for-christmas-with-the-stations-of-the-crib/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 10.9576,
+      "lng": 106.6932,
+      "country": "Vietnam",
+      "city": "Ho Chi Minh City",
+      "type": "other",
+      "title": "Vietnam’s New религия Law Expands штат Oversight церкви",
+      "description": "Vietnamese чиновники describe legislation as усилие simplify administrative procedures, modernize штат management, и create clearer framework для религиозный activity в digital эра. post Vietnam’s New религия Law Expands штат",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/12/21/vietnams-new-religion-law-expands-state-oversight-of-churches/",
       "victims": 0
     },
     {
@@ -6478,32 +6504,6 @@
       "description": "Христианская семья eight в Sukma район Chhattisgarh, India, was left homeless после индус nationalists ransacked и снесён their home на утро Nov. 16. во время выселение, семья’s essential household items — includin",
       "source": "persecution",
       "url": "https://persecution.org/2026/11/24/christian-family-of-8-evicted-left-homeless-in-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 6.3696,
-      "lng": 3.4049,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "other",
-      "title": "Преследуемый христиане speak power вера и forgiveness",
-      "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-23",
-      "lat": 15.3837,
-      "lng": 32.5363,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "other",
-      "title": "Vast medieval церковь emerges из Sudanese пустыня",
-      "description": "Sudanese-Polish archaeological team has reached original floor what май be largest церковь ever built в medieval христианин Africa, uncovering monumental staircase в process и raising new questions о религиозный geography o",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/11/23/a-vast-medieval-church-emerges-from-the-sudanese-desert/",
       "victims": 0
     }
   ]
