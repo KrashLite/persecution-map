@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-23T22:21:24.386Z",
+    "lastUpdated": "2026-12-24T03:51:44.698Z",
     "totalEvents": 500
   },
   "events": [
@@ -90,6 +90,71 @@
       "lng": 82.0641,
       "country": "India",
       "city": "Chhattisgarh",
+      "type": "arrest",
+      "title": "Indian архиепископ denies urging христиане join политический party после interview row",
+      "description": "Архиепископ Mar Thomas Tharayil Changanassery said приговор в his Dec. 20 interview was misread. He said he regretted controversy и had never sided с any политический party.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 6.4153,
+      "lng": 3.367,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Операция Enduring Peace Assures плато Residents Рождество Security после декабрь убийства",
+      "description": "Nigerian военные власти have assured residents плато штат that security will be strengthened во время Рождество и Новый год celebrations, following series атаки на predominantly христианские общины that left more than 100 Christia",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings/",
+      "victims": 100
+    },
+    {
+      "date": "2026-12-23",
+      "lat": -26.1944,
+      "lng": 32.7314,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "murder",
+      "title": "Христиане обезглавлен исламист повстанцы в Mozambique",
+      "description": "Two христиане were обезглавлен исламист повстанцы в northern Mozambique после telling their captors they were followers Jesus Christ, according епископ Pemba, António Juliasse.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/christians-beheaded-by-islamist-insurgents-in-mozambique",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-23",
+      "lat": -25.7888,
+      "lng": 32.4653,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "attack",
+      "title": "Исламское государство боевики deliberately targeting христиане в Mozambique",
+      "description": "Церковь leaders have appealed для peace ahead Рождество amid growing concerns targeting христианские общины исламист экстремисты across Africa.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/islamic-state-militants-deliberately-targeting-christians-in-mozambique",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 4.4202,
+      "lng": 18.6786,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "arrest",
+      "title": "Hong Kong кардинал Рождество message warns security focus hurts morale",
+      "description": "Hong Kong’s правительство быстро pushed back после кардинал Stephen Chow urged “inner peace” “external security,” день после заключён Catholic publisher Jimmy Lai was reported hospitalized.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 21.1214,
+      "lng": 85.3459,
+      "country": "India",
+      "city": "Odisha",
       "type": "arrest",
       "title": "Indian архиепископ denies urging христиане join политический party после interview row",
       "description": "Архиепископ Mar Thomas Tharayil Changanassery said приговор в his Dec. 20 interview was misread. He said he regretted controversy и had never sided с any политический party.",
@@ -420,6 +485,19 @@
       "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/white-house-says-it-will-not-tolerate-islamist/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 28.872,
+      "lng": 76.985,
+      "country": "India",
+      "city": "Delhi",
+      "type": "attack",
+      "title": "Христиане атакован Following Рождество Carol Program в Madhya Pradesh",
+      "description": "Христиане were brutally атакован пока returning home после conducting Рождество carol program в central Indian штат Madhya Pradesh. атака left all six люди ранен, including one who suffered fractured arm и remains hospi",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh/",
       "victims": 0
     },
     {
@@ -6427,84 +6505,6 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack/",
       "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 15.3823,
-      "lng": 32.6823,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "attack",
-      "title": "Violence Strikes прихожане в South Sudan’s Gorom лагерь беженцев",
-      "description": "Around 8:30.m. на воскресенье, Nov. 15, courtyard Darfur христианин совет церковь в Gorom лагерь беженцев near Juba, South Sudan, became scene sudden violence. As прихожане gathered для молитва, group led Baqir Muhammad Saleh launche",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/violence-strikes-worshippers-in-south-sudans-gorom-refugee-camp/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 21.7097,
-      "lng": 96.0635,
-      "country": "Myanmar",
-      "city": "Mandalay",
-      "type": "murder",
-      "title": "ICJ Issues Historic Ruling на геноцид Rohingya Minority в Myanmar",
-      "description": "International суд Justice (ICJ) ruled на прошлой неделе that Myanmar committed геноцид against its Rohingya мусульманин minority population, marking первый time world’s highest суд has found штат directly responsible для committing геноцид.",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/icj-issues-historic-ruling-on-genocide-of-rohingya-minority-in-myanmar/",
-      "victims": 150
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 27.871,
-      "lng": 30.613,
-      "country": "Egypt",
-      "city": "Minya",
-      "type": "murder",
-      "title": "Calls для Egypt release христианин-конверт facing смертный приговор",
-      "description": "Six US lawmakers have called на Egypt’s президент release Said Abdelrazek, христианин-конверт who has been задержан since июль 2025 и could face смерть penalty.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 9.2804,
-      "lng": 9.7351,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "other",
-      "title": "Преследуемый христиане speak power вера и forgiveness",
-      "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 11.9465,
-      "lng": 8.6034,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "attack",
-      "title": "Ислам: фулани боевики Kill 14 христиане в плато штат, Nigeria",
-      "description": "Убийства occurred between воскресенье, Nov. 15, и понедельник, Nov. 16, в Mangu, Riyom, Barkin Ladi и Bokkos local правительство areas, according community sources и local security groups. Armed attackers reportedly targeted rural поселения и am",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/24/islam-fulani-militants-kill-14-christians-in-plateau-state-nigeria/",
-      "victims": 14
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 16.7737,
-      "lng": 96.1059,
-      "country": "Myanmar",
-      "city": "Yangon",
-      "type": "murder",
-      "title": "ICJ Issues Historic Ruling на геноцид Rohingya Minority в Myanmar",
-      "description": "International суд Justice (ICJ) ruled на прошлой неделе that Myanmar committed геноцид against its Rohingya мусульманин minority population, marking первый time world’s highest суд has found штат directly responsible для committing геноцид.",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/icj-issues-historic-ruling-on-genocide-of-rohingya-minority-in-myanmar/",
-      "victims": 150
     }
   ]
 }
