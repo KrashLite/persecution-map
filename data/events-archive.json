@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-24T03:51:44.698Z",
+    "lastUpdated": "2026-12-24T12:53:34.091Z",
     "totalEvents": 500
   },
   "events": [
@@ -498,6 +498,45 @@
       "description": "Христиане were brutally атакован пока returning home после conducting Рождество carol program в central Indian штат Madhya Pradesh. атака left all six люди ранен, including one who suffered fractured arm и remains hospi",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 20.8814,
+      "lng": 85.0333,
+      "country": "India",
+      "city": "Odisha",
+      "type": "attack",
+      "title": "Христиане атакован Following Рождество Carol Program в Madhya Pradesh",
+      "description": "Христиане were brutally атакован пока returning home после conducting Рождество carol program в central Indian штат Madhya Pradesh. атака left all six люди ранен, including one who suffered fractured arm и remains hospi",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/christians-attacked-following-christmas-carol-program-in-madhya-pradesh/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 28.5757,
+      "lng": 76.9351,
+      "country": "India",
+      "city": "Delhi",
+      "type": "discrimination",
+      "title": "20-год-Old церковь снесён в South India",
+      "description": "Церковь belonging Pentecostal Mission (TPM) was reportedly снесён на Dec. 12 в Andhra Pradesh, India, после standing для nearly 20 годы. церковь leaders и locals said building, located в Uppagu под Gopavaram Panchayat в Pro",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/20-year-old-church-demolished-in-south-india/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 10.4298,
+      "lng": 7.6072,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "attack",
+      "title": "White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134",
+      "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/white-house-says-it-will-not-tolerate-islamist/",
       "victims": 0
     },
     {
@@ -6465,45 +6504,6 @@
       "description": "Six US lawmakers have called на Egypt’s президент release Said Abdelrazek, христианин-конверт who has been задержан since июль 2025 и could face смерть penalty.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 9.2889,
-      "lng": 7.5696,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Преследуемый христиане speak power вера и forgiveness",
-      "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 9.2384,
-      "lng": 7.7099,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "attack",
-      "title": "Ислам: фулани боевики Kill 14 христиане в плато штат, Nigeria",
-      "description": "Убийства occurred between воскресенье, Nov. 15, и понедельник, Nov. 16, в Mangu, Riyom, Barkin Ladi и Bokkos local правительство areas, according community sources и local security groups. Armed attackers reportedly targeted rural поселения и am",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/24/islam-fulani-militants-kill-14-christians-in-plateau-state-nigeria/",
-      "victims": 14
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 11.8132,
-      "lng": 13.3601,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "attack",
-      "title": "19-год-Old христианский фермер в Nigeria Loses Hand в атака",
-      "description": "19-год-old христианский фермер, Jesse понедельник, lost one his hands после suspected пастухи фулани атакован three young мужчины working на their farmland в Rewienku деревня, Miango район, Bassa Local правительство Area плато штат, на понедельник, Nov.",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/19-year-old-christian-farmer-in-nigeria-loses-hand-in-attack/",
       "victims": 0
     }
   ]
