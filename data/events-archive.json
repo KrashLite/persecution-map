@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-24T12:53:34.091Z",
+    "lastUpdated": "2026-12-24T22:16:43.931Z",
     "totalEvents": 500
   },
   "events": [
@@ -161,6 +161,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
       "victims": 0
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 8.9689,
+      "lng": 7.6101,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "murder",
+      "title": "Операция Enduring Peace Assures плато Residents Рождество Security после декабрь убийства",
+      "description": "Nigerian военные власти have assured residents плато штат that security will be strengthened во время Рождество и Новый год celebrations, following series атаки на predominantly христианские общины that left more than 100 Christia",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings/",
+      "victims": 100
     },
     {
       "date": "2026-12-22",
@@ -532,6 +545,19 @@
       "lng": 7.6072,
       "country": "Nigeria",
       "city": "Kaduna",
+      "type": "attack",
+      "title": "White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134",
+      "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/white-house-says-it-will-not-tolerate-islamist/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 12.2184,
+      "lng": 8.692,
+      "country": "Nigeria",
+      "city": "Kano",
       "type": "attack",
       "title": "White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134",
       "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
@@ -6478,32 +6504,6 @@
       "description": "According Redemptorists, heavy machinery began demolishing structure пока священники, религиозный братья, и parishioners gathered nearby в молитва. снос continued through Nov. 18, leaving property leveled и fenced off.",
       "source": "zenit",
       "url": "https://zenit.org/2026/11/23/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 28.8496,
-      "lng": 76.9107,
-      "country": "India",
-      "city": "Delhi",
-      "type": "discrimination",
-      "title": "Христианская семья 8 выселен, Left Homeless в India",
-      "description": "Христианская семья eight в Sukma район Chhattisgarh, India, was left homeless после индус nationalists ransacked и снесён their home на утро Nov. 16. во время выселение, семья’s essential household items — includin",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/christian-family-of-8-evicted-left-homeless-in-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 29.3116,
-      "lng": 33.0256,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "murder",
-      "title": "Calls для Egypt release христианин-конверт facing смертный приговор",
-      "description": "Six US lawmakers have called на Egypt’s президент release Said Abdelrazek, христианин-конверт who has been задержан since июль 2025 и could face смерть penalty.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/calls-for-egypt-to-release-christian-convert-facing-death-sentence",
       "victims": 0
     }
   ]
