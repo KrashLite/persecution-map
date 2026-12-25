@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-25T12:44:32.834Z",
+    "lastUpdated": "2026-12-25T22:15:22.918Z",
     "totalEvents": 500
   },
   "events": [
@@ -43,6 +43,71 @@
       "description": "Kebbi губернатор Nasir Idris urges христиане use Рождество promote религиозный tolerance, unity и peaceful coexistence, и pray для peace в Niger Read More: https://punchng.com/Рождество-kebbi-gov-urges-религиозный-tolerance-peaceful-coexist",
       "source": "punchng",
       "url": "https://punchng.com/christmas-kebbi-gov-urges-religious-tolerance-peaceful-coexistence/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 16.9624,
+      "lng": 96.1419,
+      "country": "Myanmar",
+      "city": "Yangon",
+      "type": "attack",
+      "title": "Крест осквернён, церкви разрушен в Myanmar дни до Рождество",
+      "description": "Several Burmese церковь buildings have been разрушен и повреждён Tatmadaw военные junta в неделя leading up Рождество день. Burma Research Institute (BRI) и local news sources within Myanmar reported осквернение крест",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/25/cross-desecrated-churches-destroyed-in-myanmar-days-before-christmas/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 4.294,
+      "lng": 18.4471,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "murder",
+      "title": "Jesus isn’t only “saint” celebrated на Рождество",
+      "description": "Unless you follow extensive “Saint день” calendar, you might be surprised discover that Solemnity Nativity Our Lord is not sole celebration listed для декабрь 25. course, significance Рождество surpasses any o",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/25/jesus-isnt-the-only-saint-celebrated-on-christmas/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 6.4217,
+      "lng": 3.5374,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Рождество: Shettima reassures Nigerians improve living conditions, security",
+      "description": "Shettima, who felicitated с христиане, urged citizens draw inspiration из life и teachings Jesus Christ, particularly his enduring message love, sacrifice, forgiveness, и compassion. post Рождество: Shettima reassures N",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/christmas-shettima-reassures-nigerians-of-improve-living-conditions-security/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 9.0629,
+      "lng": 9.7457,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "other",
+      "title": "Nigeria’s strength lies в unity, not религиозный differences — Gombe gov",
+      "description": "Gombe губернатор Inuwa Yahaya warns against exploiting религиозный differences для политический gain, urging peace и unity as христиане paid Рождество homage. Read More: https://punchng.com/nigerias-strength-lies-в-unity-not-религиозный-differences-gombe",
+      "source": "punchng",
+      "url": "https://punchng.com/nigerias-strength-lies-in-unity-not-religious-differences-gombe-gov/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-24",
+      "lat": 35.2214,
+      "lng": 44.1957,
+      "country": "Iraq",
+      "city": "Kirkuk",
+      "type": "other",
+      "title": "Vanishing христиане Middle East — и safe haven в Israel",
+      "description": "Israel's христиане openly celebrate Рождество пока Iraq's христианское население fell 90 percent since 2011, stark религиозный гонение divide.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/opinion/vanishing-christians-middle-east-safe-haven-israel",
       "victims": 0
     },
     {
@@ -226,6 +291,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
       "victims": 0
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 11.9488,
+      "lng": 13.0887,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Операция Enduring Peace Assures плато Residents Рождество Security после декабрь убийства",
+      "description": "Nigerian военные власти have assured residents плато штат that security will be strengthened во время Рождество и Новый год celebrations, following series атаки на predominantly христианские общины that left more than 100 Christia",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings/",
+      "victims": 100
     },
     {
       "date": "2026-12-22",
@@ -615,6 +693,19 @@
       "description": "U.S. post White House Says It ‘Will Not Tolerate исламист террористы’ после боевики Burn церкви в Nigeria’s христианин деревни, убийство 134 appeared первый на Gateway Pundit.",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/white-house-says-it-will-not-tolerate-islamist/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-21",
+      "lat": 21.0845,
+      "lng": 85.1258,
+      "country": "India",
+      "city": "Odisha",
+      "type": "discrimination",
+      "title": "20-год-Old церковь снесён в South India",
+      "description": "Церковь belonging Pentecostal Mission (TPM) was reportedly снесён на Dec. 12 в Andhra Pradesh, India, после standing для nearly 20 годы. церковь leaders и locals said building, located в Uppagu под Gopavaram Panchayat в Pro",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/21/20-year-old-church-demolished-in-south-india/",
       "victims": 0
     },
     {
@@ -6413,97 +6504,6 @@
       "description": "Кардинал Oswald Gracias, emeritus Mumbai, told Crux сейчас Menamparampil was “ fearless bridge-builder” who worked tirelessly для peace, reconciliation, и христианин unity. post церковь в India mourns passing beloved архиепископ, сила для",
       "source": "crux",
       "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-25",
-      "lat": 19.08,
-      "lng": 72.7108,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "discrimination",
-      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
-      "description": "Церковь в India’s eastern штат Odisha was снесён под supervision правительство власти день после its owner reported that villagers had разгромлен building, raising fresh concerns о treatment христианские меньшинства",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/25/church-demolished-in-indias-odisha-state-after-mob-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-25",
-      "lat": 28.6846,
-      "lng": 76.9006,
-      "country": "India",
-      "city": "Delhi",
-      "type": "other",
-      "title": "Церковь в India mourns passing beloved архиепископ, сила для peace и reconciliation",
-      "description": "Кардинал Oswald Gracias, emeritus Mumbai, told Crux сейчас Menamparampil was “ fearless bridge-builder” who worked tirelessly для peace, reconciliation, и христианин unity. post церковь в India mourns passing beloved архиепископ, сила для",
-      "source": "crux",
-      "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-25",
-      "lat": 28.585,
-      "lng": 77.2484,
-      "country": "India",
-      "city": "Delhi",
-      "type": "discrimination",
-      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
-      "description": "Церковь в India’s eastern штат Odisha was снесён под supervision правительство власти день после its owner reported that villagers had разгромлен building, raising fresh concerns о treatment христианские меньшинства",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/25/church-demolished-in-indias-odisha-state-after-mob-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-25",
-      "lat": 21.1129,
-      "lng": 85.0241,
-      "country": "India",
-      "city": "Odisha",
-      "type": "other",
-      "title": "Церковь в India mourns passing beloved архиепископ, сила для peace и reconciliation",
-      "description": "Кардинал Oswald Gracias, emeritus Mumbai, told Crux сейчас Menamparampil was “ fearless bridge-builder” who worked tirelessly для peace, reconciliation, и христианин unity. post церковь в India mourns passing beloved архиепископ, сила для",
-      "source": "crux",
-      "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-25",
-      "lat": 26.8725,
-      "lng": 81.1177,
-      "country": "India",
-      "city": "Uttar Pradesh",
-      "type": "discrimination",
-      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
-      "description": "Церковь в India’s eastern штат Odisha was снесён под supervision правительство власти день после its owner reported that villagers had разгромлен building, raising fresh concerns о treatment христианские меньшинства",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/25/church-demolished-in-indias-odisha-state-after-mob-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 20.7742,
-      "lng": 84.8743,
-      "country": "India",
-      "city": "Odisha",
-      "type": "attack",
-      "title": "Индус Nationalists Target христиане в West Bengal, India",
-      "description": "Независимый tracking research group India Hate Lab verified 60 hate crime incidents explicitly targeting христианин люди, domestic fellowships, и institutional properties within West Bengal во время same период, confirming widesp",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/23/hindu-nationalists-target-christians-in-west-bengal-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 10.794,
-      "lng": 106.7788,
-      "country": "Vietnam",
-      "city": "Ho Chi Minh City",
-      "type": "other",
-      "title": "Vietnam Demolishes Historic Catholic Property Amid церковь Land Dispute",
-      "description": "According Redemptorists, heavy machinery began demolishing structure пока священники, религиозный братья, и parishioners gathered nearby в молитва. снос continued through Nov. 18, leaving property leveled и fenced off.",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/23/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
       "victims": 0
     }
   ]
