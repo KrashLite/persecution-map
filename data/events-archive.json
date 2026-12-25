@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-24T22:16:43.931Z",
+    "lastUpdated": "2026-12-25T03:36:02.763Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-25",
+      "lat": 22.1128,
+      "lng": 95.8964,
+      "country": "Myanmar",
+      "city": "Mandalay",
+      "type": "attack",
+      "title": "Крест осквернён, церкви разрушен в Myanmar дни до Рождество",
+      "description": "Several Burmese церковь buildings have been разрушен и повреждён Tatmadaw военные junta в неделя leading up Рождество день. Burma Research Institute (BRI) и local news sources within Myanmar reported осквернение крест",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/25/cross-desecrated-churches-destroyed-in-myanmar-days-before-christmas/",
+      "victims": 0
+    },
     {
       "date": "2026-12-23",
       "lat": -12.2372,
@@ -6491,19 +6504,6 @@
       "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 20.923,
-      "lng": 105.8816,
-      "country": "Vietnam",
-      "city": "Hanoi",
-      "type": "other",
-      "title": "Vietnam Demolishes Historic Catholic Property Amid церковь Land Dispute",
-      "description": "According Redemptorists, heavy machinery began demolishing structure пока священники, религиозный братья, и parishioners gathered nearby в молитва. снос continued through Nov. 18, leaving property leveled и fenced off.",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/23/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
       "victims": 0
     }
   ]
