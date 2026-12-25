@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-25T03:36:02.763Z",
+    "lastUpdated": "2026-12-25T12:44:32.834Z",
     "totalEvents": 500
   },
   "events": [
@@ -17,6 +17,32 @@
       "description": "Several Burmese церковь buildings have been разрушен и повреждён Tatmadaw военные junta в неделя leading up Рождество день. Burma Research Institute (BRI) и local news sources within Myanmar reported осквернение крест",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/25/cross-desecrated-churches-destroyed-in-myanmar-days-before-christmas/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 6.6364,
+      "lng": 3.4735,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "Atiku describes 2026 Рождество as worst праздник в Nigeria’s history",
+      "description": "Atiku made remark в his Рождество message христиане в Nigeria и around world, where he lamented that hunger и financial трудности had overshadowed сезон celebration в many households. post Atiku describes 2026 Christ",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/atiku-describes-2026-christmas-as-worst-holiday-in-nigerias-history/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 13.2687,
+      "lng": 2.3172,
+      "country": "Niger",
+      "city": "Niamey",
+      "type": "other",
+      "title": "Рождество: Kebbi gov urges религиозный tolerance, peaceful coexistence",
+      "description": "Kebbi губернатор Nasir Idris urges христиане use Рождество promote религиозный tolerance, unity и peaceful coexistence, и pray для peace в Niger Read More: https://punchng.com/Рождество-kebbi-gov-urges-религиозный-tolerance-peaceful-coexist",
+      "source": "punchng",
+      "url": "https://punchng.com/christmas-kebbi-gov-urges-religious-tolerance-peaceful-coexistence/?utm_source=rss.punchng.com&utm_medium=web",
       "victims": 0
     },
     {
@@ -187,6 +213,19 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings/",
       "victims": 100
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 28.5234,
+      "lng": 77.0545,
+      "country": "India",
+      "city": "Delhi",
+      "type": "arrest",
+      "title": "Indian архиепископ denies urging христиане join политический party после interview row",
+      "description": "Архиепископ Mar Thomas Tharayil Changanassery said приговор в his Dec. 20 interview was misread. He said he regretted controversy и had never sided с any политический party.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
+      "victims": 0
     },
     {
       "date": "2026-12-22",
@@ -6465,45 +6504,6 @@
       "description": "According Redemptorists, heavy machinery began demolishing structure пока священники, религиозный братья, и parishioners gathered nearby в молитва. снос continued through Nov. 18, leaving property leveled и fenced off.",
       "source": "zenit",
       "url": "https://zenit.org/2026/11/23/vietnam-demolishes-historic-catholic-property-amid-church-land-dispute/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 9.0555,
-      "lng": 9.2991,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "discrimination",
-      "title": "Церковь защитники good governance ahead elections",
-      "description": "Cherubim и Seraphim церковь urges Nigerians seek divine guidance до февраль 2027 elections as it begins its Fogo Olorun Han Band centenary Read More: https://punchng.com/церковь-защитники-good-governance-ahead--elections/",
-      "source": "punchng",
-      "url": "https://punchng.com/church-advocates-good-governance-ahead-of-elections/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 21.1926,
-      "lng": 81.7206,
-      "country": "India",
-      "city": "Chhattisgarh",
-      "type": "discrimination",
-      "title": "Христианская семья 8 выселен, Left Homeless в India",
-      "description": "Христианская семья eight в Sukma район Chhattisgarh, India, was left homeless после индус nationalists ransacked и снесён their home на утро Nov. 16. во время выселение, семья’s essential household items — includin",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/24/christian-family-of-8-evicted-left-homeless-in-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-24",
-      "lat": 11.8168,
-      "lng": 13.3394,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "Преследуемый христиане speak power вера и forgiveness",
-      "description": "Nigeria и North Korea are both в world's top 10 persecutors христиане.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/persecuted-christians-speak-of-power-of-faith-and-forgiveness",
       "victims": 0
     }
   ]
