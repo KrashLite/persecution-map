@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-26T17:24:22.546Z",
+    "lastUpdated": "2026-12-26T21:09:08.393Z",
     "totalEvents": 500
   },
   "events": [
@@ -95,6 +95,45 @@
       "description": "Военные вертолёт carrying ранен soldiers crashed в Warrap штат, South Sudan, убийство all 15 на board, local чиновники told AFP. It was accident Read More: https://punchng.com/военные-вертолёт-crash-kills-15-в-south-sudan/",
       "source": "punchng",
       "url": "https://punchng.com/military-helicopter-crash-kills-15-in-south-sudan/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 21.193,
+      "lng": 85.3142,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "В spirit St. Stephen, major vocation министерство opens диаконы",
+      "description": "В 1934 four Catholic businessmen в Seattle, Washington, met talk о how they could more faithfully serve церковь. Immediate past президент US совет, Dr. Anne Roat, provided this summary Aleteia relating how Serra International",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/26/in-spirit-of-st-stephen-major-vocation-ministry-opens-to-deacons/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 10.5001,
+      "lng": 7.6324,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "arrest",
+      "title": "Пастор Bolaji honours полиция invitation, accuser арестован",
+      "description": "Harvesters’ пастор Bolaji Idowu appeared до Lagos полиция allegations hairstylist Callistus Obinna, who was арестован his Lekki residence. Read More: https://punchng.com/пастор-bolaji-honours-полиция-invitation-accuser-арестован/",
+      "source": "punchng",
+      "url": "https://punchng.com/pastor-bolaji-honours-police-invitation-accuser-arrested/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": -1.4574,
+      "lng": 36.8075,
+      "country": "Kenya",
+      "city": "Nairobi",
+      "type": "attack",
+      "title": "Атака Leaves пастор в Uganda с Broken Leg",
+      "description": "NAIROBI, Kenya (утро Star News) – мусульманин брат пастор в eastern Uganda led three мужчины атака convert из ислам для trying construct церковь building на семья land, sources said. пастор Ahamada Hasakya was hospitalized Eb",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/attack-leaves-pastor-in-uganda-with-broken-leg-in-uganda/",
       "victims": 0
     },
     {
@@ -215,6 +254,32 @@
       "victims": 0
     },
     {
+      "date": "2026-12-25",
+      "lat": 9.277,
+      "lng": 7.2398,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "other",
+      "title": "One год после Trump’s Рождество Strikes, What Has Actually Changed для Nigeria’s христиане?",
+      "description": "Little has changed для Nigerian христиане, those supporting выжившие и raising awareness гонение told Daily Caller.",
+      "source": "newsapi:The Daily Caller",
+      "url": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 9.0133,
+      "lng": 7.2442,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "discrimination",
+      "title": "Христиане face угроза this Рождество в African nation amid GOP push restrict US aid, defense chief warns",
+      "description": "Nigeria seeks more Trump военные aid год после Рождество день strikes на Исламское государство, warning Republican limits could worsen христианин атаки.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
+      "victims": 0
+    },
+    {
       "date": "2026-12-24",
       "lat": 35.2214,
       "lng": 44.1957,
@@ -233,6 +298,19 @@
       "lng": 43.0178,
       "country": "Iraq",
       "city": "Mosul",
+      "type": "other",
+      "title": "Vanishing христиане Middle East — и safe haven в Israel",
+      "description": "Israel's христиане openly celebrate Рождество пока Iraq's христианское население fell 90 percent since 2011, stark религиозный гонение divide.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/opinion/vanishing-christians-middle-east-safe-haven-israel",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-24",
+      "lat": 33.5249,
+      "lng": 44.4141,
+      "country": "Iraq",
+      "city": "Baghdad",
       "type": "other",
       "title": "Vanishing христиане Middle East — и safe haven в Israel",
       "description": "Israel's христиане openly celebrate Рождество пока Iraq's христианское население fell 90 percent since 2011, stark религиозный гонение divide.",
@@ -6426,84 +6504,6 @@
       "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 9.418,
-      "lng": 9.4612,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "kidnapping",
-      "title": "9 христиане Remain пленник после Kaduna церковь похищение",
-      "description": "Nine христиане remain в плен после боевики похищен 12 прихожане во время воскресенье церковь service в Kurmin Wali community, Chikun Local правительство Area Kaduna штат, according церковь leaders. христианин Association Nigeria (CAN),",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
-      "victims": 9
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 9.3128,
-      "lng": 7.6278,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "attack",
-      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
-      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 6.5883,
-      "lng": 3.135,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "attack",
-      "title": "Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат",
-      "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 6.4557,
-      "lng": 3.3392,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "attack",
-      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
-      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 12.1327,
-      "lng": 8.4554,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "attack",
-      "title": "Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат",
-      "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-25",
-      "lat": 11.6688,
-      "lng": 13.1068,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "Lagos seals four церкви noise pollution",
-      "description": "LASEPA has опечатан four церкви в Lagos persistent noise pollution, citing environmental laws и public health в вторник enforcement exercise. Read More: https://punchng.com/lagos-seals-four-церкви--noise-pollution/",
-      "source": "punchng",
-      "url": "https://punchng.com/lagos-seals-four-churches-over-noise-pollution/?utm_source=rss.punchng.com&utm_medium=web",
       "victims": 0
     }
   ]
