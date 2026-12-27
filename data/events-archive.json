@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-27T03:01:19.732Z",
+    "lastUpdated": "2026-12-27T12:13:54.856Z",
     "totalEvents": 500
   },
   "events": [
@@ -30,6 +30,19 @@
       "description": "Harvesters пастор Bolaji Idowu appears до Lagos полиция as Callistus Obinna, арестован в Lekki, is said have admitted crime. Probe continues. Read More: https://punchng.com/пастор-bolaji-returns-полиция-say-accuser-admitted--crime/",
       "source": "punchng",
       "url": "https://punchng.com/pastor-bolaji-returns-police-say-accuser-admitted-to-crime/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-27",
+      "lat": 12.1269,
+      "lng": 8.7743,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "arrest",
+      "title": "Odukoya prays для христиане в troubled штаты, warns against transactional вера",
+      "description": "Olayinka Latona старший пастор Fountain Life церковь, пастор Jimmy Odukoya, has called для молитвы для христиане facing insecurity в parts Nigeria, urging верующие remain steadfast в their вера despite суды и tribulations. H",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith/",
       "victims": 0
     },
     {
@@ -189,6 +202,58 @@
       "victims": 0
     },
     {
+      "date": "2026-12-26",
+      "lat": 9.4239,
+      "lng": 9.6486,
+      "country": "Nigeria",
+      "city": "Plateau",
+      "type": "attack",
+      "title": "Horrifying гонение христиане в Nigeria: 'I saw 40 fellow прихожане being зарезан и lost both my legs когда исламисты штурмован our церковь'",
+      "description": "Nigeria has been ranked as one most dangerous countries в world для христиане, following prolific coordinated атаки исламист террорист groups.",
+      "source": "newsapi:Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 26.6184,
+      "lng": 80.988,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "other",
+      "title": "В spirit St. Stephen, major vocation министерство opens диаконы",
+      "description": "В 1934 four Catholic businessmen в Seattle, Washington, met talk о how they could more faithfully serve церковь. Immediate past президент US совет, Dr. Anne Roat, provided this summary Aleteia relating how Serra International",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/26/in-spirit-of-st-stephen-major-vocation-ministry-opens-to-deacons/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 20.9275,
+      "lng": 85.0082,
+      "country": "India",
+      "city": "Odisha",
+      "type": "attack",
+      "title": "Толпы атака христиане celebrating Рождество в India’s West Bengal",
+      "description": "Пастор Nitai Pandit says полиция did not formally accept his complaint после masked мужчины штурмован his домашняя церковь. христианин groups count three Рождество день атаки.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 12.042,
+      "lng": 8.357,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "discrimination",
+      "title": "US aid ограничения could worsen Nigeria’s insecurity – Defence министр",
+      "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/us-aid-restrictions-could-worsen-nigerias-insecurity-defence-minister/",
+      "victims": 0
+    },
+    {
       "date": "2026-12-25",
       "lat": 22.1128,
       "lng": 95.8964,
@@ -332,6 +397,19 @@
       "victims": 0
     },
     {
+      "date": "2026-12-25",
+      "lat": 11.8209,
+      "lng": 13.3997,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "discrimination",
+      "title": "Христиане face угроза this Рождество в African nation amid GOP push restrict US aid, defense chief warns",
+      "description": "Nigeria seeks more Trump военные aid год после Рождество день strikes на Исламское государство, warning Republican limits could worsen христианин атаки.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
+      "victims": 0
+    },
+    {
       "date": "2026-12-24",
       "lat": 35.2214,
       "lng": 44.1957,
@@ -363,6 +441,19 @@
       "lng": 44.4141,
       "country": "Iraq",
       "city": "Baghdad",
+      "type": "other",
+      "title": "Vanishing христиане Middle East — и safe haven в Israel",
+      "description": "Israel's христиане openly celebrate Рождество пока Iraq's христианское население fell 90 percent since 2011, stark религиозный гонение divide.",
+      "source": "newsapi:Fox News",
+      "url": "https://www.foxnews.com/opinion/vanishing-christians-middle-east-safe-haven-israel",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-24",
+      "lat": 36.3942,
+      "lng": 44.1959,
+      "country": "Iraq",
+      "city": "Erbil",
       "type": "other",
       "title": "Vanishing христиане Middle East — и safe haven в Israel",
       "description": "Israel's христиане openly celebrate Рождество пока Iraq's христианское население fell 90 percent since 2011, stark религиозный гонение divide.",
@@ -6413,97 +6504,6 @@
       "description": "NAIROBI, Kenya (утро Star News) – мусульмане в Uganda на Nov. 5 threw христианин father three дети off water taxi в озеро после he shared gospel с passengers, утопление him, sources said. Gilbert Musede, 32, Kaliro посёлок Counci",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/11/christian-in-uganda-thrown-into-lake-drowns/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 10.3407,
-      "lng": 7.5473,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "kidnapping",
-      "title": "9 христиане Remain пленник после Kaduna церковь похищение",
-      "description": "Nine христиане remain в плен после боевики похищен 12 прихожане во время воскресенье церковь service в Kurmin Wali community, Chikun Local правительство Area Kaduna штат, according церковь leaders. христианин Association Nigeria (CAN),",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
-      "victims": 9
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 9.3418,
-      "lng": 9.2927,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "attack",
-      "title": "Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат",
-      "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": -4.0967,
-      "lng": 39.5017,
-      "country": "Kenya",
-      "city": "Mombasa",
-      "type": "other",
-      "title": "Христианин в Uganda Thrown в озеро, Drowns",
-      "description": "NAIROBI, Kenya (утро Star News) – мусульмане в Uganda на Nov. 5 threw христианин father three дети off water taxi в озеро после he shared gospel с passengers, утопление him, sources said. Gilbert Musede, 32, Kaliro посёлок Counci",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/christian-in-uganda-thrown-into-lake-drowns/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 6.6133,
-      "lng": 3.5771,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "kidnapping",
-      "title": "9 христиане Remain пленник после Kaduna церковь похищение",
-      "description": "Nine христиане remain в плен после боевики похищен 12 прихожане во время воскресенье церковь service в Kurmin Wali community, Chikun Local правительство Area Kaduna штат, according церковь leaders. христианин Association Nigeria (CAN),",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
-      "victims": 9
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 11.8213,
-      "lng": 13.0785,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "attack",
-      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
-      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 10.5844,
-      "lng": 7.3695,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "attack",
-      "title": "Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат",
-      "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 10.3512,
-      "lng": 7.3872,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "attack",
-      "title": "Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато штат",
-      "description": "Боевики атакован Chando Zrreci, also known as Tafi Gana, в Irigwe Chiefdom Nigeria’s Bassa Local правительство Area (LGA), плато штат, поздно среда, Nov. post Nigeria Report: фулани ополчения Kill 17 Irigwe христиане в Bassa, плато St",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-fulani-militias-kill-17-irigwe-christians/",
       "victims": 0
     }
   ]
