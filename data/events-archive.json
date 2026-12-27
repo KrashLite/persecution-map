@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-27T12:13:54.856Z",
+    "lastUpdated": "2026-12-27T21:38:26.826Z",
     "totalEvents": 500
   },
   "events": [
@@ -43,6 +43,45 @@
       "description": "Olayinka Latona старший пастор Fountain Life церковь, пастор Jimmy Odukoya, has called для молитвы для христиане facing insecurity в parts Nigeria, urging верующие remain steadfast в their вера despite суды и tribulations. H",
       "source": "nigerianews",
       "url": "https://www.vanguardngr.com/2026/12/odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-27",
+      "lat": 31.3846,
+      "lng": 29.8444,
+      "country": "Egypt",
+      "city": "Alexandria",
+      "type": "other",
+      "title": "How far did Holy семья travel escape Herod? expert traces their journey",
+      "description": "“Coptic христиане have identified some 25 places where they believe Mary, Joseph, и Jesus stayed во время their sojourn в Egypt,” expert explained.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-27",
+      "lat": 29.0952,
+      "lng": 32.9406,
+      "country": "Egypt",
+      "city": "Sinai",
+      "type": "other",
+      "title": "How Far Did Holy семья Travel Escape Herod? Expert Traces Their Journey",
+      "description": "“Coptic христиане have identified some 25 places where they believe Mary, Joseph, и Jesus stayed во время their sojourn в Egypt,” expert explains.",
+      "source": "nationalCatholicRegister",
+      "url": "https://www.ncregister.com/cna/ewtn-news-holy-family-journey-xxvii",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-27",
+      "lat": 4.2462,
+      "lng": 18.4162,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "discrimination",
+      "title": "Survival: Рождество distress в Cuba",
+      "description": "Empty tables, homes deprived electricity, и population overcome discouragement. в Cuba, Рождество carried particularly painful tone в этом году, against backdrop growing tension с United штаты. для миссионеры на isla",
+      "source": "aleteia",
+      "url": "https://aleteia.org/2026/12/27/survival-a-christmas-of-distress-in-cuba/",
       "victims": 0
     },
     {
@@ -246,6 +285,45 @@
       "lng": 8.357,
       "country": "Nigeria",
       "city": "Kano",
+      "type": "discrimination",
+      "title": "US aid ограничения could worsen Nigeria’s insecurity – Defence министр",
+      "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/us-aid-restrictions-could-worsen-nigerias-insecurity-defence-minister/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 12.0658,
+      "lng": 8.5045,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "murder",
+      "title": "Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control Land",
+      "description": "Mtonga Igbawua was harvesting Bambara nuts с his дети в Nigeria's Benue штат на декабрь 1 когда armed herders cut off his head и carried it away. post Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/why-are-christians-being-beheaded-nigeria-jihadist-doctrine/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 6.5267,
+      "lng": 3.3125,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "kidnapping",
+      "title": "Ordered Take “христиане Only,” Kidnappers в Nigerian лес Said",
+      "description": "Kidnappers operating из лагеря в Rijana лес Kaduna штат, Nigeria, said they were под orders abduct христиане и leave мусульмане alone, according freed пленник и мужчина whose семья was taken. post Ordered Take “Christia",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/ordered-take-christians-only-kidnappers-nigerian-forest-said/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 6.2971,
+      "lng": 3.408,
+      "country": "Nigeria",
+      "city": "Lagos",
       "type": "discrimination",
       "title": "US aid ограничения could worsen Nigeria’s insecurity – Defence министр",
       "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
@@ -668,6 +746,19 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/12/23/operation-enduring-peace-assures-plateau-residents-of-christmas-security-after-december-killings/",
       "victims": 100
+    },
+    {
+      "date": "2026-12-23",
+      "lat": 19.0996,
+      "lng": 72.9132,
+      "country": "India",
+      "city": "Mumbai",
+      "type": "arrest",
+      "title": "Indian архиепископ denies urging христиане join политический party после interview row",
+      "description": "Архиепископ Mar Thomas Tharayil Changanassery said приговор в his Dec. 20 interview was misread. He said he regretted controversy и had never sided с any политический party.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
+      "victims": 0
     },
     {
       "date": "2026-12-22",
@@ -6413,97 +6504,6 @@
       "description": "Summit collapse “step back,” says CIDSE, Catholic company run 14 private больницы в Australia, EWTN News correspondent в India receives media award, и more в на этой неделе’s world news roundup.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-27",
-      "lat": 31.5458,
-      "lng": 74.159,
-      "country": "Pakistan",
-      "city": "Lahore",
-      "type": "murder",
-      "title": "12,000 sign petition save христианин приговорён смерть для 'богохульство' в Pakistan",
-      "description": "Богохульство allegations are sometimes used settle scores against религиозный minorities в Pakistan, human rights groups have said.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/12-000-sign-petition-to-save-christian-sentenced-to-death-for-blasphemy-in-pakistan",
-      "victims": 40
-    },
-    {
-      "date": "2026-11-27",
-      "lat": 23.2797,
-      "lng": 113.9583,
-      "country": "China",
-      "city": "Guangdong",
-      "type": "other",
-      "title": "Chinese Catholics’ voice within Vatican Theological комиссия: Interview с only Chinese женщина “папа’s Theological колледж”",
-      "description": "Born в Taipei, having come Catholicism as student Spanish language и culture во время her университет годы, сестра Maria Teresa Hu Shu Chin is религиозный Daughters Jesus, приход founded в Spain в второй half n",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/27/the-chinese-catholics-voice-within-the-vatican-theological-commission-interview-with-the-only-chinese-woman-at-the-popes-theological-college/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-27",
-      "lat": 26.8937,
-      "lng": 80.7834,
-      "country": "India",
-      "city": "Uttar Pradesh",
-      "type": "other",
-      "title": "Catholic alliance criticizes breakdown COP31 climate talks",
-      "description": "Summit collapse “step back,” says CIDSE, Catholic company run 14 private больницы в Australia, EWTN News correspondent в India receives media award, и more в на этой неделе’s world news roundup.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 11.9357,
-      "lng": 8.6557,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "kidnapping",
-      "title": "9 христиане Remain пленник после Kaduna церковь похищение",
-      "description": "Nine христиане remain в плен после боевики похищен 12 прихожане во время воскресенье церковь service в Kurmin Wali community, Chikun Local правительство Area Kaduna штат, according церковь leaders. христианин Association Nigeria (CAN),",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
-      "victims": 9
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 11.9568,
-      "lng": 13.0055,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "kidnapping",
-      "title": "9 христиане Remain пленник после Kaduna церковь похищение",
-      "description": "Nine христиане remain в плен после боевики похищен 12 прихожане во время воскресенье церковь service в Kurmin Wali community, Chikun Local правительство Area Kaduna штат, according церковь leaders. христианин Association Nigeria (CAN),",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/26/9-christians-remain-captive-after-kaduna-church-abduction/",
-      "victims": 9
-    },
-    {
-      "date": "2026-11-26",
-      "lat": 9.0032,
-      "lng": 7.3947,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "attack",
-      "title": "Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат",
-      "description": "Suspected фулани ополчение members атакован three farmers as they worked в their fields в Rewienku, плато штат, на понедельник, Nov. post Nigeria Report: Suspected фулани ополчение Members Sever христианский фермер’s Hand в плато штат appeared первый",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/nigeria-report-suspected-fulani-militia-members-sever-christian/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-26",
-      "lat": -1.1519,
-      "lng": 36.6276,
-      "country": "Kenya",
-      "city": "Nairobi",
-      "type": "other",
-      "title": "Христианин в Uganda Thrown в озеро, Drowns",
-      "description": "NAIROBI, Kenya (утро Star News) – мусульмане в Uganda на Nov. 5 threw христианин father three дети off water taxi в озеро после he shared gospel с passengers, утопление him, sources said. Gilbert Musede, 32, Kaliro посёлок Counci",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/christian-in-uganda-thrown-into-lake-drowns/",
       "victims": 0
     }
   ]
