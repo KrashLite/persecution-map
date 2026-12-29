@@ -2,10 +2,36 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-29T01:19:48.682Z",
+    "lastUpdated": "2026-12-29T14:04:59.464Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-29",
+      "lat": -12.0889,
+      "lng": 40.3844,
+      "country": "Mozambique",
+      "city": "Cabo Delgado",
+      "type": "murder",
+      "title": "Least 34 христиане обезглавлен джихадисты в Mozambique",
+      "description": "Католическая церковь leaders have condemned последний atrocities against христиане в northern Mozambique, where renewed violence has вынужден hundreds люди flee their homes.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/at-least-34-christians-beheaded-by-jihadists-in-mozambique",
+      "victims": 34
+    },
+    {
+      "date": "2026-12-29",
+      "lat": 6.5375,
+      "lng": 3.3387,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Боевики kill пастор в плато",
+      "description": "Пастор has been убит armed мужчины пока reportedly returning из his farm в Bokkos Local правительство Area плато штат. post боевики kill пастор в плато appeared первый на Vanguard News.",
+      "source": "nigerianews",
+      "url": "https://www.vanguardngr.com/2026/12/gunmen-kill-pastor-in-plateau/",
+      "victims": 0
+    },
     {
       "date": "2026-12-28",
       "lat": 21.0008,
@@ -83,6 +109,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/americas/cuba-s-christian-liberation-movement-accuses-cuban-dictatorship-of-using-the-people-as-a-shield",
       "victims": 0
+    },
+    {
+      "date": "2026-12-28",
+      "lat": -25.9788,
+      "lng": 32.7472,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "murder",
+      "title": "34 обезглавлен в Mozambique церковь атака",
+      "description": "Least 34 христиане were обезглавлен, и more than dozen are пропавший без вести following Dec. 20 атака на католическая церковь в деревня Manlia в Mozambique’s Niassa провинция. Diocese Lichinga confirmed that armed мужчины entered chapel as",
+      "source": "persecution",
+      "url": "https://persecution.org/2026/12/28/34-beheaded-in-mozambique-church-attack/",
+      "victims": 34
     },
     {
       "date": "2026-12-27",
@@ -589,6 +628,32 @@
       "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
       "source": "newsapi:The Punch",
       "url": "https://punchng.com/us-aid-restrictions-could-worsen-nigerias-insecurity-defence-minister/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 12.062,
+      "lng": 8.8351,
+      "country": "Nigeria",
+      "city": "Kano",
+      "type": "attack",
+      "title": "Horrifying гонение христиане в Nigeria: 'I saw 40 fellow прихожане being зарезан и lost both my legs когда исламисты штурмован our церковь'",
+      "description": "Nigeria has been ranked as one most dangerous countries в world для христиане, following prolific coordinated атаки исламист террорист groups.",
+      "source": "newsapi:Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 21.401,
+      "lng": 82.0933,
+      "country": "India",
+      "city": "Chhattisgarh",
+      "type": "attack",
+      "title": "Толпы атака христиане celebrating Рождество в India’s West Bengal",
+      "description": "Пастор Nitai Pandit said полиция did not formally accept his complaint после masked мужчины штурмован his домашняя церковь. христианин groups count three Рождество день атаки.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal",
       "victims": 0
     },
     {
@@ -6439,71 +6504,6 @@
       "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 9.4404,
-      "lng": 9.7077,
-      "country": "Nigeria",
-      "city": "Plateau",
-      "type": "other",
-      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
-      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 31.7613,
-      "lng": 74.5444,
-      "country": "Pakistan",
-      "city": "Lahore",
-      "type": "murder",
-      "title": "Христианин приговорён смерть workplace conversation в Pakistan as US group fights save him",
-      "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
-      "source": "newsapi:Fox News",
-      "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 10.4261,
-      "lng": 7.6347,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "other",
-      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
-      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 34.0388,
-      "lng": 71.3703,
-      "country": "Pakistan",
-      "city": "Peshawar",
-      "type": "murder",
-      "title": "Христианин приговорён смерть workplace conversation в Pakistan as US group fights save him",
-      "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
-      "source": "newsapi:Fox News",
-      "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 8.884,
-      "lng": 7.367,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "other",
-      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
-      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
       "victims": 0
     }
   ]
