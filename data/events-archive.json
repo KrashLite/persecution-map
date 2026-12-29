@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-29T14:04:59.464Z",
+    "lastUpdated": "2026-12-29T22:54:53.233Z",
     "totalEvents": 500
   },
   "events": [
@@ -30,6 +30,45 @@
       "description": "Пастор has been убит armed мужчины пока reportedly returning из his farm в Bokkos Local правительство Area плато штат. post боевики kill пастор в плато appeared первый на Vanguard News.",
       "source": "nigerianews",
       "url": "https://www.vanguardngr.com/2026/12/gunmen-kill-pastor-in-plateau/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-29",
+      "lat": -25.923,
+      "lng": 32.3598,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "murder",
+      "title": "Least 34 христиане обезглавлен джихадисты в Mozambique",
+      "description": "Католическая церковь leaders have condemned последний atrocities against христиане в northern Mozambique, where renewed violence has вынужден hundreds люди flee their homes.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/at-least-34-christians-beheaded-by-jihadists-in-mozambique",
+      "victims": 34
+    },
+    {
+      "date": "2026-12-29",
+      "lat": -26.0829,
+      "lng": 32.7378,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "murder",
+      "title": "Comboni миссионеры shelter 600 люди amid deadly атаки на христиане в Mozambique",
+      "description": "Hundreds люди, mainly женщины и дети, have sought refuge в chapel и школа escape ongoing экстремист violence в country’s northern регион.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/comboni-missionaries-shelter-over-600-people-amid-deadly-attacks-on-christians-in-mozambique",
+      "victims": 600
+    },
+    {
+      "date": "2026-12-29",
+      "lat": -6.0124,
+      "lng": 106.8447,
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "type": "other",
+      "title": "Indonesian Catholics: Рождество месса is no place для политический speeches",
+      "description": "Catholics в Indonesia criticized чиновники who gave политический speeches во время Рождество Eve месса и camera crews who climbed в Surabaya sanctuary.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/indonesian-catholics-christmas-mass-is-no-place-for-political-speeches",
       "victims": 0
     },
     {
@@ -122,6 +161,19 @@
       "source": "persecution",
       "url": "https://persecution.org/2026/12/28/34-beheaded-in-mozambique-church-attack/",
       "victims": 34
+    },
+    {
+      "date": "2026-12-28",
+      "lat": 4.4811,
+      "lng": 18.5727,
+      "country": "Central African Republic",
+      "city": "Bangui",
+      "type": "murder",
+      "title": "UPDATE: Рождество резня в Mozambique – исламисты резня Dozens христиане, Behead прихожане и Torch церкви",
+      "description": "Исламское государство террористы have carried out series brutal атаки against христианские общины в northern Mozambique. post UPDATE: Рождество резня в Mozambique – исламисты резня Dozens христиане, Behead прихожане и Torch Chur",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/christmas-massacre-islamists-slaughter-dozens-christians-behead-worshippers/",
+      "victims": 24
     },
     {
       "date": "2026-12-27",
@@ -654,6 +706,32 @@
       "description": "Пастор Nitai Pandit said полиция did not formally accept his complaint после masked мужчины штурмован his домашняя церковь. христианин groups count three Рождество день атаки.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/asia-pacific/mobs-attack-christians-celebrating-christmas-in-india-s-west-bengal",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 12.0551,
+      "lng": 13.2444,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "kidnapping",
+      "title": "Ordered Take “христиане Only,” Kidnappers в Nigerian лес Said",
+      "description": "Kidnappers operating из лагеря в Rijana лес Kaduna штат, Nigeria, said they were под orders abduct христиане и leave мусульмане alone, according freed пленник и мужчина whose семья was taken. post Ordered Take “Christia",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/ordered-take-christians-only-kidnappers-nigerian-forest-said/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 10.6023,
+      "lng": 7.2806,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "discrimination",
+      "title": "US aid ограничения could worsen Nigeria’s insecurity – Defence министр",
+      "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/us-aid-restrictions-could-worsen-nigerias-insecurity-defence-minister/",
       "victims": 0
     },
     {
@@ -6426,84 +6504,6 @@
       "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 21.1188,
-      "lng": 84.9086,
-      "country": "India",
-      "city": "Odisha",
-      "type": "attack",
-      "title": "Христиане избит в India угрожали с высылка",
-      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": -6.1614,
-      "lng": 106.9619,
-      "country": "Indonesia",
-      "city": "Jakarta",
-      "type": "other",
-      "title": "Христиане запрещён из Home богослужение в Indonesia",
-      "description": "SURABAYA, Indonesia (утро Star News) – мусульмане в деревня в Riau провинция, Indonesia, prevented христиане из holding богослужение services приход member’s home раньше в этом месяце, sources said. small group мусульмане residents запрещён",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/christians-barred-from-home-worship-in-indonesia/",
-      "victims": 20
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 25.1094,
-      "lng": 67.1443,
-      "country": "Pakistan",
-      "city": "Karachi",
-      "type": "murder",
-      "title": "Христианин приговорён смерть workplace conversation в Pakistan as US group fights save him",
-      "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
-      "source": "newsapi:Fox News",
-      "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 6.2825,
-      "lng": 3.3674,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "other",
-      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
-      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 11.9799,
-      "lng": 13.2459,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "other",
-      "title": "Первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза",
-      "description": "Христиане lit первый candle Advent wreath на воскресенье, Nov. post первый Advent Candle Stands для Hope. в Syria, Nigeria и Iran, христиане Light It под угроза appeared первый на Gateway Pundit.",
-      "source": "newsapi:Thegatewaypundit.com",
-      "url": "https://www.thegatewaypundit.com/2026/11/first-advent-candle-stands-hope-syria-nigeria-iran/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-29",
-      "lat": 33.6389,
-      "lng": 72.8027,
-      "country": "Pakistan",
-      "city": "Islamabad",
-      "type": "murder",
-      "title": "Христианин приговорён смерть workplace conversation в Pakistan as US group fights save him",
-      "description": "Христианин Shahzad Masih faces богохульство appeals as ACLJ urges intervention после Pakistani Supreme суд upheld христианин's смертный приговор.",
-      "source": "newsapi:Fox News",
-      "url": "https://www.foxnews.com/world/christian-sentenced-death-over-workplace-conversation-pakistan-us-group-fights-save-him",
       "victims": 0
     }
   ]
