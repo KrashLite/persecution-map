@@ -2,10 +2,49 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-30T03:54:29.082Z",
+    "lastUpdated": "2026-12-30T13:16:49.594Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-30",
+      "lat": -12.2917,
+      "lng": 40.4382,
+      "country": "Mozambique",
+      "city": "Cabo Delgado",
+      "type": "murder",
+      "title": "34 похищен мужчины found обезглавлен после Mozambique церковь атака",
+      "description": "Least 34 мужчины похищен во время церковь service в Niassa, northern Mozambique, have been found обезглавлен, церковь чиновники say, as 16 remain пропавший без вести. Read More: https://punchng.com/34-похищен-мужчины-found-обезглавлен-после-mozambique-церковь-атака/",
+      "source": "punchng",
+      "url": "https://punchng.com/34-abducted-men-found-beheaded-after-mozambique-church-attack/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 34
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 20.9655,
+      "lng": 85.1957,
+      "country": "India",
+      "city": "Odisha",
+      "type": "other",
+      "title": "‘Not symbols slavery’: India’s епископы reject call erase церкви",
+      "description": "Епископы said церкви, мечети, и храмы are symbols “вера, unity, service и brotherhood,” и pointed constitutional guarantees религиозный freedom.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/not-symbols-of-slavery-india-s-bishops-reject-call-to-erase-churches",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-30",
+      "lat": -25.9999,
+      "lng": 32.5597,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "attack",
+      "title": "Mozambique’s епископы decry ‘obvious гонение’ христиане",
+      "description": "Catholics епископы across Mozambique have condemned recent атака исламский боевики, but warned that change must take place secure peace",
+      "source": "catholicHerald",
+      "url": "https://thecatholicherald.com/article/mozambique-s-bishops-decry-obvious-persecution-of-christians",
+      "victims": 0
+    },
     {
       "date": "2026-12-29",
       "lat": -12.0889,
@@ -83,6 +122,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/africa/comboni-missionaries-shelter-over-600-people-amid-deadly-attacks-on-christians-in-mozambique",
       "victims": 600
+    },
+    {
+      "date": "2026-12-29",
+      "lat": 12.0071,
+      "lng": 13.1465,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Where is outrage Nigeria?",
+      "description": "Michael BerenhausThe thousands Nigerian христиане who have been убит deserve have their stories told.",
+      "source": "newsapi:Americanthinker.com",
+      "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+      "victims": 0
     },
     {
       "date": "2026-12-28",
@@ -771,6 +823,19 @@
       "description": "Mtonga Igbawua was harvesting Bambara nuts с his дети в Nigeria's Benue штат на декабрь 1 когда armed herders cut off his head и carried it away. post Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/why-are-christians-being-beheaded-nigeria-jihadist-doctrine/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 10.4064,
+      "lng": 7.3061,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "attack",
+      "title": "Horrifying гонение христиане в Nigeria: 'I saw 40 fellow прихожане being зарезан и lost both my legs когда исламисты штурмован our церковь'",
+      "description": "Nigeria has been ranked as one most dangerous countries в world для христиане, following prolific coordinated атаки исламист террорист groups.",
+      "source": "newsapi:Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
       "victims": 0
     },
     {
@@ -6434,71 +6499,6 @@
       "lng": 80.9551,
       "country": "India",
       "city": "Uttar Pradesh",
-      "type": "attack",
-      "title": "Христиане избит в India угрожали с высылка",
-      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 10.4095,
-      "lng": 7.6428,
-      "country": "Nigeria",
-      "city": "Kaduna",
-      "type": "other",
-      "title": "Папа Leo XIV Appoints Nigerian-Born священник As первый Black Latin Rite епископ в England и Wales",
-      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/cna/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 19.1483,
-      "lng": 72.7683,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "attack",
-      "title": "Христиане избит в India угрожали с высылка",
-      "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/11/christians-beaten-in-india-threatened-with-expulsion/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 6.699,
-      "lng": 3.5136,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "other",
-      "title": "Папа Leo XIV Appoints Nigerian-Born священник As первый Black Latin Rite епископ в England и Wales",
-      "description": "Holy Father appointed Canon Benedict Koledoye as auxiliary епископ Archdiocese Cardiff-Menevia, Catholic епископы’ Conference England и Wales said.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/cna/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 24.6495,
-      "lng": 66.8888,
-      "country": "Pakistan",
-      "city": "Karachi",
-      "type": "arrest",
-      "title": "Pakistan провинция Harshen богохульство Law",
-      "description": "На Nov. 24, Pakistan’s Punjab Provincial собрание labeled existing penalty для богохульство “insufficient.” сейчас it is increasing приговор’s severity. Section 298- Penal Code demands that those who insult Prophet Muhammad or other re",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/11/30/pakistan-province-to-harshen-blasphemy-law/",
-      "victims": 0
-    },
-    {
-      "date": "2026-11-30",
-      "lat": 21.4533,
-      "lng": 81.9973,
-      "country": "India",
-      "city": "Chhattisgarh",
       "type": "attack",
       "title": "Христиане избит в India угрожали с высылка",
       "description": "NEW DELHI (утро Star News) – индус экстремисты who beat христиане worshipping в home в октябрь have угрожали expel them из their деревня if полиция take action against them, sources said. индус экстремисты led толпа атака two семьи",
