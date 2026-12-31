@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-31T04:00:37.884Z",
+    "lastUpdated": "2026-12-31T13:34:48.993Z",
     "totalEvents": 500
   },
   "events": [
@@ -18,6 +18,19 @@
       "source": "punchng",
       "url": "https://punchng.com/bsn-reaches-vulnerable-lagos-residents-with-food-bibles/?utm_source=rss.punchng.com&utm_medium=web",
       "victims": 0
+    },
+    {
+      "date": "2026-12-31",
+      "lat": -12.2083,
+      "lng": 40.564,
+      "country": "Mozambique",
+      "city": "Cabo Delgado",
+      "type": "other",
+      "title": "Архиепископ Canterbury urges христиане stand в solidarity с преследуемый верующие",
+      "description": "Dame Sarah Mullally has warned that христианин гонение is worsening, describing убийство least 34 христиане в Mozambique just дни до Рождество as “unconscionable”.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers",
+      "victims": 34
     },
     {
       "date": "2026-12-30",
@@ -163,6 +176,45 @@
       "victims": 0
     },
     {
+      "date": "2026-12-30",
+      "lat": 6.3605,
+      "lng": 3.3733,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Nigeria атака Leaves 18 погибшие as Republican Warns христианин гонение",
+      "description": "Least 18 люди were убит когда боевики атакован Tungar Sakke деревня в Nigeria’s northwestern Zamfara штат на воскресенье. hourslong атака has since been described online as one targeting христиане, prompting warning из представитель Rile",
+      "source": "newsapi:Biztoc.com",
+      "url": "https://biztoc.com/x/35a5b95b99c5c5e3",
+      "victims": 18
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 26.9537,
+      "lng": 81.0663,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "attack",
+      "title": "Боевик flees после стрельба Catholic священник в Goa, India, во время power outage",
+      "description": "Father Pradeep Correia has worked с люди battling addiction для more than 15 годы; полиция have yet establish why anyone targeted Claretian священник.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/gunman-flees-after-shooting-catholic-priest-in-goa-india-during-power-outage",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 27.0485,
+      "lng": 80.8836,
+      "country": "India",
+      "city": "Uttar Pradesh",
+      "type": "other",
+      "title": "‘Not symbols slavery’: India’s епископы reject call erase церкви",
+      "description": "Епископы said церкви, мечети, и храмы are symbols “вера, unity, service и brotherhood,” и pointed constitutional guarantees религиозный freedom.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/not-symbols-of-slavery-india-s-bishops-reject-call-to-erase-churches",
+      "victims": 0
+    },
+    {
       "date": "2026-12-29",
       "lat": -12.0889,
       "lng": 40.3844,
@@ -259,6 +311,19 @@
       "lng": 7.3597,
       "country": "Nigeria",
       "city": "Kaduna",
+      "type": "murder",
+      "title": "Where is outrage Nigeria?",
+      "description": "Michael BerenhausThe thousands Nigerian христиане who have been убит deserve have their stories told.",
+      "source": "newsapi:Americanthinker.com",
+      "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-29",
+      "lat": 11.84,
+      "lng": 8.4301,
+      "country": "Nigeria",
+      "city": "Kano",
       "type": "murder",
       "title": "Where is outrage Nigeria?",
       "description": "Michael BerenhausThe thousands Nigerian христиане who have been убит deserve have their stories told.",
@@ -1005,6 +1070,19 @@
       "description": "Kidnappers operating из лагеря в Rijana лес Kaduna штат, Nigeria, said they were под orders abduct христиане и leave мусульмане alone, according freed пленник и мужчина whose семья was taken. post Ordered Take “Christia",
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/ordered-take-christians-only-kidnappers-nigerian-forest-said/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 8.93,
+      "lng": 7.3963,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "discrimination",
+      "title": "US aid ограничения could worsen Nigeria’s insecurity – Defence министр",
+      "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
+      "source": "newsapi:The Punch",
+      "url": "https://punchng.com/us-aid-restrictions-could-worsen-nigerias-insecurity-defence-minister/",
       "victims": 0
     },
     {
@@ -6426,84 +6504,6 @@
       "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 15.6436,
-      "lng": 32.7689,
-      "country": "Sudan",
-      "city": "Khartoum",
-      "type": "arrest",
-      "title": "Пастор в Ethiopia заключён для Criticizing Local Corruption",
-      "description": "JUBA, South Sudan (утро Star News) – полиция в western Ethiopia заключён пастор для three дни для criticizing local чиновники alleged corruption и mismanagement, area христиане said. власти в Dimma район (Woreda) Gambella Regi",
-      "source": "morningstarnews",
-      "url": "https://morningstarnews.org/2026/12/pastor-in-ethiopia-jailed-for-criticizing-local-corruption/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 21.311,
-      "lng": 82.0576,
-      "country": "India",
-      "city": "Chhattisgarh",
-      "type": "other",
-      "title": "‘Minecraft священник’ evangelizes living canon law в virtual world",
-      "description": "Catholic священник из Indiana hopped в open-world game Minecraft испытание himself live out церковь teaching в virtual world — и share вера в process.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 3.8691,
-      "lng": 11.5091,
-      "country": "Cameroon",
-      "city": "Yaounde",
-      "type": "murder",
-      "title": "Polish священник Found погибшие в Cameroon после Life Spent Building Bridges и Helping Vulnerable",
-      "description": "Circumstances remain subject чиновник clarification. Marek Kołodziejczyk, vice-президент Dom Wschodni–Domus Orientalis association, urged люди not speculate пока investigation was под way и asked that священник's семья",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/12/01/polish-priest-found-dead-in-cameroon-after-a-life-spent-building-bridges-and-helping-the-vulnerable/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 34.6947,
-      "lng": 69.2308,
-      "country": "Afghanistan",
-      "city": "Kabul",
-      "type": "discrimination",
-      "title": "Талибан Erasure женщины’s Names Highlights Broader религиозный гонение",
-      "description": "Талибан власти в Afghanistan’s northern Balkh провинция are reportedly requiring больницы и medical facilities stop using женщины’s names в medical records и prescriptions, replacing them с generic term “Bibi” or с references",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/taliban-erasure-of-womens-names-highlights-broader-religious-persecution/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 6.6067,
-      "lng": 3.2928,
-      "country": "Nigeria",
-      "city": "Lagos",
-      "type": "murder",
-      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
-      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 21.0557,
-      "lng": 81.8414,
-      "country": "India",
-      "city": "Chhattisgarh",
-      "type": "other",
-      "title": "Mother Mary Statue осквернён в Central India",
-      "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
       "victims": 0
     }
   ]
