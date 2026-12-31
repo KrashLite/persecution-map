@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-31T13:34:48.993Z",
+    "lastUpdated": "2026-12-31T22:54:28.074Z",
     "totalEvents": 500
   },
   "events": [
@@ -31,6 +31,45 @@
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers",
       "victims": 34
+    },
+    {
+      "date": "2026-12-31",
+      "lat": -26.0316,
+      "lng": 32.7203,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "other",
+      "title": "Архиепископ Canterbury urges христиане stand в solidarity с преследуемый верующие",
+      "description": "Dame Sarah Mullally has warned that христианин гонение is worsening, describing убийство least 34 христиане в Mozambique just дни до Рождество as “unconscionable”.",
+      "source": "christiantoday",
+      "url": "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers",
+      "victims": 34
+    },
+    {
+      "date": "2026-12-31",
+      "lat": -4.0303,
+      "lng": 39.6661,
+      "country": "Kenya",
+      "city": "Mombasa",
+      "type": "other",
+      "title": "Христианин избит для Converting Рождество Service в Uganda",
+      "description": "NAIROBI, Kenya (утро Star News) – мусульманин в Uganda who accepted Christ на Рождество день is risk losing his sight после his братья severely beat him same день, sources said. Latifu Kivuga, 26, was recovering private клиника из mu",
+      "source": "morningstarnews",
+      "url": "https://morningstarnews.org/2026/12/christian-beaten-for-converting-at-christmas-service-in-uganda/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-31",
+      "lat": -25.8608,
+      "lng": 32.5276,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "murder",
+      "title": "Mozambique министерство National Defense condemns ‘религиозный гонение’ после 34 Catholics обезглавлен",
+      "description": "Mozambique, U.S., и U.N. have condemned террорист атака. религиозный freedom защитники warn rising исламист insurgency в northern part country.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-catholics",
+      "victims": 0
     },
     {
       "date": "2026-12-30",
@@ -324,6 +363,19 @@
       "lng": 8.4301,
       "country": "Nigeria",
       "city": "Kano",
+      "type": "murder",
+      "title": "Where is outrage Nigeria?",
+      "description": "Michael BerenhausThe thousands Nigerian христиане who have been убит deserve have their stories told.",
+      "source": "newsapi:Americanthinker.com",
+      "url": "https://www.americanthinker.com/blog/2026/12/where-is-the-outrage-over-nigeria/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-29",
+      "lat": 6.6054,
+      "lng": 3.6221,
+      "country": "Nigeria",
+      "city": "Lagos",
       "type": "murder",
       "title": "Where is outrage Nigeria?",
       "description": "Michael BerenhausThe thousands Nigerian христиане who have been убит deserve have their stories told.",
@@ -6452,58 +6504,6 @@
       "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 28.5109,
-      "lng": 76.9639,
-      "country": "India",
-      "city": "Delhi",
-      "type": "discrimination",
-      "title": "Церковь снесён в India’s Odisha штат после толпа атака",
-      "description": "Bhatra said Harijan removed building после receiving notice. Kotpad полиция also stated that Harijan carried out снос. However, Harijan disputed that account, saying he was pressured arrange machinery и is seeking legal advi",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/11/30/church-demolished-in-indias-odisha-state-after-mob-attack/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 21.0001,
-      "lng": 105.748,
-      "country": "Vietnam",
-      "city": "Hanoi",
-      "type": "attack",
-      "title": "Vietnam War veteran священник, 73, атакован в Western Sydney",
-      "description": "Fr Huy Viet Nguyen SJ was reportedly kicked и stomped на repeatedly пока walking в Mount Druitt",
-      "source": "catholicHerald",
-      "url": "https://thecatholicherald.com/article/vietnam-war-veteran-priest-73-attacked-in-western-sydney",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 4.436,
-      "lng": 18.5546,
-      "country": "Central African Republic",
-      "city": "Bangui",
-      "type": "discrimination",
-      "title": "Католическая церковь, monastery атакован в West Bank",
-      "description": "Рано на вторник, декабрь 1, Israeli settlers set fire католическая церковь в West Bank, tried burn another, и атакован Orthodox monastery. в Taybeh, последний entirely христианин деревня в West Bank, St. George Melkite Greek Cathol",
-      "source": "aleteia",
-      "url": "https://aleteia.org/2026/12/01/catholic-church-monastery-attacked-in-west-bank/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 11.9525,
-      "lng": 8.8224,
-      "country": "Nigeria",
-      "city": "Kano",
-      "type": "murder",
-      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
-      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
       "victims": 0
     }
   ]
