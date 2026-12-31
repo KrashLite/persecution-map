@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2026-12-30T23:01:25.140Z",
+    "lastUpdated": "2026-12-31T04:00:37.884Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2026-12-31",
+      "lat": 6.3849,
+      "lng": 3.2828,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "other",
+      "title": "BSN reaches vulnerable Lagos residents с food, Библии",
+      "description": "Библия Society Nigeria distributed 370 bags rice, groundnut oil и 370 Библии vulnerable households в Surulere, Lagos, под its Macedonia Ca Read More: https://punchng.com/bsn-reaches-vulnerable-lagos-residents-с-food-Библии/",
+      "source": "punchng",
+      "url": "https://punchng.com/bsn-reaches-vulnerable-lagos-residents-with-food-bibles/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
     {
       "date": "2026-12-30",
       "lat": -12.2917,
@@ -109,6 +122,45 @@
       "source": "nationalCatholicRegister",
       "url": "https://www.ncregister.com/cna/state-department-condemns-devastating-murder-of-christians-in-mozambique",
       "victims": 30
+    },
+    {
+      "date": "2026-12-30",
+      "lat": -25.8344,
+      "lng": 32.368,
+      "country": "Mozambique",
+      "city": "Maputo",
+      "type": "attack",
+      "title": "Архиепископ Mozambique: ‘христиане have been explicit target атаки’",
+      "description": "Архиепископ вácio Saúre denounced that христиане are targets джихадист атаки в northern Mozambique.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 21.0655,
+      "lng": 84.9435,
+      "country": "India",
+      "city": "Odisha",
+      "type": "attack",
+      "title": "Боевик flees после стрельба Catholic священник в Goa, India, во время power outage",
+      "description": "Father Pradeep Correia has worked с люди battling addiction для more than 15 годы; полиция have yet establish why anyone targeted Claretian священник.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/gunman-flees-after-shooting-catholic-priest-in-goa-india-during-power-outage",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 28.8329,
+      "lng": 77.1959,
+      "country": "India",
+      "city": "Delhi",
+      "type": "other",
+      "title": "‘Not symbols slavery’: India’s епископы reject call erase церкви",
+      "description": "Епископы said церкви, мечети, и храмы are symbols “вера, unity, service и brotherhood,” и pointed constitutional guarantees религиозный freedom.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/not-symbols-of-slavery-india-s-bishops-reject-call-to-erase-churches",
+      "victims": 0
     },
     {
       "date": "2026-12-29",
@@ -317,6 +369,19 @@
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/christmas-massacre-islamists-slaughter-dozens-christians-behead-worshippers/",
       "victims": 24
+    },
+    {
+      "date": "2026-12-28",
+      "lat": -12.1269,
+      "lng": 40.5743,
+      "country": "Mozambique",
+      "city": "Cabo Delgado",
+      "type": "murder",
+      "title": "Рождество резня: 34 Catholics убит мусульмане в Mozambique",
+      "description": "Mozambique’s христианские общины Face Рождество резня. джихадист Violence Spreads Beyond Cabo Delgado post Рождество резня: 34 Catholics убит мусульмане в Mozambique appeared первый на ZENIT - English.",
+      "source": "zenit",
+      "url": "https://zenit.org/2026/12/28/christmas-massacre-34-catholics-killed-by-muslims-in-mozambique/",
+      "victims": 0
     },
     {
       "date": "2026-12-27",
@@ -917,6 +982,32 @@
       "victims": 0
     },
     {
+      "date": "2026-12-26",
+      "lat": 11.5918,
+      "lng": 13.1341,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control Land",
+      "description": "Mtonga Igbawua was harvesting Bambara nuts с his дети в Nigeria's Benue штат на декабрь 1 когда armed herders cut off his head и carried it away. post Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/why-are-christians-being-beheaded-nigeria-jihadist-doctrine/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 9.0567,
+      "lng": 7.5972,
+      "country": "Nigeria",
+      "city": "Abuja",
+      "type": "kidnapping",
+      "title": "Ordered Take “христиане Only,” Kidnappers в Nigerian лес Said",
+      "description": "Kidnappers operating из лагеря в Rijana лес Kaduna штат, Nigeria, said they were под orders abduct христиане и leave мусульмане alone, according freed пленник и мужчина whose семья was taken. post Ordered Take “Christia",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/ordered-take-christians-only-kidnappers-nigerian-forest-said/",
+      "victims": 0
+    },
+    {
       "date": "2026-12-25",
       "lat": 22.1128,
       "lng": 95.8964,
@@ -1117,6 +1208,19 @@
       "lng": 13.3437,
       "country": "Nigeria",
       "city": "Borno",
+      "type": "other",
+      "title": "One год после Trump’s Рождество Strikes, What Has Actually Changed для Nigeria’s христиане?",
+      "description": "Little has changed для Nigerian христиане, those supporting выжившие и raising awareness гонение told Daily Caller.",
+      "source": "newsapi:The Daily Caller",
+      "url": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-25",
+      "lat": 9.2361,
+      "lng": 9.7033,
+      "country": "Nigeria",
+      "city": "Plateau",
       "type": "other",
       "title": "One год после Trump’s Рождество Strikes, What Has Actually Changed для Nigeria’s христиане?",
       "description": "Little has changed для Nigerian христиане, those supporting выжившие и raising awareness гонение told Daily Caller.",
@@ -6400,110 +6504,6 @@
       "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
       "source": "persecution",
       "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 31.3938,
-      "lng": 74.5702,
-      "country": "Pakistan",
-      "city": "Lahore",
-      "type": "murder",
-      "title": "Христианин приговорён смерть в Pakistan для 'saying his dad knows someone who cursed Muhammad's name'",
-      "description": "Shahzad Masih was working as больница cleaner когда colleague reported him для insulting ислам.",
-      "source": "newsapi:Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16335043/Christian-sentenced-death-Pakistan-blasphemy-Muhammad.html",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 18.9828,
-      "lng": 73.0961,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "other",
-      "title": "‘Minecraft священник’ evangelizes living canon law в virtual world",
-      "description": "Catholic священник из Indiana hopped в open-world game Minecraft испытание himself live out церковь teaching в virtual world — и share вера в process.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 10.5861,
-      "lng": 106.8425,
-      "country": "Vietnam",
-      "city": "Ho Chi Minh City",
-      "type": "attack",
-      "title": "Vietnam War veteran священник, 73, атакован в Western Sydney",
-      "description": "Fr Huy Viet Nguyen SJ was reportedly kicked и stomped на repeatedly пока walking в Mount Druitt",
-      "source": "catholicHerald",
-      "url": "https://thecatholicherald.com/article/vietnam-war-veteran-priest-73-attacked-in-western-sydney",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 9.1315,
-      "lng": 7.386,
-      "country": "Nigeria",
-      "city": "Abuja",
-      "type": "murder",
-      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
-      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 19.0553,
-      "lng": 73.0305,
-      "country": "India",
-      "city": "Mumbai",
-      "type": "other",
-      "title": "Mother Mary Statue осквернён в Central India",
-      "description": "Индус nationalists attempted vandalize и burn statue Virgin Mary outside Roman католическая церковь в Narayanpur город в Chhattisgarh, India, which has witnessed huge communal violence в 2023. incidents occurred nights Nov. 2",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/mother-mary-statue-desecrated-in-central-india/",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 24.6531,
-      "lng": 67.2126,
-      "country": "Pakistan",
-      "city": "Karachi",
-      "type": "murder",
-      "title": "Христианин приговорён смерть в Pakistan для 'saying his dad knows someone who cursed Muhammad's name'",
-      "description": "Shahzad Masih was working as больница cleaner когда colleague reported him для insulting ислам.",
-      "source": "newsapi:Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16335043/Christian-sentenced-death-Pakistan-blasphemy-Muhammad.html",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 26.8205,
-      "lng": 81.1171,
-      "country": "India",
-      "city": "Uttar Pradesh",
-      "type": "other",
-      "title": "‘Minecraft священник’ evangelizes living canon law в virtual world",
-      "description": "Catholic священник из Indiana hopped в open-world game Minecraft испытание himself live out церковь teaching в virtual world — и share вера в process.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-01",
-      "lat": 11.5861,
-      "lng": 13.3447,
-      "country": "Nigeria",
-      "city": "Borno",
-      "type": "murder",
-      "title": "Пастор’s Son, 15 Others убит в атака Near военные Barracks в Nigeria",
-      "description": "Пастор’s son и 15 other христиане, including two pregnant женщины, were убит когда armed мужчины атакован Tafi Gana community в Miango район, Bassa округ, плато штат, near Nigerian военные barracks, поздно среда, Nov. 25. атака",
-      "source": "persecution",
-      "url": "https://persecution.org/2026/12/01/pastors-son-15-others-killed-in-attack-near-military-barracks-in-nigeria/",
       "victims": 0
     }
   ]
