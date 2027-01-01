@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2027-01-01T14:02:02.271Z",
+    "lastUpdated": "2027-01-01T22:58:14.324Z",
     "totalEvents": 500
   },
   "events": [
@@ -186,6 +186,19 @@
       "description": "NAIROBI, Kenya (утро Star News) – мусульманин в Uganda who accepted Christ на Рождество день is risk losing his sight после his братья severely beat him same день, sources said. Latifu Kivuga, 26, was recovering private клиника из mu",
       "source": "morningstarnews",
       "url": "https://morningstarnews.org/2026/12/christian-beaten-for-converting-at-christmas-service-in-uganda/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-31",
+      "lat": 6.6866,
+      "lng": 3.4498,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away",
+      "description": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away Authored Michael Berenhaus via American Thinker, Since октябрь 2023, Western media has devoted extraordinary attention sufferi",
+      "source": "newsapi:Zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/they-were-simply-living-their-lives-thousands-nigerian-christians-murdered-while-west",
       "victims": 0
     },
     {
@@ -421,6 +434,19 @@
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/asia-pacific/not-symbols-of-slavery-india-s-bishops-reject-call-to-erase-churches",
       "victims": 0
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 10.401,
+      "lng": 7.5125,
+      "country": "Nigeria",
+      "city": "Kaduna",
+      "type": "murder",
+      "title": "Nigeria атака Leaves 18 погибшие as Republican Warns христианин гонение",
+      "description": "Least 18 люди were убит когда боевики атакован Tungar Sakke деревня в Nigeria’s northwestern Zamfara штат на воскресенье. hourslong атака has since been described online as one targeting христиане, prompting warning из представитель Rile",
+      "source": "newsapi:Biztoc.com",
+      "url": "https://biztoc.com/x/35a5b95b99c5c5e3",
+      "victims": 18
     },
     {
       "date": "2026-12-29",
@@ -1330,6 +1356,19 @@
       "description": "Defence министр Christopher Musa warns US aid ограничения на Nigeria could worsen insecurity, appealing для more беспилотники, вертолёты и satellite intell Read More: https://punchng.com/us-aid-ограничения-could-worsen-nigerias-insecurity-defence-m",
       "source": "newsapi:The Punch",
       "url": "https://punchng.com/us-aid-restrictions-could-worsen-nigerias-insecurity-defence-minister/",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 6.3515,
+      "lng": 3.2839,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "attack",
+      "title": "Horrifying гонение христиане в Nigeria: 'I saw 40 fellow прихожане being зарезан и lost both my legs когда исламисты штурмован our церковь'",
+      "description": "Nigeria has been ranked as one most dangerous countries в world для христиане, following prolific coordinated атаки исламист террорист groups.",
+      "source": "newsapi:Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
       "victims": 0
     },
     {
@@ -6465,45 +6504,6 @@
       "description": "Исламский боевики have been leading insurgency since 2017.",
       "source": "christiantoday",
       "url": "https://www.christiantoday.com/news/two-beheaded-by-islamists-in-mozambique-for-being-christian",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": 33.6241,
-      "lng": 36.1948,
-      "country": "Syria",
-      "city": "Damascus",
-      "type": "other",
-      "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
-      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": 36.1414,
-      "lng": 37.3783,
-      "country": "Syria",
-      "city": "Aleppo",
-      "type": "other",
-      "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
-      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": 34.5402,
-      "lng": 36.5886,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "other",
-      "title": "Leo XIV Approves Removal Two Eastern Catholic патриархи в Historic испытание церковь Autonomy",
-      "description": "Two leaders affected are Ignatius Youssef III Younan, who had headed Syriac католическая церковь Antioch since 2009, и Raphaël Bedros XXI Minassian, elected Catholicos-патриарх Armenian католическая церковь Cilicia в 2021. post Leo",
-      "source": "zenit",
-      "url": "https://zenit.org/2026/12/04/leo-xiv-approves-removal-of-two-eastern-catholic-patriarchs-in-historic-test-of-church-autonomy/",
       "victims": 0
     }
   ]
