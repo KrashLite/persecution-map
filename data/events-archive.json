@@ -2,7 +2,7 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2027-01-02T03:51:00.256Z",
+    "lastUpdated": "2027-01-02T12:43:30.846Z",
     "totalEvents": 500
   },
   "events": [
@@ -96,6 +96,19 @@
       "source": "newsapi:Thegatewaypundit.com",
       "url": "https://www.thegatewaypundit.com/2026/12/i-would-never-renounce-my-faith-christians-jailed/",
       "victims": 0
+    },
+    {
+      "date": "2027-01-01",
+      "lat": 23.4278,
+      "lng": 113.7177,
+      "country": "China",
+      "city": "Guangdong",
+      "type": "arrest",
+      "title": "Chinese власти accused nationwide crackdown against христианин groups в 2026",
+      "description": "Allegations have been made that throughout год 2026, China has launched sustained crackdown targeting unregistered христианин groups. Amid reports церковь services being raided и dozens люди being задержан, issue религиозный",
+      "source": "newsapi:Gossiplankanews.com",
+      "url": "https://english.gossiplankanews.com/2027/01/chinese-authorities-accused-of.html",
+      "victims": 24
     },
     {
       "date": "2026-12-31",
@@ -233,6 +246,19 @@
       "lng": 9.7613,
       "country": "Nigeria",
       "city": "Plateau",
+      "type": "murder",
+      "title": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away",
+      "description": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away Authored Michael Berenhaus via American Thinker, Since октябрь 2023, Western media has devoted extraordinary attention sufferi",
+      "source": "newsapi:Zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/they-were-simply-living-their-lives-thousands-nigerian-christians-murdered-while-west",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-31",
+      "lat": 10.3274,
+      "lng": 7.2923,
+      "country": "Nigeria",
+      "city": "Kaduna",
       "type": "murder",
       "title": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away",
       "description": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away Authored Michael Berenhaus via American Thinker, Since октябрь 2023, Western media has devoted extraordinary attention sufferi",
@@ -486,6 +512,32 @@
       "source": "newsapi:Biztoc.com",
       "url": "https://biztoc.com/x/35a5b95b99c5c5e3",
       "victims": 18
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 12.002,
+      "lng": 13.1708,
+      "country": "Nigeria",
+      "city": "Borno",
+      "type": "murder",
+      "title": "Nigeria атака Leaves 18 погибшие as Republican Warns христианин гонение",
+      "description": "Least 18 люди were убит когда боевики атакован Tungar Sakke деревня в Nigeria’s northwestern Zamfara штат на воскресенье. hourslong атака has since been described online as one targeting христиане, prompting warning из представитель Rile",
+      "source": "newsapi:Biztoc.com",
+      "url": "https://biztoc.com/x/35a5b95b99c5c5e3",
+      "victims": 18
+    },
+    {
+      "date": "2026-12-30",
+      "lat": 28.7092,
+      "lng": 77.2244,
+      "country": "India",
+      "city": "Delhi",
+      "type": "attack",
+      "title": "Боевик flees после стрельба Catholic священник в Goa, India, во время power outage",
+      "description": "Father Pradeep Correia has worked с люди battling addiction для more than 15 годы; полиция have yet establish why anyone targeted Claretian священник.",
+      "source": "catholicNewsAgency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/gunman-flees-after-shooting-catholic-priest-in-goa-india-during-power-outage",
+      "victims": 0
     },
     {
       "date": "2026-12-29",
@@ -6452,58 +6504,6 @@
       "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
       "source": "newsapi:Fox News",
       "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-05",
-      "lat": 34.792,
-      "lng": 36.4876,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "other",
-      "title": "Католическая церковь в Syria calls для national unity amid concerns sectarianism и exclusion",
-      "description": "Церковь чиновники held meetings с представители legislative и executive branches правительство discuss христианин-мусульманин relations, among other issues.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-05",
-      "lat": 34.9778,
-      "lng": 36.5617,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "other",
-      "title": "Папа Leo XIV Accepts Removal Syriac и Armenian Catholic патриархи",
-      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
-      "source": "nationalCatholicRegister",
-      "url": "https://www.ncregister.com/cna/pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-05",
-      "lat": 29.4283,
-      "lng": 33.173,
-      "country": "Egypt",
-      "city": "Sinai",
-      "type": "murder",
-      "title": "EXCLUSIVE: христианин-конверт faces possible казнь в Egypt as US lawmakers demand his freedom",
-      "description": "As христиане celebrate Jesus Christ's birth, Said Abdelrazek faces possible казнь в Egypt после прокуроры sought maximum penalty.",
-      "source": "newsapi:Fox News",
-      "url": "https://www.foxnews.com/politics/exclusive-christian-convert-faces-possible-execution-egypt-us-lawmakers-demand-freedom",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-05",
-      "lat": 36.3062,
-      "lng": 36.9385,
-      "country": "Syria",
-      "city": "Aleppo",
-      "type": "other",
-      "title": "Католическая церковь в Syria calls для national unity amid concerns sectarianism и exclusion",
-      "description": "Церковь чиновники held meetings с представители legislative и executive branches правительство discuss христианин-мусульманин relations, among other issues.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
       "victims": 0
     }
   ]
