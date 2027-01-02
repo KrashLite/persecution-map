@@ -2,10 +2,23 @@
   "metadata": {
     "created": "2026-02-28T18:58:14.526Z",
     "description": "Архив событий за последний год",
-    "lastUpdated": "2027-01-01T22:58:14.324Z",
+    "lastUpdated": "2027-01-02T03:51:00.256Z",
     "totalEvents": 500
   },
   "events": [
+    {
+      "date": "2027-01-02",
+      "lat": 13.4629,
+      "lng": 2.2181,
+      "country": "Niger",
+      "city": "Niamey",
+      "type": "murder",
+      "title": "Hoodlums rob Niger прихожане после crossover services",
+      "description": "Hoodlums robbed прихожане returning из crossover services в Madalla, Niger штат, leaving some ранен; полиция dispute reports смерти. Read More: https://punchng.com/hoodlums-rob-niger-прихожане-после-crossover-services/",
+      "source": "punchng",
+      "url": "https://punchng.com/hoodlums-rob-niger-worshippers-after-crossover-services/?utm_source=rss.punchng.com&utm_medium=web",
+      "victims": 0
+    },
     {
       "date": "2027-01-01",
       "lat": 11.8152,
@@ -69,6 +82,19 @@
       "description": "Pontiff appealed власти protect религиозный freedom following deadly атаки на христианские общины в northern Mozambique.",
       "source": "nationalCatholicRegister",
       "url": "https://www.ncregister.com/cna/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique",
+      "victims": 0
+    },
+    {
+      "date": "2027-01-01",
+      "lat": 36.3889,
+      "lng": 59.7431,
+      "country": "Iran",
+      "city": "Mashhad",
+      "type": "murder",
+      "title": "“I Would Never Renounce My вера”: христиане заключён, подвергнут пыткам и убит из Iran Libya",
+      "description": "Across Middle East и North Africa, христиане are being pressured abandon their вера, и those who refuse are losing their freedom и, в some cases, their lives. post “I Would Never Renounce My вера”: христиане заключён, подвергнут пыткам и",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/i-would-never-renounce-my-faith-christians-jailed/",
       "victims": 0
     },
     {
@@ -194,6 +220,19 @@
       "lng": 3.4498,
       "country": "Nigeria",
       "city": "Lagos",
+      "type": "murder",
+      "title": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away",
+      "description": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away Authored Michael Berenhaus via American Thinker, Since октябрь 2023, Western media has devoted extraordinary attention sufferi",
+      "source": "newsapi:Zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/they-were-simply-living-their-lives-thousands-nigerian-christians-murdered-while-west",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-31",
+      "lat": 9.3385,
+      "lng": 9.7613,
+      "country": "Nigeria",
+      "city": "Plateau",
       "type": "murder",
       "title": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away",
       "description": "\"They Were Simply Living Their Lives\": Thousands Nigerian христиане убит пока West Looks Away Authored Michael Berenhaus via American Thinker, Since октябрь 2023, Western media has devoted extraordinary attention sufferi",
@@ -1369,6 +1408,19 @@
       "description": "Nigeria has been ranked as one most dangerous countries в world для христиане, following prolific coordinated атаки исламист террорист groups.",
       "source": "newsapi:Dailymail.com",
       "url": "https://www.dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
+      "victims": 0
+    },
+    {
+      "date": "2026-12-26",
+      "lat": 6.6943,
+      "lng": 3.4246,
+      "country": "Nigeria",
+      "city": "Lagos",
+      "type": "murder",
+      "title": "Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control Land",
+      "description": "Mtonga Igbawua was harvesting Bambara nuts с his дети в Nigeria's Benue штат на декабрь 1 когда armed herders cut off his head и carried it away. post Why Are христиане Being обезглавлен в Nigeria? джихадист Doctrine, Terror и Control",
+      "source": "newsapi:Thegatewaypundit.com",
+      "url": "https://www.thegatewaypundit.com/2026/12/why-are-christians-being-beheaded-nigeria-jihadist-doctrine/",
       "victims": 0
     },
     {
@@ -6452,58 +6504,6 @@
       "description": "Церковь чиновники held meetings с представители legislative и executive branches правительство discuss христианин-мусульманин relations, among other issues.",
       "source": "catholicNewsAgency",
       "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": 29.6226,
-      "lng": 52.6087,
-      "country": "Iran",
-      "city": "Shiraz",
-      "type": "arrest",
-      "title": "Madagascar issues international арест warrants для ex-президент, ex-PM",
-      "description": "Madagascar has issued international арест warrants для ex-президент Andry Rajoelina и ex-PM христианин Ntsay five Boeing 777s transferred Iran. Read More: https://punchng.com/madagascar-issues-international-арест-warrants-для-ex-президент",
-      "source": "punchng",
-      "url": "https://punchng.com/madagascar-issues-international-arrest-warrants-for-ex-president-ex-pm/?utm_source=rss.punchng.com&utm_medium=web",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": 34.6685,
-      "lng": 36.9282,
-      "country": "Syria",
-      "city": "Homs",
-      "type": "other",
-      "title": "Папа Leo XIV accepts removal Syriac и Armenian Catholic патриархи",
-      "description": "Decisions remove Eastern Catholic leaders were made в accordance с procedures set out папа Leo в август в этом году.",
-      "source": "catholicNewsAgency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": -26.1409,
-      "lng": 32.4061,
-      "country": "Mozambique",
-      "city": "Maputo",
-      "type": "murder",
-      "title": "Two обезглавлен исламисты в Mozambique для being христианин",
-      "description": "Исламский боевики have been leading insurgency since 2017.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/two-beheaded-by-islamists-in-mozambique-for-being-christian",
-      "victims": 0
-    },
-    {
-      "date": "2026-12-04",
-      "lat": -12.1395,
-      "lng": 40.3654,
-      "country": "Mozambique",
-      "city": "Cabo Delgado",
-      "type": "murder",
-      "title": "Two обезглавлен исламисты в Mozambique для being христианин",
-      "description": "Исламский боевики have been leading insurgency since 2017.",
-      "source": "christiantoday",
-      "url": "https://www.christiantoday.com/news/two-beheaded-by-islamists-in-mozambique-for-being-christian",
       "victims": 0
     }
   ]
